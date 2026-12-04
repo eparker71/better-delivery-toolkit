@@ -7,6 +7,7 @@ keys from TOOLS in build_roles.py. When you refresh the page, drop stale items, 
 
 Run:  python3 _generator/build_news.py
 """
+import re
 import sys
 from datetime import date
 from html import escape
@@ -141,6 +142,25 @@ for r in ROLE_IDS:
     assert sum(r in n[7] for n in NEWS) >= 2, f"fewer than two news items for role {r}"
 
 
+def home_line():
+    """Put the newest headline on the home page, under "Try this today". It shows only while the news is fresh."""
+    newest = max(NEWS, key=lambda n: n[1])
+    nid, shown, title = newest[0], newest[2], newest[3]
+    block = (
+        '<!-- news:line --><style>.newsline{max-width:760px;margin:10px 0 0;font-size:13px;line-height:1.5;color:#94A3B8;}'
+        '.newsline[hidden]{display:none;}.newsline b{font:600 9.5px \'Geist Mono\',monospace;letter-spacing:.14em;'
+        'text-transform:uppercase;color:#FDBA74;margin-right:8px;}.newsline a{color:#E2E8F0;}.newsline a:hover{color:#FDBA74;}'
+        '@media print{.newsline{display:none;}}</style>'
+        f'<p class="newsline" hidden><b>In the news</b><a href="news.html#{nid}">{escape(title)}</a> · {escape(shown)} · '
+        '<a href="news.html">All delivery news →</a></p>'
+        f'<script>if(Date.now()-Date.UTC({CHECKED.year},{CHECKED.month - 1},{CHECKED.day})<={STALE_DAYS}*864e5)'
+        'document.querySelector(".newsline").hidden=false;</script><!-- /news:line -->\n')
+    s = re.sub(r"<!-- news:line -->.*?<!-- /news:line -->\n?", "", paths.read_index(), flags=re.S)
+    s, n = re.subn(r"<!-- /nudge:banner -->\n?", lambda m: "<!-- /nudge:banner -->\n" + block, s, count=1)
+    assert n == 1, "index.html has no “Try this today” banner to put the news line under"
+    paths.write_page("index.html", s)
+
+
 def build():
     short = {r[0]: r[1].split(" / ")[0] for r in ROLES}
     chips = '<button type="button" data-role="" aria-pressed="true">Everyone</button>' + "".join(
@@ -232,7 +252,8 @@ footer{{font:9px 'Geist Mono',monospace;letter-spacing:.08em;color:#5B6B82;text-
 </html>
 """
     paths.write_page("news.html", page)
-    print(f"wrote news.html ({len(NEWS)} items)")
+    home_line()
+    print(f"wrote news.html ({len(NEWS)} items) and the home page news line")
 
 
 if __name__ == "__main__":
