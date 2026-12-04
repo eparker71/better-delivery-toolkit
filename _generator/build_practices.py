@@ -116,7 +116,7 @@ PRACTICES = [
      ["Acceptance criteria are agreed before work starts", "Tests and checks run automatically on every change",
       "“Done” means usable by users, not “dev done”"],
      "From W. Edwards Deming's “cease dependence on inspection”.",
-     ["slo", "testing", "pipeline", "cd-health", "example", "team-charter"],
+     ["slo", "testing", "explore", "pipeline", "cd-health", "example", "team-charter"],
      ["“Done” means dev done", "Criteria written after the work", "Faster, but less stable"]),
     ("blame", "work", "Learn without blame",
      "When things go wrong, look at the system that let it happen, not the person who was nearest.",

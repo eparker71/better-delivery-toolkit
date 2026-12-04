@@ -460,6 +460,17 @@ What if: People think naming a risk means they'll be blamed for it?
 Tools: RAID Log, Pre-mortem
 Prompt: premortem
 
+## All the tests pass, but users still find problems
+Event: Releases & quality
+You'll notice: The build is green, yet people hit faults nobody had thought to check.
+What's going on: Automated checks confirm what someone already expected. Faults often hide in odd sequences, unusual data or the way real people behave. Finding those takes someone curious, with time set aside to investigate, learning as they go.
+Ways to try:
+- Give two people an hour to explore one risky area with a written mission, then talk through what they found.
+- Watch someone who didn't build it use it, and note where they hesitate or work around it.
+- Take recent user-found faults and ask what question would have exposed each, then add those to your test ideas.
+What if: Nobody on the team has testing in their job title?
+Tools: Exploratory Testing Session, Test Strategy
+
 ## A bug reaches production
 Event: Releases & quality
 You'll notice: A user finds a fault the team knew nothing about, and a fix is rushed out.

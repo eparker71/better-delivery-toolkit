@@ -128,7 +128,7 @@ First moves:
 Longer term:
 - Agree a test strategy, with most checks automated and low in the pyramid.
 - Add the quality bar to the Definition of Done, and test hardest where risk is highest.
-Tools: Test Strategy, Example Mapping, Root Cause Analysis, Blameless Incident Review
+Tools: Test Strategy, Exploratory Testing Session, Example Mapping, Root Cause Analysis, Blameless Incident Review
 
 ## Governance wants sign-off at every stage
 You'll notice: work waits for approval boards and documents, teams batch changes to get through gates, and agile feels slowed down.

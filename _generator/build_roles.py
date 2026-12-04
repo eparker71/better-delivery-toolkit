@@ -100,6 +100,7 @@ TOOLS = {
     "a3": ("A3 Problem-Solving", "a3-problem-solving-board.html", "facilitator-guide-a3-problem-solving.html", "a3-problem-solving"),
     "pipeline": ("Delivery Pipeline Canvas", "delivery-pipeline-board.html", "facilitator-guide-delivery-pipeline.html", "delivery-pipeline"),
     "testing": ("Test Strategy", "test-strategy-board.html", "facilitator-guide-test-strategy.html", "test-strategy"),
+    "explore": ("Exploratory Testing Session", "exploratory-testing-board.html", "facilitator-guide-exploratory-testing.html", "exploratory-testing-board"),
     "release": ("Release Readiness & Strategy", "release-readiness-board.html", "facilitator-guide-release-readiness.html", "release-readiness"),
     "cd-health": ("Continuous Delivery Health Check", "cd-health-check-board.html", "facilitator-guide-cd-health-check.html", "cd-health-check"),
     "roadmap": ("Now · Next · Later Roadmap", "roadmap-board.html", "facilitator-guide-roadmap.html", "roadmap"),
@@ -126,6 +127,7 @@ TAGS |= {k: "lean" for k in ("lean", "waste", "a3", "vsm", "kanban", "cadences",
 
 TAGS["constraint"] = "lean operations management theory of constraints toc goldratt bottleneck utilisation queueing queue kingman"
 TAGS["quality-tradeoffs"] = "architecture architect quality attributes non-functional requirements nfr performance scalability security reliability"
+TAGS["explore"] = "qa quality assurance tester test lead charter session-based exploratory testing bugs"
 TAGS["demand"] = "lean operations management failure demand value demand seddon vanguard support service desk intake requests"
 
 # id, name, what you're there to do, start with (3), also useful
@@ -144,7 +146,7 @@ ROLES = [
      "You own the team's backlog: what comes next, clear enough to build, and accepted when it's done.",
      ["prioritisation", "refinement", "example"],
      ["metrics", "vision", "ost", "roadmap", "epic", "storymap", "splitting", "estimation", "sprint-planning", "sprint-review", "backlog",
-      "forecast", "stakeholder", "jira", "ado", "persona", "experiment", "launch", "events", "release", "testing", "retro", "onboarding",
+      "forecast", "stakeholder", "jira", "ado", "persona", "experiment", "launch", "events", "release", "testing", "explore", "retro", "onboarding",
       "facilitation", "feedback", "event-storming"]),
     ("product", "Product Manager",
      "You decide which problems are worth solving, for whom, and how you'll know it worked.",
@@ -180,12 +182,17 @@ ROLES = [
      "You build capable teams and healthy systems: skills, flow, quality and sensible team boundaries.",
      ["skills", "topology", "kanban"],
      ["metrics", "devops", "slo", "pairing", "ageing", "buffer", "blockers", "ai", "team-charter", "rootcause", "a3", "example", "splitting",
-      "dependency", "health", "impediments", "delivery-metrics", "psych-safety", "coaching", "delegation", "backlog", "vsm", "constraint", "demand", "lean", "waste", "incident", "adr", "quality-tradeoffs", "estimation", "launch", "daily", "refinement", "cadences", "spotter", "leading-safety", "pipeline", "testing", "release", "cd-health", "sdlc", "right-size", "experiment", "onboarding", "user-manual", "conflict", "feedback", "motivation", "design-sprint", "ai-delivery", "event-storming", "cynefin"]),
+      "dependency", "health", "impediments", "delivery-metrics", "psych-safety", "coaching", "delegation", "backlog", "vsm", "constraint", "demand", "lean", "waste", "incident", "adr", "quality-tradeoffs", "estimation", "launch", "daily", "refinement", "cadences", "spotter", "leading-safety", "pipeline", "testing", "explore", "release", "cd-health", "sdlc", "right-size", "experiment", "onboarding", "user-manual", "conflict", "feedback", "motivation", "design-sprint", "ai-delivery", "event-storming", "cynefin"]),
     ("arch", "Software Architect / Solution Architect",
      "You shape how systems fit together, and help teams make technical choices they can live with and change.",
      ["quality-tradeoffs", "adr", "event-storming"],
-     ["topology", "dependency", "cynefin", "premortem", "sdlc", "pipeline", "testing", "release", "slo", "incident",
+     ["topology", "dependency", "cynefin", "premortem", "sdlc", "pipeline", "testing", "explore", "release", "slo", "incident",
       "delivery-metrics", "vsm", "raid", "raci", "stakeholder"]),
+    ("qa", "QA Lead / Test Lead",
+     "You help the team find problems that matter, early, and build quality in rather than checking it in at the end.",
+     ["explore", "testing", "example"],
+     ["release", "pipeline", "cd-health", "quality-tradeoffs", "incident", "rootcause", "a3", "splitting", "refinement",
+      "pairing", "skills", "blockers", "premortem", "slo", "experiment", "sdlc"]),
     ("ops", "Operations Manager / Service Lead",
      "You run an ongoing service: requests keep arriving, and you want them handled well without wearing people out.",
      ["demand", "kanban", "constraint"],
@@ -194,12 +201,12 @@ ROLES = [
     ("ux", "Designer / Business Analyst",
      "You understand users and the problem, and help the team build the right thing, clearly specified.",
      ["ost", "storymap", "example"],
-     ["vision", "splitting", "epic", "sprint-review", "premortem", "pairing", "backlog", "persona", "impact", "facilitation", "refinement", "testing", "sdlc", "experiment", "roadmap", "user-manual", "design-sprint", "bet", "event-storming"]),
+     ["vision", "splitting", "epic", "sprint-review", "premortem", "pairing", "backlog", "persona", "impact", "facilitation", "refinement", "testing", "explore", "sdlc", "experiment", "roadmap", "user-manual", "design-sprint", "bet", "event-storming"]),
     ("team", "Team Member",
      "You do the work, and you help decide how the team works and improves.",
      ["team-charter", "retro", "pairing"],
      ["metrics", "devops", "slo", "ai", "sprint-planning", "sprint-review", "lean-coffee", "skills", "kanban", "buffer", "impediments", "example",
-      "splitting", "health", "psych-safety", "backlog", "estimation", "incident", "facilitation", "adr", "quality-tradeoffs", "launch", "daily", "refinement", "events", "spotter", "pipeline", "testing", "release", "cd-health", "ageing", "experiment", "jira", "ado", "rootcause", "a3", "onboarding", "user-manual", "feedback", "motivation", "design-sprint", "event-storming"]),
+      "splitting", "health", "psych-safety", "backlog", "estimation", "incident", "facilitation", "adr", "quality-tradeoffs", "launch", "daily", "refinement", "events", "spotter", "pipeline", "testing", "explore", "release", "cd-health", "ageing", "experiment", "jira", "ado", "rootcause", "a3", "onboarding", "user-manual", "feedback", "motivation", "design-sprint", "event-storming"]),
 ]
 
 for _id, _n, _d, start, also in ROLES:

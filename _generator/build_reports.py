@@ -238,6 +238,25 @@ REPORTS = [
      "debt that grew or was paid down; and the one decision we need from others. Don't fill gaps with assumptions.",
      "A target nobody measured isn't met. Say so, and say when you'll find out."),
 
+    ("qa", "Release quality note", "What do we know about the quality of this release, and what don't we know?",
+     "The people deciding whether to release", "Each release",
+     ["What was checked, and what it showed", "Serious problems: found, fixed and still open",
+      "What wasn't covered, and why", "Risks you'd watch after release", "Your recommendation, and the decision needed"],
+     ["explore", "testing", "release", "cd-health"],
+     ("Substitutes 1.0 · quality note · 27 May",
+      "Ready for one store behind a flag; both serious findings are fixed, and one question needs a decision.",
+      [("Automated journeys", "12 passing", "run on every merge"),
+       ("Exploratory session, 23 May", "5 findings", "3 bugs, 1 question, 1 idea"),
+       ("Serious bugs", "2 fixed", "diet labels; screen reader; both retested"),
+       ("Not yet covered", "pickers' screen", "explore before the other 11 stores"),
+       ("Rollback", "tested", "on staging; under 5 minutes")],
+      "Decision needed from Priya by 30 May: is it acceptable that a higher swap price first shows at checkout?"),
+     "Using our test results [link], bug tracker [project KEY], exploratory session notes [paste] and the release plan "
+     "[paste], draft a one-page quality note for [release]. Include: what was checked and the result; serious problems "
+     "found, fixed and still open; areas not covered and why; what to watch after release; and any decision needed. "
+     "Don't describe anything as tested unless the evidence shows it.",
+     "Passing tests show only what was checked. Always say what wasn't."),
+
     ("ops", "Monthly service review", "Is the service meeting expectations, and what will we improve next?",
      "The team, the people who send it work, and their manager", "Monthly",
      ["What arrived, and how much of it was failure demand", "Service levels against what was expected",

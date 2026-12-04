@@ -73,6 +73,7 @@ STORY = [
         ("05-16", "16 May", "testing", "What each level of the pyramid tests, seven quality gates, and where to test hardest."),
         ("05-16b", "16 May", "cd-health", "Twelve practices scored: 39 out of 60, up from 33, with flaky tests and monitoring the gaps."),
         ("05-22", "22 May", "demand", "Two weeks of customer service contacts sorted: 64 of 120 are failure demand, most often a missing item with no warning."),
+        ("05-23", "23 May", "explore", "A one-hour exploratory session on substitutes finds a swap that ignores dietary labels; it's fixed before release."),
         ("05-29", "29 May", "constraint", "With sign-off waits gone, testing is now the constraint; the team paces work to it instead of hiring."),
         ("05-20", "20 May", "premortem", "It's 1 October and the subscriptions pilot has failed. Why? Repeat billing tops the list."),
         ("05-21", "21 May", "adkar", "Rolling substitutes out to store pickers: each group's barrier point, and what to do about it."),

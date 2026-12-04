@@ -7046,6 +7046,69 @@ def build_quality_tradeoffs():
                 "target most at risk, and measure whether the design met it.", "\n".join(b))
 
 
+# ---------------------------------------------------------------- exploratory testing
+
+TEST_IDEAS = ["Odd input: blank, huge, emoji, wrong type", "Order: steps skipped, repeated or reversed",
+              "Interruptions: back button, refresh, timeout", "Limits: none, one, many, far too many",
+              "Time: midnight, month end, another time zone", "Failure: slow network, another system down",
+              "People: first-timer, screen reader, keyboard", "Money and data: totals, refunds, who sees what"]
+
+
+def build_exploratory_testing():
+    b = [header("Exploratory Testing Session",
+                "Spend a fixed time investigating one area with a clear mission, note what you see, and talk through what you found.",
+                "Engineering · Test Charters (Elisabeth Hendrickson) · Session-Based Testing (James & Jonathan Bach)",
+                header_fields(["Testers", "Date"]))]
+
+    x, y, w, h = 24, 148, 1632, 130
+    d = BLUE[0]
+    b.append(panel(x, y, w, h, 1, "The Mission", BLUE, "ONE AREA, ONE QUESTION"))
+    b.append(field(x + 18, y + 86, "Explore (area or feature):", x + 560, d))
+    b.append(field(x + 590, y + 86, "With (data, tools, a kind of user):", x + 1090, d))
+    b.append(field(x + 1120, y + 86, "To discover:", x + w - 18, d))
+    b.append(T(x + 18, y + 116, "Time box:", 11, d, weight=600))
+    for j, lab in enumerate(["45 minutes", "60 minutes", "90 minutes"]):
+        b.append(checkbox(x + 110 + j * 150, y + 116, lab, d, 10.5))
+
+    x, y, w, h = 24, 292, 435, 180
+    d = SLATE[0]
+    b.append(panel(x, y, w, h, 2, "Before You Start", SLATE, "FIVE MINUTES"))
+    for i, f in enumerate(["Why here:", "Where and which version:", "Leave out:"]):
+        b.append(field(x + 18, y + 86 + i * 34, f, x + w - 18, d))
+
+    y, h = 486, 276
+    d = PURPLE[0]
+    b.append(panel(x, y, w, h, 3, "Ideas to Try", PURPLE, "TICK WHAT YOU USED"))
+    for i, t in enumerate(TEST_IDEAS):
+        b.append(checkbox(x + 18, y + 80 + i * 24, t, d, 10.5))
+
+    x, y, w, h = 473, 292, 1183, 470
+    d = AMBER[0]
+    b.append(panel(x, y, w, h, 4, "Session Notes", AMBER, "WRITE AS YOU GO, INCLUDING DEAD ENDS"))
+    b.append(table(x + 18, y + 80, [("Time", 100), ("What I tried", 500), ("What I saw", w - 36 - 600)], 11, d, 33))
+
+    y, h = 776, 284
+    x, w = 24, 1082
+    d = RED[0]
+    b.append(panel(x, y, w, h, 5, "What We Found", RED, "BUGS, QUESTIONS AND IDEAS"))
+    b.append(table(x + 18, y + 80, [("Finding", 500), ("Bug, question, idea", 180), ("Harm to users", 170), ("Who takes it", w - 36 - 850)],
+                   5, d, 34))
+
+    x, w = 1120, 536
+    d = EMERALD[0]
+    b.append(panel(x, y, w, h, 6, "Debrief", EMERALD, "TALK IT THROUGH THE SAME DAY"))
+    for i, f in enumerate(["Biggest thing we learned:", "Not covered:", "Check to automate:", "Next mission:", "Time lost to set-up:"]):
+        b.append(field(x + 18, y + 84 + i * 40, f, x + w - 18, d))
+
+    b.append(footer("What could hurt users here that nobody has thought to check?",
+                    "What did we learn that should change what we test, or how we build?",
+                    "Engineering · Exploratory Testing · Learn as You Test"))
+    write_board("exploratory-testing-board", "Exploratory Testing Session",
+                "A3 landscape exploratory testing session board: a mission to explore an area and discover something, set-up, "
+                "test ideas, timed session notes, findings with harm and owner, and a debrief with the next mission.", "\n".join(b))
+
+
+
 # ---------------------------------------------------------------- worked examples
 # Filled-in copies of real boards for a fictional team (the "Basket team" at an online grocery service, the same
 # running example as the Backlog Item Anatomy poster). Each example reads the generated blank board and adds a layer
@@ -9482,6 +9545,42 @@ def example_quality_tradeoffs():
     write_example("quality-tradeoffs-board", "Quality Trade-offs", "".join(L_), ["Substitutes", "7 May"])
 
 
+def example_exploratory_testing():
+    L_ = [hand(after(42, "Explore (area or feature):"), 232, "substitute suggestions", 17),
+          hand(after(614, "With (data, tools, a kind of user):"), 232, "odd stock and real orders", 17),
+          hand(after(1144, "To discover:"), 232, "swaps that would upset shoppers", 17), tick(284, 264)]
+    for i, (lab, v) in enumerate([("Why here:", "new, and a risk on our list"),
+                                  ("Where and which version:", "staging, 1.0 candidate"), ("Leave out:", "payments")]):
+        L_.append(hand(after(42, lab), 376 + i * 34, v, 16))
+    L_ += [tick(42, 566 + i * 24) for i in (0, 2, 3, 5, 6)]
+    for i, (t, tried, saw) in enumerate([
+            ("10:00", "item out of stock, one close match", "swap offered, accepted in one tap"),
+            ("10:08", "item with a nut-free label", "swap offered contains nuts"),
+            ("10:15", "swap that costs more", "new price only shows at checkout"),
+            ("10:24", "every possible swap out of stock", "clear message, order carries on"),
+            ("10:31", "stock data switched off", "no suggestions, reorder works"),
+            ("10:38", "screen reader on the swap screen", "the swap is never announced"),
+            ("10:47", "back button after refusing a swap", "refused item comes back"),
+            ("10:55", "order of 60 items, 12 out", "twelve pop-ups, one after another")]):
+        ry = 403 + i * 33
+        L_ += [hand(497, ry, t, 16), hand(597, ry, tried, 17), hand(1097, ry, saw, 17, "#DC2626" if i in (1, 5) else PEN)]
+    for i, (f, kind, harm, who) in enumerate([
+            ("Swap ignores dietary labels", "bug", "serious", "Sam: today"),
+            ("Screen reader never hears the swap", "bug", "serious", "Mei"),
+            ("Higher price shown too late", "question", "annoying", "Priya"),
+            ("Refused item returns after back", "bug", "annoying", "Ravi"),
+            ("Show all swaps on one screen", "idea", "annoying", "Priya")]):
+        ry = 887 + i * 34
+        L_ += [hand(48, ry, f, 17), hand(548, ry, kind, 17), hand(728, ry, harm, 17, "#DC2626" if harm == "serious" else PEN),
+               hand(898, ry, who, 17)]
+    for i, (lab, v) in enumerate([("Biggest thing we learned:", "labels aren't part of matching"),
+                                  ("Not covered:", "slow phones, pickers' screen"),
+                                  ("Check to automate:", "never swap across diet labels"),
+                                  ("Next mission:", "the pickers' swap screen"), ("Time lost to set-up:", "15 minutes before we began")]):
+        L_.append(hand(after(1138, lab), 858 + i * 40, v, 16))
+    write_example("exploratory-testing-board", "Exploratory Testing Session", "".join(L_), ["Alex and Mei", "23 May"])
+
+
 EXAMPLES = {"team-charter-board": example_team_charter, "sprint-planning-board": example_sprint_planning,
             "prioritisation-board": example_prioritisation, "retro-board-start-stop-continue": example_retro,
             "team-topology-board": example_team_topology, "skills-matrix-board": example_skills_matrix,
@@ -9516,7 +9615,8 @@ EXAMPLES = {"team-charter-board": example_team_charter, "sprint-planning-board":
             "user-manual-board": example_user_manual, "motivation-board": example_motivation,
             "design-sprint-board": example_design_sprint, "ai-delivery-board": example_ai_delivery,
             "find-the-constraint-board": example_find_constraint, "demand-analysis-board": example_demand_analysis,
-            "quality-tradeoffs-board": example_quality_tradeoffs}
+            "quality-tradeoffs-board": example_quality_tradeoffs,
+            "exploratory-testing-board": example_exploratory_testing}
 
 
 if __name__ == "__main__":
@@ -9608,5 +9708,6 @@ if __name__ == "__main__":
     build_find_constraint()
     build_demand_analysis()
     build_quality_tradeoffs()
+    build_exploratory_testing()
     for make in EXAMPLES.values():   # worked examples read the blank boards, so they run last
         make()

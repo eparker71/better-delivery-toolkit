@@ -4826,6 +4826,59 @@ GUIDES += [
 ]
 
 
+GUIDES += [
+    dict(
+        slug="exploratory-testing",
+        title="Exploratory Testing Session Guide",
+        subtitle="How to investigate one area for a fixed time, with a mission, notes and a debrief.",
+        tag="Facilitator Run-Sheet · Engineering · Exploratory Testing",
+        boards=[("Open board", "exploratory-testing-board.html"), ("SVG", "exploratory-testing-board.svg")],
+        lede="What could hurt users here that nobody has thought to check?",
+        intro=("Automated checks confirm what you already expect. <b>Exploratory testing</b> looks for what you didn't: a person "
+               "learns about the software while testing it, and uses each result to decide what to try next. It isn't clicking "
+               "around at random. A short <b>charter</b> gives the session a mission, in the pattern <i>explore this, with that, "
+               "to discover something</i>, which Elisabeth Hendrickson sets out in <i>Explore It!</i>. A fixed time box, notes "
+               "and a debrief come from <b>session-based test management</b>, developed by James and Jonathan Bach. This board "
+               "is a short, plain version of both, and anyone on the team can run it."),
+        glance=[("Duration", "45–90 min,<br>plus a debrief"), ("Group", "1–3, then<br>a short debrief"),
+                ("Use when", "Something is new,<br>risky or puzzling"), ("Output", "Findings, gaps &amp;<br>the next mission")],
+        before=["Print the board at A3 or 11×17, or share it on screen",
+                "Pick one area where a problem would hurt, using your test strategy, recent bugs or what's new",
+                "Set up the environment and test data beforehand, with no real personal data",
+                "Block the time so nobody interrupts, and agree who hears the debrief"],
+        agenda_heads=["Time", "Section", "Facilitator notes"],
+        agenda=[("0–5", "1 · The Mission", "Write the charter. If you can't say what you hope to discover, narrow the area."),
+                ("5–10", "2 · Before You Start", "Note why this area, which version, and what you're leaving out."),
+                ("10–60", "3 · Ideas and 4 · Notes", "Explore. Follow surprises. Write what you tried and saw, including dead ends."),
+                ("60–70", "5 · What We Found", "Sort into bugs, questions and ideas. Judge the harm to users and give each an owner."),
+                ("70–80", "6 · Debrief", "Say what you learned, what you didn't reach, what to automate and what to explore next.")],
+        sections_title="Writing a mission that works",
+        sections_intro="Narrow enough to finish, open enough to be surprised.",
+        sections=[("Too wide", RED, ["“Test the app”"]),
+                  ("Too narrow", ORANGE, ["“Check the button is blue”"]),
+                  ("About risk", PURPLE, ["Explore refunds with part-sent orders to discover wrong totals"]),
+                  ("About people", BLUE, ["Explore sign-up with only a keyboard to discover where people get stuck"]),
+                  ("About failure", FOREST, ["Explore checkout with a slow network to discover double charges"])],
+        tips=[("One mission at a time", "When something else looks interesting, write it down as the next mission and carry on."),
+              ("Pair up", "One drives while the other watches and takes notes. Invite a developer, designer or support person."),
+              ("Note as you go", "Brief notes, screenshots and times are enough. You won't remember the steps an hour later."),
+              ("Follow the surprise", "Something slightly odd often sits next to something worse. Spend a few minutes pulling on it."),
+              ("Debrief the same day", "Talking it through while it's fresh turns notes into decisions, and teaches others how you think."),
+              ("Count learning, not bugs", "A session with no bugs can still be useful. Targets for bug counts invite trivial reports.")],
+        pitfalls=("no mission; only following the happy path; saving all testing for the end of the work; findings with no owner; "
+                  "judging testers by how many bugs they raise; never turning a found bug into an automated check."),
+        after=[("Today", "Fix or log the serious findings, and tell whoever needs to decide about the open questions."),
+               ("This week", "Add automated checks for bugs that could come back."),
+               ("Next session", "Take the next mission, with a different person if you can."),
+               ("Go deeper", "Feed what you learned into the test strategy and the Definition of Done.")],
+        toolkit=("The <a href=\"facilitator-guide-test-strategy.html\">Test Strategy</a> says where the risk is; sessions explore it. "
+                 "Agree expected behaviour earlier with <a href=\"facilitator-guide-example-mapping.html\">Example Mapping</a>, and "
+                 "use what you found in <a href=\"facilitator-guide-release-readiness.html\">Release Readiness &amp; Strategy</a>."),
+        foot="“What did we learn that should change what we test, or how we build?”",
+    ),
+]
+
+
 def render(g, css):
     n = 0
 

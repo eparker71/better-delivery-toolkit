@@ -183,7 +183,9 @@ TERMS = [
     ("Test pyramid", "A guide to balancing automated tests: many fast unit tests, fewer integration tests and a small number of slow "
      "end-to-end tests.", "Popularised by Mike Cohn.", ["testing"]),
     ("Exploratory testing", "People testing the software freely, learning as they go, to find problems that scripted tests don't "
-     "look for.", None, ["testing"]),
+     "look for.", None, ["explore", "testing"]),
+    ("Test charter", "A short mission for a testing session: what to explore, with what, and what you hope to discover.",
+     "Elisabeth Hendrickson, Explore It!", ["explore"]),
     ("Go / no-go", "A short decision, against a checklist agreed in advance, on whether a release goes ahead.", None, ["release"]),
     ("SDLC (software development lifecycle)", "The stages software goes through from idea to use: typically discover, design, build, "
      "test, release, operate and learn. Traditional SDLCs run them once, in order; agile delivery runs the loop many times.", None,
