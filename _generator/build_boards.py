@@ -2876,7 +2876,7 @@ def build_ai_agreement():
     d = PURPLE[0]
     b.append(panel(x, y, w, h, 3, "Quality & Review", PURPLE, "SAME BAR, WHOEVER WROTE IT"))
     for i, m in enumerate(["AI-assisted code gets the same review and tests as any code",
-                           "The person who uses AI owns the result", "Reviewers can ask how output was produced"]):
+                           "A named person owns every result, an agent's included", "Reviewers can ask how output was produced"]):
         b.append(checkbox(x + 18, y + 86 + i * 30, m, d, 11))
     b.append(T(x + 18, y + 190, "Additions to our Definition of Done:", 11, d, weight=600))
     b.append(lines(x + 18, y + 218, x + w - 18, 3, 26))

@@ -534,6 +534,18 @@ What if: The task is urgent, or a mistake would be costly?
 Tools: Delegation Board, Pairing & Mobbing
 Spot it: Unclear decision rights
 
+## Agent work is piling up for review
+Event: Working with AI
+You'll notice: AI agents finish tasks quickly, and a queue of changes waits for someone to check them.
+What's going on: Producing work has become cheaper than checking it. Unreviewed work isn't finished: it ages, drifts out of date and tempts people to approve without reading. The pace of the whole team is set by how much it can properly review.
+Ways to try:
+- Limit how many agent items can be open at once, counting those waiting for review.
+- Book short review slots each day, and clear the oldest item before asking for new work.
+- Give agents smaller tasks with the expected result written first, so each change is quicker to check.
+What if: Only one person knows the area well enough to review it?
+Tools: AI Working Agreement, Kanban Board Design, Ageing WIP & SLE
+Spot it: Too much work in progress
+
 ## The AI gives a different answer each time
 Event: Working with AI
 You'll notice: The same question gets a different reply, and people disagree about which to trust.
