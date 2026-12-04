@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Make print-ready A3 PDFs of every board and poster, in pdf/.
+"""Make print-ready A3 PDFs of every board and poster, in pdf/, then the home page's board pictures (build_thumbs.py).
 
 Needs Google Chrome or Chromium. Not part of build_all.py: PDFs carry creation timestamps, so they can't be rebuilt
 byte-for-byte in CI. Instead pdf/manifest.json records a fingerprint of each board's SVG; this script only remakes
@@ -17,6 +17,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from check_site import find_chrome  # noqa: E402
+import build_thumbs  # noqa: E402
 import paths  # noqa: E402
 
 OUT = Path(__file__).resolve().parent.parent
@@ -86,3 +87,4 @@ def build(force=False):
 
 if __name__ == "__main__":
     build(force="--force" in sys.argv)
+    build_thumbs.build(force="--force" in sys.argv)

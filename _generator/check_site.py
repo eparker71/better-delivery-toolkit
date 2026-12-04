@@ -7,7 +7,7 @@ Checks:
   - every page has a title, a meta description and link-preview metadata
   - every SVG and every part of every Word file is well-formed XML
   - every page in sitemap.xml exists
-  - every board has an up-to-date A3 PDF in pdf/
+  - every board has an up-to-date A3 PDF in pdf/ and preview picture in thumbs/
   - text on one page of each kind meets WCAG AA contrast (needs Chrome)
   - the two cheat sheets have no overflowing panels and print to the expected number of pages
     (needs Google Chrome or Chromium; skipped with a warning if neither is found)
@@ -151,6 +151,16 @@ def check_pdfs():
             fail(f"pdf/{stem}.pdf is missing or out of date (run build_pdfs.py, then build_all.py)")
 
 
+def check_thumbs():
+    """Every board has an up-to-date preview picture (see build_thumbs.py)."""
+    import json
+    from build_thumbs import MANIFEST, THUMBS, boards, fingerprint  # imported here: build_thumbs imports this module
+    manifest = json.loads(MANIFEST.read_text()) if MANIFEST.exists() else {}
+    for svg in boards():
+        if manifest.get(svg.stem) != fingerprint(svg) or not (THUMBS / f"{svg.stem}.webp").exists():
+            fail(f"thumbs/{svg.stem}.webp is missing or out of date (run build_pdfs.py)")
+
+
 def find_chrome():
     for c in ("google-chrome", "google-chrome-stable", "chromium", "chromium-browser",
               "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"):
@@ -259,6 +269,7 @@ if __name__ == "__main__":
     check_xml()
     check_sitemap()
     check_pdfs()
+    check_thumbs()
     check_cheat_sheets()
     check_contrast()
     for w in warnings:

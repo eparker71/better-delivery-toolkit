@@ -320,6 +320,11 @@ FILTER_CSS = """/* roles:css */
 .rolenote.on{display:block;}
 .rolenote a{color:#9A3412;}
 .hidden{display:none !important;}
+.previews{display:flex;gap:7px;align-items:center;order:2;font:500 13.5px 'Geist',system-ui,sans-serif;color:#E2E8F0;cursor:pointer;}
+.previews[hidden]{display:none;}
+.previews input{width:16px;height:16px;margin:0;accent-color:#C2410C;cursor:pointer;}
+.card .th{display:none;width:100%;height:auto;aspect-ratio:660/467;background:#F1F5F9;border-bottom:1px solid var(--rule);}
+body.show-previews .card .th{display:block;}
 @media (max-width:720px){.sections input{width:120px;}.sections .links{padding-right:28px;-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 36px),transparent);}}
 /* /roles:css */
 """
@@ -366,6 +371,31 @@ FILTER_JS = """<!-- roles:js -->
   if(search) search.addEventListener('input', apply);
   note.addEventListener('click',function(e){ if(e.target.hasAttribute('data-clear')){e.preventDefault(); role='all'; if(search) search.value=''; history.replaceState(null,'',location.pathname); apply();} });
   var m=location.hash.match(/role=([a-z-]+)/); if(m) role=m[1]; apply();
+
+  // "Show previews": pictures are only added, and so only downloaded, once someone asks for them; the choice is remembered
+  var box=document.querySelector('.previews input'), added=false;
+  function previews(){
+    if(box.checked && !added){
+      added=true;
+      document.querySelectorAll('.card').forEach(function(c){
+        var a=c.querySelector('a.primary'), f=a && a.getAttribute('href').match(/([^\/]+)\.html$/);
+        if(!f) return;
+        var img=document.createElement('img');
+        img.className='th'; img.alt=''; img.loading='lazy'; img.width=660; img.height=467;
+        img.onerror=function(){img.remove();};
+        img.src='thumbs/'+f[1]+'.webp';
+        c.insertBefore(img, c.querySelector('.body'));
+      });
+    }
+    document.body.classList.toggle('show-previews', box.checked);
+  }
+  try{ box.checked=localStorage.getItem('previews')==='on'; }catch(e){}
+  box.parentNode.hidden=false;
+  box.addEventListener('change',function(){
+    try{ localStorage.setItem('previews', box.checked?'on':'off'); }catch(e){}
+    previews();
+  });
+  previews();
 })();
 </script>
 <!-- /roles:js -->
@@ -383,7 +413,8 @@ def build_index_filter():
     options = "".join(f'<option value="{rid}" data-name="{escape(name)}">{escape(name.split(" / ")[0])}</option>'
                       for rid, name, *_ in ROLES)
     bar = (f'<!-- roles:bar --><label class="rolebar">I\'m a <select><option value="all" data-name="everyone">'
-           f'anyone (all tools)</option>{options}</select></label><!-- /roles:bar -->')
+           f'anyone (all tools)</option>{options}</select></label>'
+           f'<label class="previews" hidden><input type="checkbox" autocomplete="off">Show previews</label><!-- /roles:bar -->')
     s = re.sub(r"[ \t]*<!-- roles:bar -->.*?<!-- /roles:bar -->\n", "", s, flags=re.S)
     assert '<div class="actions">\n' in s, "index.html needs the header's actions row"
     s = s.replace('<div class="actions">\n', '<div class="actions">\n  ' + bar + "\n", 1)
