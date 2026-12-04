@@ -307,25 +307,27 @@ footer{{font:9px 'Geist Mono',monospace;letter-spacing:.08em;color:#5B6B82;text-
 # ------------------------------------------------------------------ index filter
 
 FILTER_CSS = """/* roles:css */
-.rolebar{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;align-items:center;}
-.rolebar span{font:500 9px 'Geist Mono',monospace;letter-spacing:.12em;color:#94A3B8;text-transform:uppercase;margin-right:4px;}
-.rolebar button{font:500 11px 'Geist Mono',monospace;letter-spacing:.04em;color:#fff;background:none;border:1px solid #334155;border-radius:14px;padding:5px 11px;cursor:pointer;}
-.rolebar button:hover{border-color:var(--accent);color:var(--accent);}
-.rolebar button[aria-pressed="true"]{background:#C2410C;border-color:#C2410C;color:#fff;}
+.rolebar{display:flex;gap:8px;align-items:center;order:2;font:500 13.5px 'Geist',system-ui,sans-serif;color:#E2E8F0;}
+.rolebar select{font:500 13.5px 'Geist',system-ui,sans-serif;color:#fff;background:#16243A;border:1px solid #334155;border-radius:999px;padding:8px 12px;cursor:pointer;max-width:240px;}
+.rolebar select:hover,.rolebar select.on{border-color:var(--accent);}
 .sections{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule);}
 .sections .wrap{display:flex;gap:10px;align-items:center;padding-top:8px;padding-bottom:8px;}
-.sections .links{display:flex;gap:2px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:thin;}
-.sections a{flex:none;font:500 11.5px 'Geist',system-ui,sans-serif;color:var(--ink);text-decoration:none;border-radius:6px;padding:5px 7px;white-space:nowrap;}
+.sections .links{display:flex;gap:0;flex:1;min-width:0;overflow-x:auto;scrollbar-width:thin;}
+.sections a{flex:none;font:500 11.5px 'Geist',system-ui,sans-serif;color:var(--ink);text-decoration:none;border-radius:6px;padding:5px 4px;white-space:nowrap;}
 .sections a:hover{background:#F1F5F9;color:#9A3412;}
-.sections input{flex:none;font:13px 'Geist',system-ui,sans-serif;padding:6px 10px;border:1px solid var(--rule);border-radius:6px;width:170px;}
+.sections input{flex:none;font:13px 'Geist',system-ui,sans-serif;padding:6px 10px;border:1px solid var(--rule);border-radius:6px;width:150px;}
 .rolenote{display:none;margin:0 0 4px;font-size:13px;color:var(--muted);}
 .rolenote.on{display:block;}
 .rolenote a{color:#9A3412;}
 .hidden{display:none !important;}
 @media (max-width:720px){.sections input{width:120px;}.sections .links{padding-right:28px;-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 36px),transparent);}}
-@media (max-width:640px){.rolebar{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-right:32px;-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 36px),transparent);}.rolebar::-webkit-scrollbar{display:none;}.rolebar span,.rolebar button{flex:none;white-space:nowrap;}}
 /* /roles:css */
 """
+
+# one colour per home page section (h2 id -> colour): the card bars, the heading marker and the section menu dot
+SECTION_COLOURS = {"setup": "#2563EB", "decide": "#7C3AED", "breakdown": "#0891B2", "iterate": "#059669",
+                   "flow": "#CA8A04", "engineering": "#64748B", "improve": "#65A30D", "project": "#B91C1C",
+                   "teams": "#DB2777", "lead": "#0C1A2E", "facilitate": "#EA580C"}
 
 # short labels for the sticky section menu (h2 id -> label); falls back to the full heading
 SHORT = {"setup": "Team set-up", "decide": "What to build", "breakdown": "Break down", "iterate": "Events",
@@ -335,11 +337,12 @@ SHORT = {"setup": "Team set-up", "decide": "What to build", "breakdown": "Break 
 FILTER_JS = """<!-- roles:js -->
 <script>
 (function(){
-  var buttons=document.querySelectorAll('.rolebar button'), note=document.querySelector('.rolenote'),
+  var pick=document.querySelector('.rolebar select'), note=document.querySelector('.rolenote'),
       search=document.querySelector('.sections input'), role='all';
   function apply(){
     var q=(search && search.value || '').trim().toLowerCase();
-    buttons.forEach(function(b){b.setAttribute('aria-pressed', String(b.dataset.role===role));});
+    pick.value=role; if(pick.value!==role){role='all'; pick.value=role;}
+    pick.classList.toggle('on', role!=='all');
     document.querySelectorAll('.card').forEach(function(c){
       var r=(c.dataset.roles||'').split(' '), okRole=role==='all' || r.indexOf(role)>=0,
           okText=!q || c.textContent.toLowerCase().indexOf(q)>=0;
@@ -350,15 +353,16 @@ FILTER_JS = """<!-- roles:js -->
       h.classList.toggle('hidden', !any); if(g) g.classList.toggle('hidden', !any);
       var link=document.querySelector('.sections a[href="#'+h.id+'"]'); if(link) link.classList.toggle('hidden', !any);
     });
-    var b=document.querySelector('.rolebar button[data-role="'+role+'"]'), parts=[];
+    var b=pick.options[pick.selectedIndex], parts=[];
     if(role!=='all' && b) parts.push('Showing tools for <b>'+b.dataset.name+'</b>. <a href="start-here-by-role.html#'+role+'">Where to start</a>');
     if(q) parts.push('Matching “'+q.replace(/[<>&]/g,'')+'”');
+    document.querySelectorAll('main .daily').forEach(function(d){d.classList.toggle('hidden', parts.length>0);});
     if(parts.length){ note.innerHTML=parts.join(' · ')+' · <a href="#" data-clear>Show all</a>'; note.classList.add('on'); }
     else note.classList.remove('on');
   }
-  buttons.forEach(function(b){b.addEventListener('click',function(){
-    role=b.dataset.role; history.replaceState(null,'',role==='all'?location.pathname:'#role='+role); apply();
-  });});
+  pick.addEventListener('change',function(){
+    role=pick.value; history.replaceState(null,'',role==='all'?location.pathname:'#role='+role); apply();
+  });
   if(search) search.addEventListener('input', apply);
   note.addEventListener('click',function(e){ if(e.target.hasAttribute('data-clear')){e.preventDefault(); role='all'; if(search) search.value=''; history.replaceState(null,'',location.pathname); apply();} });
   var m=location.hash.match(/role=([a-z-]+)/); if(m) role=m[1]; apply();
@@ -375,13 +379,14 @@ def build_index_filter():
     s = re.sub(r"/\* roles:css \*/.*?/\* /roles:css \*/\n", "", s, flags=re.S)
     s = s.replace("</style>", FILTER_CSS + "</style>", 1)
 
-    # chips in the header
-    chips = "".join(f'<button type="button" data-role="{rid}" data-name="{escape(name)}">{escape(name.split(" / ")[0])}</button>'
-                    for rid, name, *_ in ROLES)
-    bar = (f'<!-- roles:bar --><div class="rolebar"><span>I\'m a…</span><button type="button" data-role="all" '
-           f'data-name="everyone">All tools</button>{chips}</div><!-- /roles:bar -->')
-    s = re.sub(r"\n*<!-- roles:bar -->.*?<!-- /roles:bar -->\n", "\n", s, flags=re.S)
-    s = s.replace("</div></header>", bar + "\n</div></header>", 1)
+    # role dropdown in the header
+    options = "".join(f'<option value="{rid}" data-name="{escape(name)}">{escape(name.split(" / ")[0])}</option>'
+                      for rid, name, *_ in ROLES)
+    bar = (f'<!-- roles:bar --><label class="rolebar">I\'m a <select><option value="all" data-name="everyone">'
+           f'anyone (all tools)</option>{options}</select></label><!-- /roles:bar -->')
+    s = re.sub(r"[ \t]*<!-- roles:bar -->.*?<!-- /roles:bar -->\n", "", s, flags=re.S)
+    assert '<div class="actions">\n' in s, "index.html needs the header's actions row"
+    s = s.replace('<div class="actions">\n', '<div class="actions">\n  ' + bar + "\n", 1)
 
     # sticky section menu with search, built from the h2 ids in <main>
     heads = re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', s)
@@ -390,6 +395,20 @@ def build_index_filter():
            f'<input type="search" placeholder="Search tools…" aria-label="Search tools"></div></nav><!-- /roles:nav -->')
     s = re.sub(r"<!-- roles:nav -->.*?<!-- /roles:nav -->\n", "", s, flags=re.S)
     s = s.replace("</div></header>\n", "</div></header>\n" + nav + "\n", 1)
+
+    # one colour per section
+    missing = [hid for hid, _ in heads if hid not in SECTION_COLOURS]
+    assert not missing, f"give these home page sections a colour in SECTION_COLOURS: {missing}"
+    colour_css = "/* roles:colours */\nmain h2::before{content:\"\";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:8px;}\n.sections a::before{content:\"\";display:inline-block;width:7px;height:7px;border-radius:2px;margin-right:4px;}\n"
+    colour_css += "".join(f'main h2#{hid}::before,.sections a[href="#{hid}"]::before{{background:{SECTION_COLOURS[hid]};}}\n'
+                          for hid, _ in heads) + "/* /roles:colours */\n"
+    s = re.sub(r"/\* roles:colours \*/.*?/\* /roles:colours \*/\n", "", s, flags=re.S)
+    s = s.replace("</style>", colour_css + "</style>", 1)
+    parts = re.split(r'(<h2 id="[^"]+">)', s)
+    for i in range(1, len(parts), 2):
+        hid = re.search(r'id="([^"]+)"', parts[i]).group(1)
+        parts[i + 1] = re.sub(r'(<div class="bar" style="background:)#[0-9A-Fa-f]{6}', lambda m: m.group(1) + SECTION_COLOURS[hid], parts[i + 1])
+    s = "".join(parts)
 
     # note above the first section
     s = re.sub(r'<p class="rolenote"></p>\n', "", s)

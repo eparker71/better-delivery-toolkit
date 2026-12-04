@@ -26,15 +26,15 @@ TIPS_PER_GUIDE = 2   # keeps the home page light: every tip would add about 120 
 SEED = "2026"
 
 CSS = """/* nudge:css */
-.nudge{display:block;margin-top:20px;max-width:760px;padding:12px 16px;border:1px solid #334155;border-left:4px solid var(--accent);border-radius:8px;background:rgba(255,255,255,.05);font-size:13.5px;line-height:1.5;}
-.nudge .nk{display:block;font:500 9px 'Geist Mono',monospace;letter-spacing:.14em;color:#FDBA74;text-transform:uppercase;margin-bottom:4px;}
-.nudge .nt{color:#fff;font-weight:600;margin-right:6px;}
-.nudge .nx{color:#CBD5E1;}
-.nudge .ns{display:block;margin-top:6px;font:italic 15px/1.3 'Instrument Serif',Georgia,serif;color:#94A3B8;}
+.nudge{display:block;margin:28px 0 0;padding:12px 16px;border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:8px;background:#fff;font-size:13.5px;line-height:1.5;}
+.nudge .nk{display:block;font:500 11px 'Geist Mono',monospace;letter-spacing:.14em;color:#9A3412;text-transform:uppercase;margin-bottom:4px;}
+.nudge .nt{color:var(--ink);font-weight:600;margin-right:6px;}
+.nudge .nx{color:#334155;}
+.nudge .ns{display:block;margin-top:6px;font:italic 15px/1.3 'Instrument Serif',Georgia,serif;color:var(--muted);}
 .nudge .nlinks{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin-top:8px;font-size:12.5px;}
-.nudge a{color:#FDBA74;}
-.nudge button{font:500 11px 'Geist Mono',monospace;letter-spacing:.04em;color:#fff;background:none;border:1px solid #334155;border-radius:14px;padding:4px 11px;cursor:pointer;}
-.nudge button:hover{border-color:var(--accent);color:var(--accent);}
+.nudge a{color:#9A3412;}
+.nudge button{font:500 11px 'Geist Mono',monospace;letter-spacing:.04em;color:var(--ink);background:none;border:1px solid #CBD5E1;border-radius:14px;padding:4px 11px;cursor:pointer;}
+.nudge button:hover{border-color:var(--accent);color:#9A3412;}
 .nudge button[hidden]{display:none;}
 /* /nudge:css */
 """
@@ -57,7 +57,7 @@ def pool():
 def build():
     items = pool()
     first = items[0]
-    banner = (f'<!-- nudge:banner --><aside class="nudge" aria-label="Try this today"><span class="nk">Try this today</span>'
+    banner = (f'<!-- nudge:banner --><aside class="nudge daily" aria-label="Try this today"><span class="nk">Try this today</span>'
               f'<span aria-live="polite"><b class="nt">{escape(first["t"])}</b><span class="nx">{escape(first["x"])}</span></span>'
               f'<span class="ns">{escape(STEM)}</span>'
               f'<span class="nlinks"><a class="nl" href="{escape(first["h"])}">{escape(first["l"])} →</a>'
@@ -78,8 +78,10 @@ def build():
     s = re.sub(r"/\* nudge:css \*/.*?/\* /nudge:css \*/\n", "", s, flags=re.S)
     s = s.replace("</style>", CSS + "</style>", 1)
     s = re.sub(r"<!-- nudge:banner -->.*?<!-- /nudge:banner -->\n?", "", s, flags=re.S)
-    assert "<!-- roles:bar -->" in s, "run build_roles.py first: the banner sits above its role bar"
-    s = s.replace("<!-- roles:bar -->", banner + "\n<!-- roles:bar -->", 1)
+    heads = list(re.finditer(r'[ \t]*<h2 id="', s))
+    assert len(heads) > 1, "index.html needs at least two sections: the banner sits below the first"
+    at = heads[1].start()
+    s = s[:at] + banner + "\n" + s[at:]
     s = re.sub(r"<!-- nudge:js -->.*?<!-- /nudge:js -->\n", "", s, flags=re.S)
     s = s.replace("</body>", js + "</body>", 1)
     paths.write_page("index.html", s)

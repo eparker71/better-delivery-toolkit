@@ -147,14 +147,14 @@ def home_line():
     newest = max(NEWS, key=lambda n: n[1])
     nid, shown, title = newest[0], newest[2], newest[3]
     block = (
-        '<!-- news:line --><style>.newsline{max-width:760px;margin:10px 0 0;font-size:13px;line-height:1.5;color:#94A3B8;}'
+        '<!-- news:line --><style>.newsline{margin:10px 0 0;font-size:13px;line-height:1.5;color:var(--muted);}'
         '.newsline[hidden]{display:none;}.newsline b{font:600 9.5px \'Geist Mono\',monospace;letter-spacing:.14em;'
-        'text-transform:uppercase;color:#FDBA74;margin-right:8px;}.newsline a{color:#E2E8F0;}.newsline a:hover{color:#FDBA74;}'
+        'text-transform:uppercase;color:#9A3412;margin-right:8px;}.newsline a{color:var(--ink);}.newsline a:hover{color:#9A3412;}'
         '@media print{.newsline{display:none;}}</style>'
-        f'<p class="newsline" hidden><b>In the news</b><a href="news.html#{nid}">{escape(title)}</a> · {escape(shown)} · '
+        f'<p class="newsline daily" hidden><b>In the news</b><a href="news.html#{nid}">{escape(title)}</a> · {escape(shown)} · '
         '<a href="news.html">All delivery news →</a></p>'
         f'<script>if(Date.now()-Date.UTC({CHECKED.year},{CHECKED.month - 1},{CHECKED.day})<={STALE_DAYS}*864e5)'
-        'document.querySelector(".newsline").hidden=false;</script><!-- /news:line -->\n')
+        'document.querySelector("p.newsline").hidden=false;</script><!-- /news:line -->\n')
     s = re.sub(r"<!-- news:line -->.*?<!-- /news:line -->\n?", "", paths.read_index(), flags=re.S)
     s, n = re.subn(r"<!-- /nudge:banner -->\n?", lambda m: "<!-- /nudge:banner -->\n" + block, s, count=1)
     assert n == 1, "index.html has no “Try this today” banner to put the news line under"
