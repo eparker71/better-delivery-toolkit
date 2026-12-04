@@ -119,6 +119,16 @@ Longer term:
 - Automate the manual steps, starting with the one that causes most delay or errors.
 Tools: Delivery Pipeline Canvas, Release Readiness & Strategy, Continuous Delivery Health Check, Delivery Metrics & Tech Debt
 
+## Nobody agrees how good the design needs to be
+You'll notice: "it must be fast, secure and cheap", long design arguments, and problems with speed or reliability that surface late.
+First moves:
+- Describe a really bad day for the people who depend on it, then work back to a number that would prevent it.
+- Rank the qualities that matter, with no ties, and talk about where people disagree.
+Longer term:
+- Write down what you chose to give up, and why, so it can be revisited.
+- Measure the targets once it's live, and keep or change them.
+Tools: Quality Trade-offs, Architecture Decision Record, Pre-mortem
+
 ## Bugs keep reaching production
 You'll notice: users find problems before the team does, hotfixes interrupt planned work, and testing happens in a rush at the end.
 First moves:

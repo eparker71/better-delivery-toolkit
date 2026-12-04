@@ -35,6 +35,7 @@ NEEDS = [
     ("priorities", "Priorities keep changing under us", "A senior stakeholder keeps overriding priorities", []),
     ("teams", "Teams keep blocking each other", "Teams keep blocking each other", []),
     ("release", "Releases are slow or scary", "Releases are slow, scary and happen late at night", []),
+    ("design", "We can't agree how good the design needs to be", "Nobody agrees how good the design needs to be", []),
     ("quality", "Bugs keep reaching users", "Bugs keep reaching production", []),
     ("retro", "Our retros have gone stale", "Retrospectives have gone stale", []),
     ("morale", "Morale is low", "Morale is low and people seem disengaged", []),

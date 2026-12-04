@@ -363,6 +363,7 @@ Ways to try:
 - Build the cheapest rough version of the riskiest part and measure it before agreeing the target.
 What if: The deadline is fixed and one target can't be met by then?
 Tools: Quality Trade-offs, Architecture Decision Record
+Bigger version: Nobody agrees how good the design needs to be
 
 ## The board doesn't look like how we work
 Event: Board & flow
