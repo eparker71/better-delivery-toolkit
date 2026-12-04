@@ -77,7 +77,7 @@ footer{font:9px 'Geist Mono',monospace;letter-spacing:.08em;color:#5B6B82;text-a
   <a class="back" href="index.html">← All tools</a>
   <h1>Reports by Role</h1>
   <p>One report for each role in the <a href="start-here-by-role.html">role guide</a>: the question it answers, who it's for, what goes in it, an example filled in for the fictional <a href="basket-team-story.html">Basket team</a>, and an AI prompt to build it from your Jira, Azure DevOps or Confluence data with Atlassian Rovo, Microsoft Copilot or a similar assistant. More everyday prompts are in the <a href="prompt-library.html">Prompt Library</a>.</p>
-  <nav class="chips" aria-label="Roles"><a href="#sm">Scrum Master</a><a href="#coach">Agile Coach</a><a href="#po">Product Owner</a><a href="#product">Product Manager</a><a href="#pm">Project Manager</a><a href="#program">Program Manager</a><a href="#rte">Release Train Engineer</a><a href="#portfolio">Portfolio Manager</a><a href="#leader">Executive</a><a href="#eng">Engineering Manager</a><a href="#ux">Designer</a><a href="#team">Team Member</a></nav>
+  <nav class="chips" aria-label="Roles"><a href="#sm">Scrum Master</a><a href="#coach">Agile Coach</a><a href="#po">Product Owner</a><a href="#product">Product Manager</a><a href="#pm">Project Manager</a><a href="#program">Program Manager</a><a href="#rte">Release Train Engineer</a><a href="#portfolio">Portfolio Manager</a><a href="#leader">Executive</a><a href="#eng">Engineering Manager</a><a href="#ops">Operations Manager</a><a href="#ux">Designer</a><a href="#team">Team Member</a></nav>
 </div></header>
 <main><div class="wrap">
 <div class="rules">
@@ -357,6 +357,33 @@ footer{font:9px 'Geist Mono',monospace;letter-spacing:.08em;color:#5B6B82;text-a
     <button type="button" onclick="(function(b){var t=b.parentNode.querySelector(&#x27;pre&#x27;).textContent;navigator.clipboard.writeText(t).then(function(){var o=b.textContent;b.textContent=&#x27;Copied ✓&#x27;;setTimeout(function(){b.textContent=o},2000)})})(this)">Copy prompt</button>
     <p class="watch"><b>Watch out:</b> These are team and system measures. Never break them down by person, or people will start gaming them.</p>
     <p class="more"><a href="start-here-by-role.html#eng">More tools for this role →</a></p>
+  </div>
+</section>
+<section class="rp" id="ops">
+  <p class="role">Operations Manager / Service Lead</p>
+  <h2>Monthly service review</h2>
+  <p class="q">“Is the service meeting expectations, and what will we improve next?”</p>
+  <div class="cols">
+    <div>
+      <p class="lbl">Who it's for</p><p>The team, the people who send it work, and their manager</p>
+      <p class="lbl">How often</p><p>Monthly</p>
+      <p class="lbl">What goes in it</p><ul><li>What arrived, and how much of it was failure demand</li><li>Service levels against what was expected</li><li>Where work queues, and what limits the flow</li><li>Incidents, cost and what users think</li><li>One improvement to try, and whether the last one worked</li></ul>
+      <p class="lbl">Draws on</p><p class="tools"><a href="boards/kanban-cadences-board.html">Kanban Cadences</a> · <a href="boards/demand-analysis-board.html">Demand Analysis</a> · <a href="boards/find-the-constraint-board.html">Find the Constraint</a> · <a href="boards/ageing-wip-board.html">Ageing WIP &amp; SLE</a></p>
+    </div>
+    <figure class="ex" aria-label="Example: Monthly service review for the Basket team">
+      <p class="tag">Example · fictional Basket team</p>
+      <p class="eh">Store Platform · service review · 15 May</p>
+      <p class="hl">Requests are taking longer than expected, and blocked time is the biggest gap; finish ageing work first.</p>
+      <table><tr><th scope="row">Lead time (85th percentile)</th><td><b>7 days</b></td><td>we expect 5; split big requests</td></tr><tr><th scope="row">Finished per week</th><td><b>7</b></td><td>we expect 8</td></tr><tr><th scope="row">Items past their SLE</th><td><b>3</b></td><td>we expect none</td></tr><tr><th scope="row">Blocked time</th><td><b>15%</b></td><td>we expect under 10%; track waits on vendors</td></tr><tr><th scope="row">Customer satisfaction</th><td><b>3.8 out of 5</b></td><td>we expect 4; ask Checkout what&#x27;s missing</td></tr><tr><th scope="row">Cost per order</th><td><b>£0.05</b></td><td>we expect £0.04; take it to the cost review</td></tr></table>
+      <p class="nx">Next: swarm on anything past its SLE before pulling new work.</p>
+    </figure>
+  </div>
+  <div class="pr">
+    <p class="lbl">Prompt to build it</p>
+    <pre>Using our ticket or work system [name it and the queue or project] for [month], draft a one-page service review. Include: requests received and finished each week; a sample of what arrived, sorted into value demand and failure demand, with the biggest types; the 85th percentile lead time against our expectation of [N] days; items open longer than that; blocked time and its causes; incidents; and customer feedback: [paste]. Compare with the last three months, say where work is queueing, and suggest one improvement with a way to tell whether it worked. Show the query or filter you used (for example, the JQL) and the count behind each figure, so I can check them. List any assumptions you made, and ask me questions if anything is unclear.</pre>
+    <button type="button" onclick="(function(b){var t=b.parentNode.querySelector(&#x27;pre&#x27;).textContent;navigator.clipboard.writeText(t).then(function(){var o=b.textContent;b.textContent=&#x27;Copied ✓&#x27;;setTimeout(function(){b.textContent=o},2000)})})(this)">Copy prompt</button>
+    <p class="watch"><b>Watch out:</b> A few weeks&#x27; movement may be ordinary variation. Look at the trend before explaining a change, and keep the figures to the service, never individuals.</p>
+    <p class="more"><a href="start-here-by-role.html#ops">More tools for this role →</a></p>
   </div>
 </section>
 <section class="rp" id="ux">

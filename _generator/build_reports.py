@@ -218,6 +218,29 @@ REPORTS = [
      "was paid down. Say how each figure was calculated.",
      "These are team and system measures. Never break them down by person, or people will start gaming them."),
 
+    ("ops", "Monthly service review", "Is the service meeting expectations, and what will we improve next?",
+     "The team, the people who send it work, and their manager", "Monthly",
+     ["What arrived, and how much of it was failure demand", "Service levels against what was expected",
+      "Where work queues, and what limits the flow", "Incidents, cost and what users think",
+      "One improvement to try, and whether the last one worked"],
+     ["cadences", "demand", "constraint", "ageing"],
+     ("Store Platform · service review · 15 May",
+      "Requests are taking longer than expected, and blocked time is the biggest gap; finish ageing work first.",
+      [("Lead time (85th percentile)", "7 days", "we expect 5; split big requests"),
+       ("Finished per week", "7", "we expect 8"),
+       ("Items past their SLE", "3", "we expect none"),
+       ("Blocked time", "15%", "we expect under 10%; track waits on vendors"),
+       ("Customer satisfaction", "3.8 out of 5", "we expect 4; ask Checkout what's missing"),
+       ("Cost per order", "£0.05", "we expect £0.04; take it to the cost review")],
+      "Next: swarm on anything past its SLE before pulling new work."),
+     "Using our ticket or work system [name it and the queue or project] for [month], draft a one-page service review. "
+     "Include: requests received and finished each week; a sample of what arrived, sorted into value demand and failure "
+     "demand, with the biggest types; the 85th percentile lead time against our expectation of [N] days; items open "
+     "longer than that; blocked time and its causes; incidents; and customer feedback: [paste]. Compare with the last "
+     "three months, say where work is queueing, and suggest one improvement with a way to tell whether it worked.",
+     "A few weeks' movement may be ordinary variation. Look at the trend before explaining a change, and keep the figures "
+     "to the service, never individuals."),
+
     ("ux", "Discovery summary", "What have we learned about users, and what does it change?",
      "The product trio, the team and stakeholders", "After each round of research or testing",
      ["What we set out to learn", "What we did, and with whom", "What we found, with the evidence",
