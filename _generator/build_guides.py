@@ -4771,6 +4771,61 @@ GUIDES += [
 ]
 
 
+GUIDES += [
+    dict(
+        slug="quality-tradeoffs",
+        title="Quality Trade-offs Guide",
+        subtitle="How to agree how fast, reliable or secure something needs to be, and what you'll give up to get it.",
+        tag="Facilitator Run-Sheet · Engineering · Quality Attributes",
+        boards=[("Open board", "quality-tradeoffs-board.html"), ("SVG", "quality-tradeoffs-board.svg")],
+        lede="What would we be willing to be worse at, so that this can be better?",
+        intro=("Everyone wants a system that is fast, reliable, secure, easy to change and cheap to run. No design gives all of "
+               "these in full, so if the choice isn't made openly it gets made by accident. Architects call these "
+               "<b>quality attributes</b>. Writing each one as a <b>scenario</b>, a situation, the response you want and a number, "
+               "is an approach set out by Len Bass, Paul Clements and Rick Kazman in <i>Software Architecture in Practice</i>; "
+               "this board is a short, plain version of the idea. It ranks the qualities, makes the top ones testable, states "
+               "what you'll give up, and comes back to check whether the targets were met."),
+        glance=[("Duration", "60–90 min"), ("Group", "4–8: engineers,<br>product and operations"),
+                ("Use when", "Before a design<br>or a big change"), ("Output", "Ranked qualities,<br>targets &amp; trade-offs")],
+        before=["Print the board at A3 or 11×17, or share it on screen",
+                "Agree which system or change you're talking about, and bring a rough sketch of it",
+                "Gather what you already know: current response times, outages, complaints and costs",
+                "Invite someone who uses it or supports users, and someone who runs it, as well as those who build it"],
+        agenda_heads=["Time", "Section", "Facilitator notes"],
+        agenda=[("0–10", "1 · What Is It For?", "Name who depends on it and describe a really bad day for them."),
+                ("10–30", "2 · Rank What Matters", "Each person ranks alone, then compare. Talk about the widest gaps. No ties."),
+                ("30–55", "3 · Make Them Testable", "Write a scenario for the top three to five. Push for a number."),
+                ("55–70", "4 · Give Something Up", "For each hard choice, say what you favour, over what, and what it costs. Name who agreed."),
+                ("70–85", "5 · Where Could It Fail?", "Walk the sketch through each scenario. Pick the shakiest and a cheap way to test it."),
+                ("85–90", "6 · Did We Get It?", "Copy the targets across and book a date to measure them.")],
+        sections_title="Turning wishes into targets",
+        sections_intro="A target needs a situation and a number. Adjust these to your own users and system.",
+        sections=[("Fast", BLUE, ["At the busiest hour, results show within 2 seconds"]),
+                  ("Reliable", FOREST, ["If a supplier's service is down, people can still order"]),
+                  ("Secure", RED, ["A leaked password alone can't open an account"]),
+                  ("Easy to change", PURPLE, ["A new payment method takes under 2 weeks"]),
+                  ("Affordable", AMBER, ["Running cost stays under £0.05 an order"])],
+        tips=[("Rank without ties", "If everything is first, nothing is. Forcing an order brings out the disagreement while it's still cheap to settle."),
+              ("Ask for the bad day", "People struggle to name a target but can describe what would hurt. Work back from that to a number."),
+              ("Price the target", "Ask what a tighter number would cost. A target often relaxes once its price is visible."),
+              ("Guess, then measure", "A rough number you can test beats no number. Mark guesses, and replace them with measurements."),
+              ("Name what loses", "A trade-off with nothing on the losing side is a wish. Write what will be worse, and who accepted it."),
+              ("Come back to it", "Measure once it's live. A target that was missed, or never mattered, should change.")],
+        pitfalls=("ranking everything high; words like “scalable” with no number; engineers deciding alone what the business will "
+                  "give up; targets copied from a much bigger company; never measuring them afterwards."),
+        after=[("This week", "Run the cheapest test of the riskiest target, and record any big choice as a decision record."),
+               ("As you build", "Turn targets into automated checks or alerts where you can."),
+               ("After release", "Measure each target, and keep or change it."),
+               ("Go deeper", "Use SLOs and error budgets for the reliability targets you need to watch continuously.")],
+        toolkit=("Quality trade-offs set what a design must achieve. Record the choices that follow in an "
+                 "<a href=\"facilitator-guide-adr.html\">Architecture Decision Record</a>, check them in the "
+                 "<a href=\"facilitator-guide-test-strategy.html\">Test Strategy</a>, and watch reliability with "
+                 "<a href=\"facilitator-guide-slo-error-budget.html\">SLOs &amp; Error Budgets</a>."),
+        foot="“How will we know, once it's live, whether the design delivers what we agreed?”",
+    ),
+]
+
+
 def render(g, css):
     n = 0
 

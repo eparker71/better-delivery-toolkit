@@ -75,6 +75,7 @@ EXAMPLES = [("team-charter", "Team Charter", "A new team's purpose, values, agre
             ("persona", "Persona & Journey Map", "A busy parent's weekly shop in five stages, with the emotion line, pain points and opportunities."),
             ("impact", "Impact Map", "One goal, three actors, six behaviour changes and the deliverables that could cause them."),
             ("estimation", "Estimation", "Planning poker rounds, T-shirt sizes, an affinity line with boundaries, and reference items."),
+            ("quality-tradeoffs", "Quality Trade-offs", "Substitutes: qualities ranked, targets made testable, what was given up and what was measured."),
             ("adr", "Architecture Decision Record", "Reading stock data from a replica: context, drivers, three options and the trade-offs."),
             ("experiment", "1% Experiment Canvas", "Example Mapping before planning, tested for two iterations: rework fell from 4 in 9 to 1 in 10."),
             ("rootcause", "Root Cause Analysis", "Wrong promo prices, traced through a fishbone and five whys to copied price rules with no owner."),

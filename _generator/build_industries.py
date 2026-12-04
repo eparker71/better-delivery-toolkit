@@ -26,7 +26,7 @@ INDUSTRIES = [
      "Most of the toolkit was written with you in mind. Work is uncertain, you can release often, and feedback is fast "
      "if you build for it. The risk is busyness: shipping lots of output without checking that it changed anything.",
      ["ost", "example", "pipeline"],
-     ["slo", "devops", "storymap", "refinement", "testing", "release", "cd-health", "adr", "event-storming", "delivery-metrics",
+     ["slo", "devops", "storymap", "refinement", "testing", "release", "cd-health", "adr", "quality-tradeoffs", "event-storming", "delivery-metrics",
       "incident", "ai-delivery"],
      [("Increment", "release, version"), ("Spike", "time-boxed investigation"), ("Definition of Done", "release checklist"),
       ("Technical debt", "the cost of shortcuts, to non-technical people")],

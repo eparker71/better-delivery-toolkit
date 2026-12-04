@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quality Trade-offs Guide</title>
+<!-- meta -->
+<meta name="description" content="How to agree how fast, reliable or secure something needs to be, and what you&#x27;ll give up to get it.">
+<link rel="canonical" href="https://eparker71.github.io/better-delivery-toolkit/guides/facilitator-guide-quality-tradeoffs.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Better Delivery Toolkit">
+<meta property="og:title" content="Quality Trade-offs Guide · Better Delivery Toolkit">
+<meta property="og:description" content="How to agree how fast, reliable or secure something needs to be, and what you&#x27;ll give up to get it.">
+<meta property="og:url" content="https://eparker71.github.io/better-delivery-toolkit/guides/facilitator-guide-quality-tradeoffs.html">
+<meta property="og:image" content="https://eparker71.github.io/better-delivery-toolkit/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script data-goatcounter="https://eparker71.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<!-- /meta -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500;600&amp;display=swap">
+<style>
+:root{
+  --accent:#eb6c36; --navy:#0C1A2E; --ink:#1E293B; --muted:#5B6B82; --rule:#E2E8F0; --paper:#FFFFFF;
+  --serif:'Instrument Serif',Georgia,serif; --sans:'Geist',Inter,system-ui,sans-serif; --mono:'Geist Mono',Consolas,monospace;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;background:#B0BEC5;}
+body{font-family:var(--sans);color:var(--ink);font-size:13px;line-height:1.55;padding:24px 16px;}
+.page{max-width:820px;margin:0 auto 24px;background:var(--paper);box-shadow:0 12px 40px rgba(0,0,0,.22);}
+.masthead{background:var(--navy);border-top:4px solid var(--accent);color:#fff;padding:28px 40px 26px;position:relative;}
+.badge{position:absolute;top:14px;right:24px;font:500 8.5px var(--mono);letter-spacing:.10em;color:var(--accent);background:rgba(235,108,54,.18);padding:5px 12px;border-radius:11px;}
+.masthead h1{font:400 40px/1.05 var(--serif);margin:14px 0 8px;}
+.masthead p{margin:0;color:#94A3B8;font-size:13.5px;}
+.masthead .tag{margin-top:8px;font:9px var(--mono);color:#94A3B8;letter-spacing:.06em;}
+.content{padding:28px 40px 36px;}
+h2{font:400 26px/1.15 var(--serif);margin:30px 0 10px;display:flex;align-items:baseline;gap:10px;}
+h2 .n{font:600 11px var(--sans);color:#fff;background:var(--navy);border-radius:50%;width:22px;height:22px;display:inline-flex;align-items:center;justify-content:center;flex:none;transform:translateY(-3px);}
+h3{font:600 13px var(--sans);margin:16px 0 6px;}
+p{margin:6px 0 10px;}
+.lede{font:italic 400 19px/1.35 var(--serif);color:var(--ink);border-left:4px solid var(--accent);padding:2px 0 2px 16px;margin:4px 0 20px;}
+.glance{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0 6px;}
+.glance div{background:#F8FAFC;border:1px solid var(--rule);border-radius:8px;padding:10px 12px;}
+.glance b{display:block;font:500 8.5px var(--mono);letter-spacing:.12em;color:var(--muted);text-transform:uppercase;margin-bottom:3px;}
+.glance span{font-weight:600;font-size:13px;}
+ul.check{list-style:none;padding:0;margin:6px 0;columns:2;column-gap:28px;}
+ul.check li{padding-left:22px;position:relative;margin-bottom:5px;break-inside:avoid;}
+ul.check li::before{content:"";position:absolute;left:0;top:3px;width:11px;height:11px;border:1.4px solid var(--ink);border-radius:2px;opacity:.55;}
+table{width:100%;border-collapse:collapse;margin:10px 0 4px;font-size:12.5px;}
+th{font:600 9px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--ink);text-align:left;padding:8px 10px;}
+th:first-child{border-left:5px solid var(--accent);}
+td{padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top;}
+td.t{font:500 11px var(--mono);white-space:nowrap;color:var(--muted);}
+td.a{font-weight:600;width:24%;}
+tr:nth-child(even) td{background:#F8FAFC;}
+.areas{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:10px;}
+.area{border-radius:8px;overflow:hidden;border:1px solid rgba(0,0,0,.06);break-inside:avoid;}
+.area h4{margin:0;padding:7px 12px;color:#fff;font:600 12.5px var(--sans);}
+.area ul{margin:0;padding:8px 12px 10px 28px;font-size:12px;}
+.area li{margin-bottom:3px;}
+.tips{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;}
+.tip{border-top:2px solid var(--rule);padding-top:8px;}
+.tip b{display:block;margin-bottom:2px;}
+.flow{display:flex;align-items:stretch;gap:0;margin:14px 0 6px;flex-wrap:wrap;}
+.step{flex:1 1 0;min-width:120px;background:#F8FAFC;border:1px solid var(--rule);border-radius:8px;padding:10px 12px;position:relative;}
+.arrow{flex:none;align-self:center;color:#C2410C;font:600 16px var(--sans);padding:0 6px;}
+.step b{display:block;font-size:12.5px;}
+.step small{color:var(--muted);font-size:11px;line-height:1.4;display:block;margin-top:2px;}
+.step .k{font:500 8.5px var(--mono);letter-spacing:.12em;color:#C2410C;text-transform:uppercase;}
+.callout{background:#FFF7ED;border:1px solid #FED7AA;border-radius:8px;padding:12px 16px;margin:14px 0;}
+.callout b{color:#9A3412;}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+footer{border-top:1px solid var(--rule);margin-top:28px;padding-top:12px;display:flex;justify-content:space-between;gap:16px;font:8px var(--mono);letter-spacing:.08em;color:#5B6B82;}
+@media (max-width:640px){
+  .masthead,.content{padding-left:20px;padding-right:20px;}
+  .glance{grid-template-columns:1fr 1fr;}
+  ul.check{columns:1;}
+  .areas,.tips,.two{grid-template-columns:1fr;}
+  .arrow{display:none;}
+  .flow{gap:8px;}
+  table{font-size:11.5px;}
+  td.t{white-space:normal;}
+}
+@media print{
+  @page{size:A4 portrait;margin:12mm 12mm 14mm;}
+  html,body{background:none;}
+  body{padding:0;font-size:11.5px;}
+  .page{box-shadow:none;max-width:none;margin:0;}
+  .masthead,th,.area h4,h2 .n{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  tr,.area,.tip,.step,.callout{break-inside:avoid;}
+  h2{break-after:avoid;}
+  .pb{break-before:page;}
+}
+.boards{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0;}
+.boards a{font:500 10.5px var(--mono);letter-spacing:.04em;color:#fff;text-decoration:none;border:1px solid #334155;border-radius:6px;padding:5px 10px;}
+.boards a.primary{background:#C2410C;border-color:#C2410C;}
+.content a{color:#9A3412;}
+@media print{.boards{display:none;}}
+.spec{border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:8px;padding:14px 18px;margin:18px 0 6px;background:#FFFBF7;}
+.spec h3{margin:0 0 4px;font-size:15px;}
+.spec p{margin:0 0 10px;font-size:13px;color:var(--muted);}
+.spec button{font:500 11px var(--mono);letter-spacing:.04em;color:#fff;background:var(--ink);border:0;border-radius:6px;padding:7px 12px;cursor:pointer;}
+.spec button:hover{background:#C2410C;}
+.fb{margin:14px 0 6px;font-size:13px;color:var(--muted);}
+.fb a{color:#9A3412;}
+.fb button{font:500 11px var(--mono);color:var(--ink);background:#fff;border:1px solid var(--rule);border-radius:6px;padding:5px 10px;margin:0 4px;cursor:pointer;}
+.fb button:hover{border-color:var(--accent);}
+@media print{.fb{display:none;}}
+.spec summary{display:inline-block;margin-left:10px;font:500 11px var(--mono);color:#9A3412;cursor:pointer;}
+.spec pre{white-space:pre-wrap;font:12px/1.5 var(--mono);background:#fff;border:1px solid var(--rule);border-radius:6px;padding:12px;margin:10px 0 0;max-height:360px;overflow:auto;}
+@media print{.spec{display:none;}}
+.mom{font-size:13px;color:var(--muted);margin:14px 0 0;}
+.mom a{color:#9A3412;}
+.mom b{color:var(--ink);}
+.boards{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0;}
+.boards a{font:500 10.5px var(--mono);letter-spacing:.04em;color:#fff;text-decoration:none;border:1px solid #334155;border-radius:6px;padding:5px 10px;}
+.boards a.primary{background:#C2410C;border-color:#C2410C;}
+.content a{color:#9A3412;}
+.example{border:1px solid var(--rule);border-radius:8px;overflow:hidden;margin:10px 0;}
+.example div{display:grid;grid-template-columns:30% 1fr;border-bottom:1px solid var(--rule);}
+.example div:last-child{border-bottom:none;}
+.example b{background:#F8FAFC;padding:7px 12px;font:600 9px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+.example span{padding:7px 12px;font-size:12.5px;}
+@media (max-width:640px){.example div{grid-template-columns:1fr;}}
+@media print{.boards{display:none;}}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="masthead">
+    <h1>Quality Trade-offs Guide</h1>
+    <p>How to agree how fast, reliable or secure something needs to be, and what you&#x27;ll give up to get it.</p>
+    <div class="tag">Facilitator Run-Sheet · Engineering · Quality Attributes</div>
+    <div class="boards"><a class="primary" href="../boards/quality-tradeoffs-board.html">Open board →</a><a href="../boards/quality-tradeoffs-board.svg" title="An SVG file: a sharp image that stays crisp at any size. Open it in a browser, add it to Miro, Mural or FigJam, or edit the words in Figma or Inkscape.">SVG →</a><a href="../pdf/quality-tradeoffs-board.pdf" download>A3 PDF ↓</a><a href="../examples/worked-example-quality-tradeoffs-board.html">Worked example →</a><a href="facilitator-guide-quality-tradeoffs.docx" download>Word (editable) ↓</a></div>
+  </header>
+  <div class="content">
+    <p class="lede">“What would we be willing to be worse at, so that this can be better?”</p>
+    <p>Everyone wants a system that is fast, reliable, secure, easy to change and cheap to run. No design gives all of these in full, so if the choice isn't made openly it gets made by accident. Architects call these <b>quality attributes</b>. Writing each one as a <b>scenario</b>, a situation, the response you want and a number, is an approach set out by Len Bass, Paul Clements and Rick Kazman in <i>Software Architecture in Practice</i>; this board is a short, plain version of the idea. It ranks the qualities, makes the top ones testable, states what you'll give up, and comes back to check whether the targets were met.</p>
+    <div class="glance"><div><b>Duration</b><span>60–90 min</span></div><div><b>Group</b><span>4–8: engineers,<br>product and operations</span></div><div><b>Use when</b><span>Before a design<br>or a big change</span></div><div><b>Output</b><span>Ranked qualities,<br>targets &amp; trade-offs</span></div></div>
+    <h2><span class="n">1</span>Before the session</h2>
+    <ul class="check"><li>Print the board at A3 or 11×17, or share it on screen</li><li>Agree which system or change you're talking about, and bring a rough sketch of it</li><li>Gather what you already know: current response times, outages, complaints and costs</li><li>Invite someone who uses it or supports users, and someone who runs it, as well as those who build it</li></ul>
+    <h2><span class="n">2</span>Agenda &amp; run-sheet</h2>
+    <table><thead><tr><th>Time</th><th>Section</th><th>Facilitator notes</th></tr></thead><tbody><tr><td class="t">0–10</td><td class="a">1 · What Is It For?</td><td>Name who depends on it and describe a really bad day for them.</td></tr><tr><td class="t">10–30</td><td class="a">2 · Rank What Matters</td><td>Each person ranks alone, then compare. Talk about the widest gaps. No ties.</td></tr><tr><td class="t">30–55</td><td class="a">3 · Make Them Testable</td><td>Write a scenario for the top three to five. Push for a number.</td></tr><tr><td class="t">55–70</td><td class="a">4 · Give Something Up</td><td>For each hard choice, say what you favour, over what, and what it costs. Name who agreed.</td></tr><tr><td class="t">70–85</td><td class="a">5 · Where Could It Fail?</td><td>Walk the sketch through each scenario. Pick the shakiest and a cheap way to test it.</td></tr><tr><td class="t">85–90</td><td class="a">6 · Did We Get It?</td><td>Copy the targets across and book a date to measure them.</td></tr></tbody></table>
+    <h2 class="pb"><span class="n">3</span>Turning wishes into targets</h2>
+    <p>A target needs a situation and a number. Adjust these to your own users and system.</p>
+    <div class="areas"><div class="area" style="background:#DBEAFE;color:#1E3A8A"><h4 style="background:#1E3A8A">Fast</h4><ul><li>At the busiest hour, results show within 2 seconds</li></ul></div><div class="area" style="background:#DCFCE7;color:#14532D"><h4 style="background:#14532D">Reliable</h4><ul><li>If a supplier&#x27;s service is down, people can still order</li></ul></div><div class="area" style="background:#FEE2E2;color:#991B1B"><h4 style="background:#991B1B">Secure</h4><ul><li>A leaked password alone can&#x27;t open an account</li></ul></div><div class="area" style="background:#EDE9FE;color:#581C87"><h4 style="background:#581C87">Easy to change</h4><ul><li>A new payment method takes under 2 weeks</li></ul></div><div class="area" style="background:#FEF3C7;color:#92400E"><h4 style="background:#92400E">Affordable</h4><ul><li>Running cost stays under £0.05 an order</li></ul></div></div>
+    <h2><span class="n">4</span>Facilitation tips</h2>
+    <div class="tips"><div class="tip"><b>Rank without ties</b>If everything is first, nothing is. Forcing an order brings out the disagreement while it&#x27;s still cheap to settle.</div><div class="tip"><b>Ask for the bad day</b>People struggle to name a target but can describe what would hurt. Work back from that to a number.</div><div class="tip"><b>Price the target</b>Ask what a tighter number would cost. A target often relaxes once its price is visible.</div><div class="tip"><b>Guess, then measure</b>A rough number you can test beats no number. Mark guesses, and replace them with measurements.</div><div class="tip"><b>Name what loses</b>A trade-off with nothing on the losing side is a wish. Write what will be worse, and who accepted it.</div><div class="tip"><b>Come back to it</b>Measure once it&#x27;s live. A target that was missed, or never mattered, should change.</div></div>
+    <div class="callout"><b>Common pitfalls:</b> ranking everything high; words like “scalable” with no number; engineers deciding alone what the business will give up; targets copied from a much bigger company; never measuring them afterwards.</div>
+    <h2><span class="n">5</span>After the session</h2>
+    <div class="two"><div><h3>This week</h3><p>Run the cheapest test of the riskiest target, and record any big choice as a decision record.</p></div><div><h3>As you build</h3><p>Turn targets into automated checks or alerts where you can.</p></div><div><h3>After release</h3><p>Measure each target, and keep or change it.</p></div><div><h3>Go deeper</h3><p>Use SLOs and error budgets for the reliability targets you need to watch continuously.</p></div></div>
+    <h2><span class="n">6</span>How it fits the toolkit</h2>
+    <p>Quality trade-offs set what a design must achieve. Record the choices that follow in an <a href="facilitator-guide-adr.html">Architecture Decision Record</a>, check them in the <a href="facilitator-guide-test-strategy.html">Test Strategy</a>, and watch reliability with <a href="facilitator-guide-slo-error-budget.html">SLOs &amp; Error Budgets</a>.</p>
+    <section class="spec" id="whiteboard"><h3>Recreate it in your whiteboard</h3><p>Paste this into your whiteboard&#x27;s AI assistant (for example Miro AI or Atlassian Rovo) or a general assistant, to get an editable, native version of the board. Results vary by tool, so expect to tidy it up. For an exact copy, import the SVG as a locked background instead.</p><button type="button" onclick="(function(b){var t=b.parentNode.querySelector('pre').textContent;navigator.clipboard.writeText(t).then(function(){b.textContent='Copied ✓';setTimeout(function(){b.textContent='Copy AI prompt'},2000)})})(this)">Copy AI prompt</button><details><summary>Show the prompt</summary><pre>Create an editable whiteboard for “Quality Trade-offs”, a workshop board.
+
+Purpose: Agree how good it needs to be: rank the qualities that matter, make the top ones testable, and say what you&#x27;ll give up.
+
+Layout: a wide landscape board (about 16:11). Make one frame per section below, placed as described. In each frame, add the section name as a heading, then its content as short text labels or empty fields to fill in. Leave space in each frame for sticky notes. Use the header colour given. Keep the wording as written and don&#x27;t add extra content.
+
+Header fields to fill in: System / Change, Date
+
+Sections:
+1. What Is It For?: top full width, about 100% wide and 15% tall; header colour slate grey.
+   Subtitle: Start with the people who depend on it
+   Content: What we&#x27;re designing: · A really bad day looks like: · Who depends on it: · Fixed constraints:
+2. Rank What Matters: middle left, about 40% wide and 40% tall; header colour blue.
+   Subtitle: 1 is highest · no ties
+   Content: Quality: · Which means: · Rank: · Fast · how quickly it responds · Reliable · it works when needed · Secure · only the right people get in · Easy to change · new needs are cheap to meet · Easy to use · people succeed first time · Affordable to run · money and effort to operate · Able to grow · copes with much more demand
+3. Make the Top Ones Testable: middle right, about 60% wide and 40% tall; header colour purple.
+   Subtitle: A situation, a response, a number
+   Content: Not “it must be fast”, but “at the busiest hour, a search shows results within 2 seconds”. · Quality: · When this happens: · It should: · Target number:
+4. Say What You&#x27;ll Give Up: bottom full width, about 100% wide and 25% tall; header colour orange.
+   Subtitle: A real trade-off costs something
+   Content: We favour: · Over: · Even if it means: · Who agreed:
+5. Where Could It Fail?: bottom left, about 40% wide and 20% tall; header colour red.
+   Subtitle: Try the design against panel 3
+   Content: Target most at risk: · Why: · Cheapest way to find out: · Owner and date:
+6. Did We Get It?: bottom right, about 60% wide and 20% tall; header colour emerald green.
+   Subtitle: Measure, then keep or change the target
+   Content: Target: · What we measured: · Met? · Keep or change:
+
+Footer questions: “What would we be willing to be worse at, so that this can be better?” “How will we know, once it&#x27;s live, whether the design delivers what we agreed?”
+
+Original board for reference: https://eparker71.github.io/better-delivery-toolkit/boards/quality-tradeoffs-board.html</pre></details></section>
+    <p class="mom"><b>Everyday moments where this helps:</b> <a href="../moments.html#it-needs-to-be-fast-secure-and-cheap">“It needs to be fast, secure and cheap”</a></p>
+    <section class="fb" data-slug="quality-tradeoffs"><span class="q" hidden>Was this guide useful? <button type="button" data-v="useful">Yes, useful</button><button type="button" data-v="not-useful">Not really</button></span><span class="thanks" hidden>Thanks for letting us know.</span> <a href="https://github.com/eparker71/better-delivery-toolkit/issues/new?template=used-it.yml">Used this guide? Tell us how it went →</a><script>(function(){var f=document.currentScript.parentNode,s=f.dataset.slug;window.addEventListener('load',function(){if(!(window.goatcounter&&window.goatcounter.count))return;f.querySelector('.q').hidden=false;f.querySelectorAll('button').forEach(function(b){b.onclick=function(){window.goatcounter.count({path:'feedback/'+s+'/'+b.dataset.v,title:'Guide feedback',event:true});f.querySelector('.q').hidden=true;f.querySelector('.thanks').hidden=false;}})})})();</script></section>
+    <p style="color:var(--muted);font-size:12px">← <a href="../index.html">All tools</a> · <a href="../glossary.html">Glossary of terms</a></p>
+    <footer><span>“How will we know, once it&#x27;s live, whether the design delivers what we agreed?”</span><span>© 2026 Eric Parker · CC BY 4.0 · eparker71.github.io/better-delivery-toolkit</span></footer>
+  </div>
+</div>
+</body>
+</html>

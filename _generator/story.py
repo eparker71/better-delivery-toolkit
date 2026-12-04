@@ -51,6 +51,7 @@ STORY = [
         ("05-06c", "6 May", "estimation", "Planning poker converges on most items; substitutes come out an 8, so they're split."),
         ("05-06d", "6 May", "sync", "Five teams in 20 minutes: the Stock API is escalated, and release checks are agreed."),
         ("05-06e", "6 May", "portfolio-kanban", "Twelve initiatives, WIP limits, and an investment mix that's drifted from what was agreed."),
+        ("05-07", "7 May", "quality-tradeoffs", "Substitutes: ease of use and reliability outrank speed, and the team says what it will give up for the date."),
         ("05-08", "8 May", "vsm", "From story to live takes 16 days, and only 3 of them are work. The longest wait is before building starts."),
         ("05-08b", "8 May", "adr", "ADR 007: read stock levels from a replica behind an adapter, and switch to the API when it ships."),
         ("05-09", "9 May", "sprint-review", "Sprint 18 met its goal partly; stakeholders want substitutes, and Finance worries about margins."),

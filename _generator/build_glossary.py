@@ -25,6 +25,11 @@ TERMS = [
      "other work to it, adding capacity if needed, and then finding the next one.", "Eliyahu M. Goldratt, The Goal.", ["constraint"]),
     ("Utilisation", "The share of available time a person or step is busy. As it nears 100%, waiting grows steeply, because "
      "there's no room to absorb variation.", "From queueing theory.", ["constraint", "buffer"]),
+    ("Quality attribute", "A way of judging how good a system is, apart from what it does: how fast, reliable, secure, "
+     "easy to change or cheap to run it is. Also called a non-functional requirement.", None, ["quality-tradeoffs"]),
+    ("Quality attribute scenario", "A quality target written so it can be tested: a situation, the response wanted and a "
+     "number, such as results within 2 seconds at the busiest hour.",
+     "Len Bass, Paul Clements and Rick Kazman, Software Architecture in Practice.", ["quality-tradeoffs"]),
     ("Value demand", "Requests a service exists to meet, such as placing an order or asking for a new account.",
      "John Seddon, the Vanguard Method.", ["demand"]),
     ("Failure demand", "Requests caused by a failure to do something, or to do it right, such as chasing, complaining or asking "

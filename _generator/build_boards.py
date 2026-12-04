@@ -6979,6 +6979,73 @@ def build_demand_analysis():
                 "and try a change then sample again.", "\n".join(b))
 
 
+# ---------------------------------------------------------------- quality trade-offs
+
+QUALITIES = [("Fast", "how quickly it responds"), ("Reliable", "it works when needed"), ("Secure", "only the right people get in"),
+             ("Easy to change", "new needs are cheap to meet"), ("Easy to use", "people succeed first time"),
+             ("Affordable to run", "money and effort to operate"), ("Able to grow", "copes with much more demand")]
+
+
+def build_quality_tradeoffs():
+    b = [header("Quality Trade-offs",
+                "Agree how good it needs to be: rank the qualities that matter, make the top ones testable, and say what you'll give up.",
+                "Engineering · Quality Attribute Scenarios (Bass, Clements & Kazman) · Choose Before You Build",
+                header_fields(["System / change", "Date"]))]
+
+    x, y, w, h = 24, 148, 1632, 120
+    d = SLATE[0]
+    b.append(panel(x, y, w, h, 1, "What Is It For?", SLATE, "START WITH THE PEOPLE WHO DEPEND ON IT"))
+    b.append(field(x + 18, y + 82, "What we're designing:", x + 800, d))
+    b.append(field(x + 18, y + 108, "Who depends on it:", x + 800, d))
+    b.append(field(x + 830, y + 82, "A really bad day looks like:", x + w - 18, d))
+    b.append(field(x + 830, y + 108, "Fixed constraints:", x + w - 18, d))
+
+    y, h = 282, 360
+    x, w = 24, 650
+    d = BLUE[0]
+    b.append(panel(x, y, w, h, 2, "Rank What Matters", BLUE, "1 IS HIGHEST · NO TIES"))
+    b.append(table(x + 18, y + 80, [("Quality", 190), ("Which means", 330), ("Rank", w - 36 - 520)], 8, d, 31))
+    for i, (name, means) in enumerate(QUALITIES):
+        ry = y + 111 + i * 31
+        b.append(T(x + 24, ry, name, 12, d, weight=600))
+        b.append(T(x + 214, ry, means, 11, d, op=".88"))
+
+    x, w = 688, 968
+    d = PURPLE[0]
+    b.append(panel(x, y, w, h, 3, "Make the Top Ones Testable", PURPLE, "A SITUATION, A RESPONSE, A NUMBER"))
+    b.append(T(x + 18, y + 78, "Not “it must be fast”, but “at the busiest hour, a search shows results within 2 seconds”.",
+               10.5, d, italic=True, op=".88"))
+    b.append(table(x + 18, y + 108, [("Quality", 160), ("When this happens", 300), ("It should", 280), ("Target number", w - 36 - 740)],
+                   5, d, 44))
+
+    x, y, w, h = 24, 656, 1632, 210
+    d = ORANGE[0]
+    b.append(panel(x, y, w, h, 4, "Say What You'll Give Up", ORANGE, "A REAL TRADE-OFF COSTS SOMETHING"))
+    b.append(table(x + 18, y + 80, [("We favour", 330), ("Over", 330), ("Even if it means", 640), ("Who agreed", w - 36 - 1300)],
+                   3, d, 34))
+
+    y, h = 880, 180
+    x, w = 24, 650
+    d = RED[0]
+    b.append(panel(x, y, w, h, 5, "Where Could It Fail?", RED, "TRY THE DESIGN AGAINST PANEL 3"))
+    for i, f in enumerate(["Target most at risk:", "Why:", "Cheapest way to find out:", "Owner and date:"]):
+        b.append(field(x + 18, y + 80 + i * 28, f, x + w - 18, d))
+
+    x, w = 688, 968
+    d = EMERALD[0]
+    b.append(panel(x, y, w, h, 6, "Did We Get It?", EMERALD, "MEASURE, THEN KEEP OR CHANGE THE TARGET"))
+    b.append(table(x + 18, y + 80, [("Target", 360), ("What we measured", 330), ("Met?", 90), ("Keep or change", w - 36 - 780)],
+                   3, d, 25))
+
+    b.append(footer("What would we be willing to be worse at, so that this can be better?",
+                    "How will we know, once it's live, whether the design delivers what we agreed?",
+                    "Engineering · Quality Attributes · Trade-offs in the Open"))
+    write_board("quality-tradeoffs-board", "Quality Trade-offs",
+                "A3 landscape quality trade-offs board: say what the system is for, rank qualities such as speed, reliability, "
+                "security and ease of change, turn the top ones into testable targets, state what you'll give up, find the "
+                "target most at risk, and measure whether the design met it.", "\n".join(b))
+
+
 # ---------------------------------------------------------------- worked examples
 # Filled-in copies of real boards for a fictional team (the "Basket team" at an online grocery service, the same
 # running example as the Backlog Item Anatomy poster). Each example reads the generated blank board and adds a layer
@@ -9381,6 +9448,40 @@ def example_demand_analysis():
     write_example("demand-analysis-board", "Demand Analysis", "".join(L_), ["Basket team", "5–16 May"])
 
 
+def example_quality_tradeoffs():
+    L_ = [hand(after(42, "What we're designing:"), 230, "substitute suggestions at reorder", 17),
+          hand(after(42, "Who depends on it:"), 256, "weekly shoppers, store pickers", 17),
+          hand(after(854, "A really bad day looks like:"), 230, "a swap offered that isn't on the shelf", 17),
+          hand(after(854, "Fixed constraints:"), 256, "campaign on 30 June; data stays in UK/EU", 17)]
+    for i, rank in enumerate(["3", "2", "5", "4", "1", "7", "6"]):
+        L_.append(hand(586, 393 + i * 31, rank, 19))
+    for i, (q, when, should, num) in enumerate([
+            ("Easy to use", "a shopper's item is out", "offer a swap to accept or refuse", "1 tap either way"),
+            ("Reliable", "the stock data can't be read", "reorder without suggestions", "no failed orders"),
+            ("Fast", "Sunday evening peak", "show suggestions", "within 2 seconds"),
+            ("Easy to change", "the Stock API ships", "switch source in one place", "under 3 days"),
+            ("Secure", "reading the stock replica", "read only, nothing personal", "0 write access")]):
+        ry = 424 + i * 44
+        L_ += [hand(712, ry, q, 17), hand(872, ry, when, 17), hand(1172, ry, should, 16), hand(1452, ry, num, 17)]
+    for i, (a, o, even, who) in enumerate([
+            ("shipping before the campaign", "the cleanest design", "we replace the data source later", "Alex, Sam"),
+            ("reorder always working", "always showing a swap", "some shoppers see no suggestion", "Alex"),
+            ("no load on the warehouse", "up-to-the-second stock", "data may be 5 minutes old", "Warehouse")]):
+        ry = 764 + i * 34
+        L_ += [hand(48, ry, a, 17), hand(378, ry, o, 17), hand(708, ry, even, 17), hand(1348, ry, who, 17)]
+    for i, (lab, v) in enumerate([("Target most at risk:", "within 2 seconds at peak"), ("Why:", "nobody has loaded the replica this way"),
+                                  ("Cheapest way to find out:", "replay a Sunday's orders"), ("Owner and date:", "Sam, 14 May")]):
+        L_.append(hand(after(42, lab), 958 + i * 28, v, 16))
+    for i, (t, m, ok, keep) in enumerate([("suggestions within 2 seconds", "1.4 s at Sunday peak", "yes", "keep"),
+                                          ("no failed orders without stock", "tested: reorder carried on", "yes", "keep"),
+                                          ("switch source in under 3 days", "API not shipped yet", "?", "check in July")]):
+        ry = 982 + i * 25
+        L_ += [hand(712, ry, t, 15), hand(1072, ry, m, 15), hand(1402, ry, ok, 16, EMERALD[0] if ok == "yes" else PEN),
+               hand(1492, ry, keep, 15)]
+    L_.append(hand(1232, 960, "· checked 6 June", 15, EMERALD[0]))
+    write_example("quality-tradeoffs-board", "Quality Trade-offs", "".join(L_), ["Substitutes", "7 May"])
+
+
 EXAMPLES = {"team-charter-board": example_team_charter, "sprint-planning-board": example_sprint_planning,
             "prioritisation-board": example_prioritisation, "retro-board-start-stop-continue": example_retro,
             "team-topology-board": example_team_topology, "skills-matrix-board": example_skills_matrix,
@@ -9414,7 +9515,8 @@ EXAMPLES = {"team-charter-board": example_team_charter, "sprint-planning-board":
             "cd-health-check-board": example_cd_health, "roadmap-board": example_roadmap,
             "user-manual-board": example_user_manual, "motivation-board": example_motivation,
             "design-sprint-board": example_design_sprint, "ai-delivery-board": example_ai_delivery,
-            "find-the-constraint-board": example_find_constraint, "demand-analysis-board": example_demand_analysis}
+            "find-the-constraint-board": example_find_constraint, "demand-analysis-board": example_demand_analysis,
+            "quality-tradeoffs-board": example_quality_tradeoffs}
 
 
 if __name__ == "__main__":
@@ -9505,5 +9607,6 @@ if __name__ == "__main__":
     build_metrics_at_a_glance()
     build_find_constraint()
     build_demand_analysis()
+    build_quality_tradeoffs()
     for make in EXAMPLES.values():   # worked examples read the blank boards, so they run last
         make()

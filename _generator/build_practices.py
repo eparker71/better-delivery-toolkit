@@ -68,7 +68,7 @@ PRACTICES = [
      ["One board shows all the team's work, including unplanned work", "Decisions are written down with who made them",
       "Status shows confidence and trend, not only a colour"],
      None,
-     ["kanban", "raid", "raci", "adr", "status"],
+     ["kanban", "raid", "raci", "adr", "quality-tradeoffs", "status"],
      ["Green until suddenly red", "Bad news travels slowly", "Unclear decision rights"]),
     ("safety", "work", "Safety before performance",
      "Make it safe to speak up, admit mistakes and disagree; performance follows.",

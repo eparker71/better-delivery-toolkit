@@ -353,6 +353,17 @@ Tools: Demand Analysis, Waste Walk
 Spot it: Unplanned work wrecks plans
 Bigger version: Requests keep swamping the planned work
 
+## "It needs to be fast, secure and cheap"
+Event: Planning & refinement
+You'll notice: A design discussion where every quality matters most, and nobody names a number.
+What's going on: Qualities pull against each other: tighter security can slow people down, and more resilience costs more. Words like "fast" mean something different to each person. Until someone chooses, the design chooses by accident, and the disagreement surfaces late.
+Ways to try:
+- Each person ranks the qualities alone, with no ties, then compare and discuss the widest gap.
+- Describe a really bad day for a user, then work back to a number that would prevent it.
+- Build the cheapest rough version of the riskiest part and measure it before agreeing the target.
+What if: The deadline is fixed and one target can't be met by then?
+Tools: Quality Trade-offs, Architecture Decision Record
+
 ## The board doesn't look like how we work
 Event: Board & flow
 You'll notice: Cards jump columns, skip steps or sit in "Other", and people explain what they "really" mean.

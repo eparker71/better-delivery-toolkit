@@ -78,6 +78,7 @@ TOOLS = {
     "estimation": ("Estimation", "estimation-board.html", "facilitator-guide-estimation.html", "estimation-board"),
     "facilitation": ("Facilitation Techniques", "facilitation-techniques-poster.html", "facilitator-guide-facilitation-techniques.html", "facilitation-techniques"),
     "adr": ("Architecture Decision Record", "adr-board.html", "facilitator-guide-adr.html", "adr-board"),
+    "quality-tradeoffs": ("Quality Trade-offs", "quality-tradeoffs-board.html", "facilitator-guide-quality-tradeoffs.html", "quality-tradeoffs-board"),
     "value": ("Value Metrics", "value-metrics-board.html", "facilitator-guide-value-metrics.html", "value-metrics"),
     "health": ("Team Health Check", "team-health-check-board.html", "facilitator-guide-team-health-check.html", "team-health-check"),
     "marginal": ("Marginal Gains Workshop", "marginal-gains-workshop-board.html", "facilitator-guide-marginal-gains.html", "marginal-gains"),
@@ -124,6 +125,7 @@ TAGS |= {k: "lean" for k in ("lean", "waste", "a3", "vsm", "kanban", "cadences",
                             "experiment")}
 
 TAGS["constraint"] = "lean operations management theory of constraints toc goldratt bottleneck utilisation queueing queue kingman"
+TAGS["quality-tradeoffs"] = "architecture architect quality attributes non-functional requirements nfr performance scalability security reliability"
 TAGS["demand"] = "lean operations management failure demand value demand seddon vanguard support service desk intake requests"
 
 # id, name, what you're there to do, start with (3), also useful
@@ -178,7 +180,12 @@ ROLES = [
      "You build capable teams and healthy systems: skills, flow, quality and sensible team boundaries.",
      ["skills", "topology", "kanban"],
      ["metrics", "devops", "slo", "pairing", "ageing", "buffer", "blockers", "ai", "team-charter", "rootcause", "a3", "example", "splitting",
-      "dependency", "health", "impediments", "delivery-metrics", "psych-safety", "coaching", "delegation", "backlog", "vsm", "constraint", "demand", "lean", "waste", "incident", "adr", "estimation", "launch", "daily", "refinement", "cadences", "spotter", "leading-safety", "pipeline", "testing", "release", "cd-health", "sdlc", "right-size", "experiment", "onboarding", "user-manual", "conflict", "feedback", "motivation", "design-sprint", "ai-delivery", "event-storming", "cynefin"]),
+      "dependency", "health", "impediments", "delivery-metrics", "psych-safety", "coaching", "delegation", "backlog", "vsm", "constraint", "demand", "lean", "waste", "incident", "adr", "quality-tradeoffs", "estimation", "launch", "daily", "refinement", "cadences", "spotter", "leading-safety", "pipeline", "testing", "release", "cd-health", "sdlc", "right-size", "experiment", "onboarding", "user-manual", "conflict", "feedback", "motivation", "design-sprint", "ai-delivery", "event-storming", "cynefin"]),
+    ("arch", "Software Architect / Solution Architect",
+     "You shape how systems fit together, and help teams make technical choices they can live with and change.",
+     ["quality-tradeoffs", "adr", "event-storming"],
+     ["topology", "dependency", "cynefin", "premortem", "sdlc", "pipeline", "testing", "release", "slo", "incident",
+      "delivery-metrics", "vsm", "raid", "raci", "stakeholder"]),
     ("ops", "Operations Manager / Service Lead",
      "You run an ongoing service: requests keep arriving, and you want them handled well without wearing people out.",
      ["demand", "kanban", "constraint"],
@@ -192,7 +199,7 @@ ROLES = [
      "You do the work, and you help decide how the team works and improves.",
      ["team-charter", "retro", "pairing"],
      ["metrics", "devops", "slo", "ai", "sprint-planning", "sprint-review", "lean-coffee", "skills", "kanban", "buffer", "impediments", "example",
-      "splitting", "health", "psych-safety", "backlog", "estimation", "incident", "facilitation", "adr", "launch", "daily", "refinement", "events", "spotter", "pipeline", "testing", "release", "cd-health", "ageing", "experiment", "jira", "ado", "rootcause", "a3", "onboarding", "user-manual", "feedback", "motivation", "design-sprint", "event-storming"]),
+      "splitting", "health", "psych-safety", "backlog", "estimation", "incident", "facilitation", "adr", "quality-tradeoffs", "launch", "daily", "refinement", "events", "spotter", "pipeline", "testing", "release", "cd-health", "ageing", "experiment", "jira", "ado", "rootcause", "a3", "onboarding", "user-manual", "feedback", "motivation", "design-sprint", "event-storming"]),
 ]
 
 for _id, _n, _d, start, also in ROLES:

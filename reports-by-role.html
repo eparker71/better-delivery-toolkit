@@ -77,7 +77,7 @@ footer{font:9px 'Geist Mono',monospace;letter-spacing:.08em;color:#5B6B82;text-a
   <a class="back" href="index.html">← All tools</a>
   <h1>Reports by Role</h1>
   <p>One report for each role in the <a href="start-here-by-role.html">role guide</a>: the question it answers, who it's for, what goes in it, an example filled in for the fictional <a href="basket-team-story.html">Basket team</a>, and an AI prompt to build it from your Jira, Azure DevOps or Confluence data with Atlassian Rovo, Microsoft Copilot or a similar assistant. More everyday prompts are in the <a href="prompt-library.html">Prompt Library</a>.</p>
-  <nav class="chips" aria-label="Roles"><a href="#sm">Scrum Master</a><a href="#coach">Agile Coach</a><a href="#po">Product Owner</a><a href="#product">Product Manager</a><a href="#pm">Project Manager</a><a href="#program">Program Manager</a><a href="#rte">Release Train Engineer</a><a href="#portfolio">Portfolio Manager</a><a href="#leader">Executive</a><a href="#eng">Engineering Manager</a><a href="#ops">Operations Manager</a><a href="#ux">Designer</a><a href="#team">Team Member</a></nav>
+  <nav class="chips" aria-label="Roles"><a href="#sm">Scrum Master</a><a href="#coach">Agile Coach</a><a href="#po">Product Owner</a><a href="#product">Product Manager</a><a href="#pm">Project Manager</a><a href="#program">Program Manager</a><a href="#rte">Release Train Engineer</a><a href="#portfolio">Portfolio Manager</a><a href="#leader">Executive</a><a href="#eng">Engineering Manager</a><a href="#arch">Software Architect</a><a href="#ops">Operations Manager</a><a href="#ux">Designer</a><a href="#team">Team Member</a></nav>
 </div></header>
 <main><div class="wrap">
 <div class="rules">
@@ -357,6 +357,33 @@ footer{font:9px 'Geist Mono',monospace;letter-spacing:.08em;color:#5B6B82;text-a
     <button type="button" onclick="(function(b){var t=b.parentNode.querySelector(&#x27;pre&#x27;).textContent;navigator.clipboard.writeText(t).then(function(){var o=b.textContent;b.textContent=&#x27;Copied ✓&#x27;;setTimeout(function(){b.textContent=o},2000)})})(this)">Copy prompt</button>
     <p class="watch"><b>Watch out:</b> These are team and system measures. Never break them down by person, or people will start gaming them.</p>
     <p class="more"><a href="start-here-by-role.html#eng">More tools for this role →</a></p>
+  </div>
+</section>
+<section class="rp" id="arch">
+  <p class="role">Software Architect / Solution Architect</p>
+  <h2>Architecture health note</h2>
+  <p class="q">“Is the design still meeting what we agreed, and what needs deciding?”</p>
+  <div class="cols">
+    <div>
+      <p class="lbl">Who it's for</p><p>Engineering and product leads, and the teams affected</p>
+      <p class="lbl">How often</p><p>Monthly</p>
+      <p class="lbl">What goes in it</p><ul><li>Quality targets: met, missed or not yet measured</li><li>Decisions made, and decisions waiting</li><li>Risks to the design, and what would reduce them</li><li>Dependencies and technical debt that are growing</li><li>What you need someone to decide</li></ul>
+      <p class="lbl">Draws on</p><p class="tools"><a href="boards/quality-tradeoffs-board.html">Quality Trade-offs</a> · <a href="boards/adr-board.html">Architecture Decision Record</a> · <a href="boards/delivery-metrics-board.html">Delivery Metrics &amp; Tech Debt</a> · <a href="boards/dependency-map-board.html">Dependency Map</a></p>
+    </div>
+    <figure class="ex" aria-label="Example: Architecture health note for the Basket team">
+      <p class="tag">Example · fictional Basket team</p>
+      <p class="eh">Substitutes · architecture note · 6 June</p>
+      <p class="hl">Live in one store and meeting its targets; switching to the Stock API is still untested.</p>
+      <table><tr><th scope="row">Suggestions at Sunday peak</th><td><b>1.4 seconds</b></td><td>target 2; keep</td></tr><tr><th scope="row">Reorder without stock data</th><td><b>carries on</b></td><td>tested; no failed orders</td></tr><tr><th scope="row">Age of stock data</th><td><b>up to 5 minutes</b></td><td>accepted in ADR 007</td></tr><tr><th scope="row">Switch to the Stock API</th><td><b>not yet tested</b></td><td>target under 3 days; API not shipped</td></tr><tr><th scope="row">Decisions waiting</th><td><b>1</b></td><td>how long to keep the replica route</td></tr></table>
+      <p class="nx">Decision needed: Warehouse and Alex to set a review date for ADR 007 when the Stock API has one.</p>
+    </figure>
+  </div>
+  <div class="pr">
+    <p class="lbl">Prompt to build it</p>
+    <pre>Using our decision records [link or paste], monitoring dashboard [link], incident tickets in [project KEY] and these quality targets: [paste], draft a one-page architecture note for [month]. Include: each target with what was measured and how, marking any that weren&#x27;t measured; decisions made and waiting; dependencies at risk; technical debt that grew or was paid down; and the one decision we need from others. Don&#x27;t fill gaps with assumptions. Show the query or filter you used (for example, the JQL) and the count behind each figure, so I can check them. List any assumptions you made, and ask me questions if anything is unclear.</pre>
+    <button type="button" onclick="(function(b){var t=b.parentNode.querySelector(&#x27;pre&#x27;).textContent;navigator.clipboard.writeText(t).then(function(){var o=b.textContent;b.textContent=&#x27;Copied ✓&#x27;;setTimeout(function(){b.textContent=o},2000)})})(this)">Copy prompt</button>
+    <p class="watch"><b>Watch out:</b> A target nobody measured isn&#x27;t met. Say so, and say when you&#x27;ll find out.</p>
+    <p class="more"><a href="start-here-by-role.html#arch">More tools for this role →</a></p>
   </div>
 </section>
 <section class="rp" id="ops">

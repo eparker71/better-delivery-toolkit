@@ -218,6 +218,26 @@ REPORTS = [
      "was paid down. Say how each figure was calculated.",
      "These are team and system measures. Never break them down by person, or people will start gaming them."),
 
+    ("arch", "Architecture health note", "Is the design still meeting what we agreed, and what needs deciding?",
+     "Engineering and product leads, and the teams affected", "Monthly",
+     ["Quality targets: met, missed or not yet measured", "Decisions made, and decisions waiting",
+      "Risks to the design, and what would reduce them", "Dependencies and technical debt that are growing",
+      "What you need someone to decide"],
+     ["quality-tradeoffs", "adr", "delivery-metrics", "dependency"],
+     ("Substitutes · architecture note · 6 June",
+      "Live in one store and meeting its targets; switching to the Stock API is still untested.",
+      [("Suggestions at Sunday peak", "1.4 seconds", "target 2; keep"),
+       ("Reorder without stock data", "carries on", "tested; no failed orders"),
+       ("Age of stock data", "up to 5 minutes", "accepted in ADR 007"),
+       ("Switch to the Stock API", "not yet tested", "target under 3 days; API not shipped"),
+       ("Decisions waiting", "1", "how long to keep the replica route")],
+      "Decision needed: Warehouse and Alex to set a review date for ADR 007 when the Stock API has one."),
+     "Using our decision records [link or paste], monitoring dashboard [link], incident tickets in [project KEY] and "
+     "these quality targets: [paste], draft a one-page architecture note for [month]. Include: each target with what was "
+     "measured and how, marking any that weren't measured; decisions made and waiting; dependencies at risk; technical "
+     "debt that grew or was paid down; and the one decision we need from others. Don't fill gaps with assumptions.",
+     "A target nobody measured isn't met. Say so, and say when you'll find out."),
+
     ("ops", "Monthly service review", "Is the service meeting expectations, and what will we improve next?",
      "The team, the people who send it work, and their manager", "Monthly",
      ["What arrived, and how much of it was failure demand", "Service levels against what was expected",
