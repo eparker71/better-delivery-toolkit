@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find the Constraint Guide</title>
+<!-- meta -->
+<meta name="description" content="How to find the step that limits your flow, get the most from it, and notice when it moves.">
+<link rel="canonical" href="https://eparker71.github.io/better-delivery-toolkit/guides/facilitator-guide-find-the-constraint.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Better Delivery Toolkit">
+<meta property="og:title" content="Find the Constraint Guide · Better Delivery Toolkit">
+<meta property="og:description" content="How to find the step that limits your flow, get the most from it, and notice when it moves.">
+<meta property="og:url" content="https://eparker71.github.io/better-delivery-toolkit/guides/facilitator-guide-find-the-constraint.html">
+<meta property="og:image" content="https://eparker71.github.io/better-delivery-toolkit/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script data-goatcounter="https://eparker71.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<!-- /meta -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500;600&amp;display=swap">
+<style>
+:root{
+  --accent:#eb6c36; --navy:#0C1A2E; --ink:#1E293B; --muted:#5B6B82; --rule:#E2E8F0; --paper:#FFFFFF;
+  --serif:'Instrument Serif',Georgia,serif; --sans:'Geist',Inter,system-ui,sans-serif; --mono:'Geist Mono',Consolas,monospace;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;background:#B0BEC5;}
+body{font-family:var(--sans);color:var(--ink);font-size:13px;line-height:1.55;padding:24px 16px;}
+.page{max-width:820px;margin:0 auto 24px;background:var(--paper);box-shadow:0 12px 40px rgba(0,0,0,.22);}
+.masthead{background:var(--navy);border-top:4px solid var(--accent);color:#fff;padding:28px 40px 26px;position:relative;}
+.badge{position:absolute;top:14px;right:24px;font:500 8.5px var(--mono);letter-spacing:.10em;color:var(--accent);background:rgba(235,108,54,.18);padding:5px 12px;border-radius:11px;}
+.masthead h1{font:400 40px/1.05 var(--serif);margin:14px 0 8px;}
+.masthead p{margin:0;color:#94A3B8;font-size:13.5px;}
+.masthead .tag{margin-top:8px;font:9px var(--mono);color:#94A3B8;letter-spacing:.06em;}
+.content{padding:28px 40px 36px;}
+h2{font:400 26px/1.15 var(--serif);margin:30px 0 10px;display:flex;align-items:baseline;gap:10px;}
+h2 .n{font:600 11px var(--sans);color:#fff;background:var(--navy);border-radius:50%;width:22px;height:22px;display:inline-flex;align-items:center;justify-content:center;flex:none;transform:translateY(-3px);}
+h3{font:600 13px var(--sans);margin:16px 0 6px;}
+p{margin:6px 0 10px;}
+.lede{font:italic 400 19px/1.35 var(--serif);color:var(--ink);border-left:4px solid var(--accent);padding:2px 0 2px 16px;margin:4px 0 20px;}
+.glance{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0 6px;}
+.glance div{background:#F8FAFC;border:1px solid var(--rule);border-radius:8px;padding:10px 12px;}
+.glance b{display:block;font:500 8.5px var(--mono);letter-spacing:.12em;color:var(--muted);text-transform:uppercase;margin-bottom:3px;}
+.glance span{font-weight:600;font-size:13px;}
+ul.check{list-style:none;padding:0;margin:6px 0;columns:2;column-gap:28px;}
+ul.check li{padding-left:22px;position:relative;margin-bottom:5px;break-inside:avoid;}
+ul.check li::before{content:"";position:absolute;left:0;top:3px;width:11px;height:11px;border:1.4px solid var(--ink);border-radius:2px;opacity:.55;}
+table{width:100%;border-collapse:collapse;margin:10px 0 4px;font-size:12.5px;}
+th{font:600 9px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--ink);text-align:left;padding:8px 10px;}
+th:first-child{border-left:5px solid var(--accent);}
+td{padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top;}
+td.t{font:500 11px var(--mono);white-space:nowrap;color:var(--muted);}
+td.a{font-weight:600;width:24%;}
+tr:nth-child(even) td{background:#F8FAFC;}
+.areas{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:10px;}
+.area{border-radius:8px;overflow:hidden;border:1px solid rgba(0,0,0,.06);break-inside:avoid;}
+.area h4{margin:0;padding:7px 12px;color:#fff;font:600 12.5px var(--sans);}
+.area ul{margin:0;padding:8px 12px 10px 28px;font-size:12px;}
+.area li{margin-bottom:3px;}
+.tips{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;}
+.tip{border-top:2px solid var(--rule);padding-top:8px;}
+.tip b{display:block;margin-bottom:2px;}
+.flow{display:flex;align-items:stretch;gap:0;margin:14px 0 6px;flex-wrap:wrap;}
+.step{flex:1 1 0;min-width:120px;background:#F8FAFC;border:1px solid var(--rule);border-radius:8px;padding:10px 12px;position:relative;}
+.arrow{flex:none;align-self:center;color:#C2410C;font:600 16px var(--sans);padding:0 6px;}
+.step b{display:block;font-size:12.5px;}
+.step small{color:var(--muted);font-size:11px;line-height:1.4;display:block;margin-top:2px;}
+.step .k{font:500 8.5px var(--mono);letter-spacing:.12em;color:#C2410C;text-transform:uppercase;}
+.callout{background:#FFF7ED;border:1px solid #FED7AA;border-radius:8px;padding:12px 16px;margin:14px 0;}
+.callout b{color:#9A3412;}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+footer{border-top:1px solid var(--rule);margin-top:28px;padding-top:12px;display:flex;justify-content:space-between;gap:16px;font:8px var(--mono);letter-spacing:.08em;color:#5B6B82;}
+@media (max-width:640px){
+  .masthead,.content{padding-left:20px;padding-right:20px;}
+  .glance{grid-template-columns:1fr 1fr;}
+  ul.check{columns:1;}
+  .areas,.tips,.two{grid-template-columns:1fr;}
+  .arrow{display:none;}
+  .flow{gap:8px;}
+  table{font-size:11.5px;}
+  td.t{white-space:normal;}
+}
+@media print{
+  @page{size:A4 portrait;margin:12mm 12mm 14mm;}
+  html,body{background:none;}
+  body{padding:0;font-size:11.5px;}
+  .page{box-shadow:none;max-width:none;margin:0;}
+  .masthead,th,.area h4,h2 .n{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  tr,.area,.tip,.step,.callout{break-inside:avoid;}
+  h2{break-after:avoid;}
+  .pb{break-before:page;}
+}
+.boards{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0;}
+.boards a{font:500 10.5px var(--mono);letter-spacing:.04em;color:#fff;text-decoration:none;border:1px solid #334155;border-radius:6px;padding:5px 10px;}
+.boards a.primary{background:#C2410C;border-color:#C2410C;}
+.content a{color:#9A3412;}
+@media print{.boards{display:none;}}
+.spec{border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:8px;padding:14px 18px;margin:18px 0 6px;background:#FFFBF7;}
+.spec h3{margin:0 0 4px;font-size:15px;}
+.spec p{margin:0 0 10px;font-size:13px;color:var(--muted);}
+.spec button{font:500 11px var(--mono);letter-spacing:.04em;color:#fff;background:var(--ink);border:0;border-radius:6px;padding:7px 12px;cursor:pointer;}
+.spec button:hover{background:#C2410C;}
+.fb{margin:14px 0 6px;font-size:13px;color:var(--muted);}
+.fb a{color:#9A3412;}
+.fb button{font:500 11px var(--mono);color:var(--ink);background:#fff;border:1px solid var(--rule);border-radius:6px;padding:5px 10px;margin:0 4px;cursor:pointer;}
+.fb button:hover{border-color:var(--accent);}
+@media print{.fb{display:none;}}
+.spec summary{display:inline-block;margin-left:10px;font:500 11px var(--mono);color:#9A3412;cursor:pointer;}
+.spec pre{white-space:pre-wrap;font:12px/1.5 var(--mono);background:#fff;border:1px solid var(--rule);border-radius:6px;padding:12px;margin:10px 0 0;max-height:360px;overflow:auto;}
+@media print{.spec{display:none;}}
+.mom{font-size:13px;color:var(--muted);margin:14px 0 0;}
+.mom a{color:#9A3412;}
+.mom b{color:var(--ink);}
+.boards{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0;}
+.boards a{font:500 10.5px var(--mono);letter-spacing:.04em;color:#fff;text-decoration:none;border:1px solid #334155;border-radius:6px;padding:5px 10px;}
+.boards a.primary{background:#C2410C;border-color:#C2410C;}
+.content a{color:#9A3412;}
+.example{border:1px solid var(--rule);border-radius:8px;overflow:hidden;margin:10px 0;}
+.example div{display:grid;grid-template-columns:30% 1fr;border-bottom:1px solid var(--rule);}
+.example div:last-child{border-bottom:none;}
+.example b{background:#F8FAFC;padding:7px 12px;font:600 9px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+.example span{padding:7px 12px;font-size:12.5px;}
+@media (max-width:640px){.example div{grid-template-columns:1fr;}}
+@media print{.boards{display:none;}}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="masthead">
+    <h1>Find the Constraint Guide</h1>
+    <p>How to find the step that limits your flow, get the most from it, and notice when it moves.</p>
+    <div class="tag">Facilitator Run-Sheet · Manage Flow · Theory of Constraints</div>
+    <div class="boards"><a class="primary" href="../boards/find-the-constraint-board.html">Open board →</a><a href="../boards/find-the-constraint-board.svg" title="An SVG file: a sharp image that stays crisp at any size. Open it in a browser, add it to Miro, Mural or FigJam, or edit the words in Figma or Inkscape.">SVG →</a><a href="../pdf/find-the-constraint-board.pdf" download>A3 PDF ↓</a><a href="../examples/worked-example-find-the-constraint-board.html">Worked example →</a><a href="facilitator-guide-find-the-constraint.docx" download>Word (editable) ↓</a></div>
+  </header>
+  <div class="content">
+    <p class="lede">“What is everything else waiting for?”</p>
+    <p>In any workflow, one step usually limits how much gets finished: the <b>constraint</b>, or bottleneck. Improving any other step may keep people busier, but it won't get more done; it mostly makes the queue in front of the constraint longer. The <b>Theory of Constraints</b>, set out by Eliyahu M. Goldratt in <i>The Goal</i>, deals with this in five repeating steps, described here in our own words: find the constraint, get the most from it, pace everything else to it, add capacity if you still need to, and then look for where the constraint has gone. The board also shows why a step that is busy nearly all the time builds long queues.</p>
+    <div class="glance"><div><b>Duration</b><span>60 min, then<br>a check in 2–4 weeks</span></div><div><b>Group</b><span>The people in the<br>workflow, 3–10</span></div><div><b>Use when</b><span>Everyone is busy<br>but little finishes</span></div><div><b>Output</b><span>The constraint, a few<br>changes &amp; a check</span></div></div>
+    <h2><span class="n">1</span>Before the session</h2>
+    <ul class="check"><li>Print the board at A3 or 11×17, or share it on screen</li><li>Count what's waiting before each step today, and what each step finished in recent weeks; rough figures will do</li><li>Invite someone who works at each step, especially the one you suspect</li><li>Agree that the aim is to help the constraint, not to judge the people working in it</li></ul>
+    <h2><span class="n">2</span>Agenda &amp; run-sheet</h2>
+    <table><thead><tr><th>Time</th><th>Section</th><th>Facilitator notes</th></tr></thead><tbody><tr><td class="t">0–15</td><td class="a">1 · Find It</td><td>Write the steps, what waits before each and what each finishes a week. Look for the big queue.</td></tr><tr><td class="t">15–30</td><td class="a">2 · Get the Most From It</td><td>List what takes the constraint's time that shouldn't: rework, interruptions, waiting for inputs.</td></tr><tr><td class="t">30–40</td><td class="a">3 · Pace Everything to It</td><td>Agree when others stop starting, what stays ready, and how they help.</td></tr><tr><td class="t">40–50</td><td class="a">4 · Add Capacity</td><td>List options and costs. Often the first three steps are enough for now.</td></tr><tr><td class="t">50–60</td><td class="a">5 · Agree the Check</td><td>Fill in the Before column and a date. Name who will bring the After figures.</td></tr></tbody></table>
+    <h2 class="pb"><span class="n">3</span>Clues to the constraint</h2>
+    <p>No single clue proves it. Look for two or three that point to the same step.</p>
+    <div class="areas"><div class="area" style="background:#FEE2E2;color:#991B1B"><h4 style="background:#991B1B">A growing queue</h4><ul><li>Work piles up in front of it</li><li>The steps after it run short</li></ul></div><div class="area" style="background:#FFEDD5;color:#9A3412"><h4 style="background:#9A3412">Always in demand</h4><ul><li>Booked up days ahead</li><li>Asked to expedite</li></ul></div><div class="area" style="background:#EDE9FE;color:#581C87"><h4 style="background:#581C87">One person or skill</h4><ul><li>Only one can do it</li><li>Holidays stop the flow</li></ul></div><div class="area" style="background:#DBEAFE;color:#1E3A8A"><h4 style="background:#1E3A8A">Outside the team</h4><ul><li>An approval or another team</li><li>Pace to it, and show the cost</li></ul></div><div class="area" style="background:#F1F5F9;color:#334155"><h4 style="background:#334155">A policy</h4><ul><li>A weekly release slot</li><li>A sign-off for every change</li></ul></div></div>
+    <h2><span class="n">4</span>Facilitation tips</h2>
+    <div class="tips"><div class="tip"><b>Walk the queues</b>Look at where work is waiting, not at who looks busiest. The biggest queue is your best clue.</div><div class="tip"><b>Protect its time</b>Before asking for people or money, stop the constraint doing rework, chasing or work others could do.</div><div class="tip"><b>Let others have slack</b>Some people will sometimes be idle. Ask them to help the constraint rather than start something new.</div><div class="tip"><b>Name steps, not people</b>Say “testing is the constraint”, never a person&#x27;s name. The system put the queue there.</div><div class="tip"><b>Check what changed</b>If finished work per week didn&#x27;t rise, you may have improved a step that wasn&#x27;t the constraint.</div><div class="tip"><b>Expect it to move</b>Success moves the constraint. Revisit your new rules, so yesterday&#x27;s fix doesn&#x27;t become tomorrow&#x27;s delay.</div></div>
+    <div class="callout"><b>Common pitfalls:</b> making every step more efficient at once; hiring before protecting the constraint&#x27;s time; keeping everyone fully busy; treating the person at the constraint as the problem; never going back to check whether it moved.</div>
+    <h2><span class="n">5</span>After the session</h2>
+    <div class="two"><div><h3>This week</h3><p>Start the changes that cost nothing, and put the queue limit on the board.</p></div><div><h3>At the check date</h3><p>Fill in the After figures. Keep, adjust or drop each change.</p></div><div><h3>When it moves</h3><p>Start again at step 1 with the new constraint.</p></div><div><h3>Go deeper</h3><p>Map the whole flow with the Value Stream Map, or set limits on the Kanban board.</p></div></div>
+    <h2><span class="n">6</span>How it fits the toolkit</h2>
+    <p>A <a href="facilitator-guide-value-stream-map.html">Value Stream Map</a> shows where work waits from end to end. <a href="facilitator-guide-kanban-board-design.html">Kanban Board Design</a> makes queue limits visible, <a href="facilitator-guide-buffering-swarming.html">Buffering &amp; Swarming</a> gets others helping, and the <a href="facilitator-guide-skills-matrix.html">Skills Matrix</a> shows who could learn the constrained skill.</p>
+    <section class="spec" id="whiteboard"><h3>Recreate it in your whiteboard</h3><p>Paste this into your whiteboard&#x27;s AI assistant (for example Miro AI or Atlassian Rovo) or a general assistant, to get an editable, native version of the board. Results vary by tool, so expect to tidy it up. For an exact copy, import the SVG as a locked background instead.</p><button type="button" onclick="(function(b){var t=b.parentNode.querySelector('pre').textContent;navigator.clipboard.writeText(t).then(function(){b.textContent='Copied ✓';setTimeout(function(){b.textContent='Copy AI prompt'},2000)})})(this)">Copy AI prompt</button><details><summary>Show the prompt</summary><pre>Create an editable whiteboard for “Find the Constraint”, a workshop board.
+
+Purpose: Find the step that limits how much gets finished, get the most from it, and only then add capacity.
+
+Layout: a wide landscape board (about 16:11). Make one frame per section below, placed as described. In each frame, add the section name as a heading, then its content as short text labels or empty fields to fill in. Leave space in each frame for sticky notes. Use the header colour given. Keep the wording as written and don&#x27;t add extra content.
+
+Header fields to fill in: Workflow, Date
+
+Sections:
+1. Find It: top full width, about 100% wide and 30% tall; header colour slate grey.
+   Subtitle: Look for the queue · work piles up in front of the constraint
+   Content: Step: (×6) · Waiting in front: (×6) · Finishes / week: (×6) · Our constraint is: · How we know:
+2. Get the Most From It: middle left, about 35% wide and 35% tall; header colour blue.
+   Subtitle: Before spending anything
+   Content: Where does the constraint&#x27;s time go that it shouldn&#x27;t? · Time lost to: · What we&#x27;ll change: · Who:
+3. Pace Everything to It: middle centre, about 35% wide and 35% tall.
+   Subtitle: Others adjust to suit
+   Content: Going faster anywhere else only makes the queue longer. · Stop starting when the queue reaches: · Keep this much ready for it: · Check quality before work reaches it by: · When others have spare time, they:
+4. Add Capacity: middle right, about 35% wide and 35% tall.
+   Subtitle: Only if still needed
+   Content: Teach others the skill, automate part of it, or add people or tools. · Option: · Cost: · By when: · We&#x27;ll try:
+5. Why Busy Means Slow: bottom left, about 50% wide and 35% tall; header colour red.
+   Subtitle: Average wait as a multiple of the time the task takes
+   Content: A step that is always busy has no room to absorb variation, so work queues in front of it. Some slack isn&#x27;t waste. It&#x27;s what keeps waiting short. From the simplest queueing model. Real work differs, but the shape of the curve holds. · 50% busy: wait 1× 80% busy: wait 4× 90% busy: wait 9× 95% busy: wait 19× · HOW BUSY THE STEP IS
+6. Did It Move? Then Go Again: bottom right, about 50% wide and 35% tall; header colour dark green.
+   Subtitle: The constraint will shift
+   Content: Measure: · Before: · After: · Checked on: · Items finished each week · Items waiting in front of the constraint · Days from start to finish · The constraint now: · It has moved: start again at step 1 · Drop any rule we made for the old constraint that no longer helps
+
+Footer questions: “What is everything else waiting for?” “If this step had one more hour a day, would we finish more?”
+
+Original board for reference: https://eparker71.github.io/better-delivery-toolkit/boards/find-the-constraint-board.html</pre></details></section>
+    <p class="mom"><b>Everyday moments where this helps:</b> <a href="../moments.html#everyone-is-busy-but-nothing-finishes">Everyone is busy, but nothing finishes</a></p>
+    <section class="fb" data-slug="find-the-constraint"><span class="q" hidden>Was this guide useful? <button type="button" data-v="useful">Yes, useful</button><button type="button" data-v="not-useful">Not really</button></span><span class="thanks" hidden>Thanks for letting us know.</span> <a href="https://github.com/eparker71/better-delivery-toolkit/issues/new?template=used-it.yml">Used this guide? Tell us how it went →</a><script>(function(){var f=document.currentScript.parentNode,s=f.dataset.slug;window.addEventListener('load',function(){if(!(window.goatcounter&&window.goatcounter.count))return;f.querySelector('.q').hidden=false;f.querySelectorAll('button').forEach(function(b){b.onclick=function(){window.goatcounter.count({path:'feedback/'+s+'/'+b.dataset.v,title:'Guide feedback',event:true});f.querySelector('.q').hidden=true;f.querySelector('.thanks').hidden=false;}})})})();</script></section>
+    <p style="color:var(--muted);font-size:12px">← <a href="../index.html">All tools</a> · <a href="../glossary.html">Glossary of terms</a></p>
+    <footer><span>“If this step had one more hour a day, would we finish more?”</span><span>© 2026 Eric Parker · CC BY 4.0 · eparker71.github.io/better-delivery-toolkit</span></footer>
+  </div>
+</div>
+</body>
+</html>

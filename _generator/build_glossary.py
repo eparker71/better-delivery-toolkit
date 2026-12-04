@@ -19,6 +19,16 @@ from brand import ACCENT, NAVY, CREDIT  # noqa: E402
 OUT = Path(__file__).resolve().parent.parent
 
 TERMS = [
+    ("Constraint (bottleneck)", "The step that limits how much a whole system can finish. Time gained there raises output; time "
+     "gained elsewhere mostly doesn't.", None, ["constraint", "vsm"]),
+    ("Theory of Constraints", "A way of improving a system by repeatedly finding its constraint, getting the most from it, pacing "
+     "other work to it, adding capacity if needed, and then finding the next one.", "Eliyahu M. Goldratt, The Goal.", ["constraint"]),
+    ("Utilisation", "The share of available time a person or step is busy. As it nears 100%, waiting grows steeply, because "
+     "there's no room to absorb variation.", "From queueing theory.", ["constraint", "buffer"]),
+    ("Value demand", "Requests a service exists to meet, such as placing an order or asking for a new account.",
+     "John Seddon, the Vanguard Method.", ["demand"]),
+    ("Failure demand", "Requests caused by a failure to do something, or to do it right, such as chasing, complaining or asking "
+     "again. It shrinks when the cause is fixed, not when it's answered faster.", "John Seddon, the Vanguard Method.", ["demand", "waste"]),
     ("Burndown chart", "A chart of the work remaining over time, usually within an iteration. It falls as work finishes, but "
      "hides scope that's added along the way; a burn-up chart shows both.", None, ["metrics", "forecast"]),
     ("Cumulative flow diagram (CFD)", "A chart of how many items are in each state over time, drawn as stacked bands. A band "

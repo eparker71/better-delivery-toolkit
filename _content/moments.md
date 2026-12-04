@@ -335,10 +335,23 @@ Ways to try:
 - Finish from the right: each day, ask what can move to done before anything new is started.
 - Compare how many items are in progress with how many people there are, and discuss the ratio.
 What if: Most of the work is waiting on other people?
-Tools: Kanban Board Design, Ageing WIP & SLE
+Tools: Kanban Board Design, Ageing WIP & SLE, Find the Constraint
 Spot it: Too much work in progress
 Bigger version: Lots of work is started but little is finished
 Prompt: wip
+
+## The same questions keep coming in
+Event: Board & flow
+You'll notice: Requests that sound familiar arrive again and again, and answering them crowds out planned work.
+What's going on: Some requests are what the team is there for. Others exist because something wasn't done, or wasn't done right. Answering those faster keeps them coming; removing their cause makes room for everything else.
+Ways to try:
+- For one week, mark each request as wanted or caused by a failure, then talk about the biggest group.
+- Follow one repeat request back to where it began, with someone from that step.
+- Change what people see first, such as a clearer message or page, and watch whether the requests drop.
+What if: The cause sits with a team that doesn't feel the cost?
+Tools: Demand Analysis, Waste Walk
+Spot it: Unplanned work wrecks plans
+Bigger version: Requests keep swamping the planned work
 
 ## The board doesn't look like how we work
 Event: Board & flow

@@ -44,6 +44,8 @@ Board files are in `boards/` (an `.html` page and an `.svg`), guides in `guides/
 | Estimation | `estimation-board` | `facilitator-guide-estimation.html` |
 | RACI & Decision Log | `raci-decision-log-board` | `facilitator-guide-raci-decision-log.html` |
 | Value Stream Map | `value-stream-map-board` | `facilitator-guide-value-stream-map.html` |
+| Find the Constraint | `find-the-constraint-board` | `facilitator-guide-find-the-constraint.html` |
+| Demand Analysis | `demand-analysis-board` | `facilitator-guide-demand-analysis.html` |
 | Lean Principles poster | `lean-principles-poster` | `facilitator-guide-lean-principles.html` |
 | Waste Walk | `waste-walk-board` | `facilitator-guide-waste-walk.html` |
 | A3 Problem-Solving | `a3-problem-solving-board` | `facilitator-guide-a3-problem-solving.html` |
@@ -130,7 +132,7 @@ The home page groups tools by what you're trying to do. No one framework is assu
 | Decide what to build | Product Vision Board, Persona & Journey Map, Opportunity Solution Tree, Impact Map, Prioritisation Board, Now · Next · Later Roadmap, Product Bet Canvas, Design Sprint |
 | Break down work | Epic Breakdown Canvas, User Story Map, Story Splitting, Example Mapping, Backlog Item Anatomy, Estimation |
 | Run events & iterations | Events & Cadences poster, Sprint Planning, Daily Sync, Backlog Refinement, Sprint Review |
-| Manage flow | Lean Principles, Waste Walk, Kanban Board Design, Kanban Cadences, Ageing WIP & SLE, Delivery Metrics at a Glance, Buffering & Swarming, Blocker Clustering, Impediments Board, Value Stream Map |
+| Manage flow | Lean Principles, Waste Walk, Kanban Board Design, Kanban Cadences, Ageing WIP & SLE, Delivery Metrics at a Glance, Buffering & Swarming, Blocker Clustering, Impediments Board, Value Stream Map, Find the Constraint, Demand Analysis |
 | Engineering practices | SDLC at a Glance, Delivery Pipeline Canvas, Test Strategy, Release Readiness & Strategy, Continuous Delivery Health Check, DevOps Principles, SLOs & Error Budgets, Pairing & Mobbing, Delivery Metrics & Tech Debt, Architecture Decision Record, Event Storming, Blameless Incident Review |
 | Reflect & improve | Retrospective Kit, Team Health Check, Psychological Safety Check, Anti-Pattern Spotter, Marginal Gains Workshop, 1% Experiment Canvas, Root Cause Analysis, A3 Problem-Solving |
 | Run a project | Right-Size Your Structure, Project Kickoff, Delivery Approach, Stakeholder Map, Pre-mortem, RAID Log, RACI & Decision Log, Release Forecast & Burn-up, Outcome Status Report, Project Close-out |

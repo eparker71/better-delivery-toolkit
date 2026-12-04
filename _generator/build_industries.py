@@ -80,7 +80,7 @@ INDUSTRIES = [
      "Work arrives unpredictably, much of it urgent, with service levels to meet. Planning fixed iterations rarely "
      "survives the first day, so manage flow: limit work in progress, make queues visible and learn from incidents.",
      ["kanban", "ageing", "blockers"],
-     ["slo", "devops", "buffer", "cadences", "incident", "rootcause", "vsm", "delivery-metrics", "impediments", "raci", "marginal"],
+     ["demand", "constraint", "slo", "devops", "buffer", "cadences", "incident", "rootcause", "vsm", "delivery-metrics", "impediments", "raci", "marginal"],
      [("Backlog", "ticket queue"), ("Class of service", "priority (P1 to P4)"),
       ("Service level expectation (SLE)", "service level target"), ("Increment", "change"),
       ("Swarming", "major-incident response")],

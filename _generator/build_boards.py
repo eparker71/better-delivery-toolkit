@@ -6812,6 +6812,173 @@ def build_a3_problem_solving():
                 "on the plan side; countermeasures, plan, check and follow-up on the do, check and act side.", "\n".join(b))
 
 
+# ---------------------------------------------------------------- find the constraint
+
+CONSTRAINT_STEPS = 6
+
+
+def build_find_constraint():
+    b = [header("Find the Constraint",
+                "Find the step that limits how much gets finished, get the most from it, and only then add capacity.",
+                "Manage Flow · Theory of Constraints (Eliyahu M. Goldratt) · The Five Focusing Steps, in Our Own Words",
+                header_fields(["Workflow", "Date"]))]
+
+    y, h = 148, 258
+    d = SLATE[0]
+    b.append(panel(24, y, 1632, h, 1, "Find It", SLATE, "LOOK FOR THE QUEUE · WORK PILES UP IN FRONT OF THE CONSTRAINT"))
+    cw = (1632 - 28 - (CONSTRAINT_STEPS - 1) * 22) / CONSTRAINT_STEPS
+    for i in range(CONSTRAINT_STEPS):
+        cx = 38 + i * (cw + 22)
+        b.append(R(cx, y + 66, cw, 132, "white", 6, f' stroke="{d}" stroke-opacity=".25"'))
+        if i:
+            b.append(T(cx - 11, y + 138, "›", 22, d, anchor="middle", op=".5"))
+        for j, f in enumerate(["Step:", "Waiting in front:", "Finishes / week:"]):
+            b.append(field(cx + 12, y + 96 + j * 40, f, cx + cw - 12, d, 10.5))
+    b.append(field(42, y + h - 24, "Our constraint is:", 800, d, 12))
+    b.append(field(830, y + h - 24, "How we know:", 1638, d, 12))
+
+    y, h = 420, 300
+    w = (1632 - 28) / 3
+    x = 24
+    d = BLUE[0]
+    b.append(panel(x, y, w, h, 2, "Get the Most From It", BLUE, "BEFORE SPENDING ANYTHING"))
+    b.append(T(x + 18, y + 78, "Where does the constraint's time go that it shouldn't?", 10.5, d, italic=True, op=".88"))
+    b.append(table(x + 18, y + 108, [("Time lost to", 190), ("What we'll change", w - 36 - 270), ("Who", 80)], 5, d, 33))
+
+    x += w + 14
+    d = PURPLE[0]
+    b.append(panel(x, y, w, h, 3, "Pace Everything to It", PURPLE, "OTHERS ADJUST TO SUIT"))
+    b.append(T(x + 18, y + 78, "Going faster anywhere else only makes the queue longer.", 10.5, d, italic=True, op=".88"))
+    for i, f in enumerate(["Stop starting when the queue reaches:", "Keep this much ready for it:",
+                           "Check quality before work reaches it by:", "When others have spare time, they:"]):
+        b.append(T(x + 18, y + 108 + i * 48, f, 11, d, weight=600))
+        b.append(L(x + 18, y + 132 + i * 48, x + w - 18, y + 132 + i * 48, WRITE))
+
+    x += w + 14
+    d = ORANGE[0]
+    b.append(panel(x, y, w, h, 4, "Add Capacity", ORANGE, "ONLY IF STILL NEEDED"))
+    b.append(T(x + 18, y + 78, "Teach others the skill, automate part of it, or add people or tools.", 10.5, d, italic=True, op=".88"))
+    b.append(table(x + 18, y + 108, [("Option", w - 36 - 170), ("Cost", 90), ("By when", 80)], 4, d, 33))
+    b.append(field(x + 18, y + h - 22, "We'll try:", x + w - 18, d))
+
+    y, h = 734, 326
+    x, w = 24, 808
+    d = RED[0]
+    b.append(panel(x, y, w, h, None, "Why Busy Means Slow", RED, "AVERAGE WAIT AS A MULTIPLE OF THE TIME THE TASK TAKES"))
+    gx, gy, gw, gh = x + 70, y + 76, 400, 196
+    b.append(L(gx, gy, gx, gy + gh, d, 1.2, ' stroke-opacity=".5"'))
+    b.append(L(gx, gy + gh, gx + gw, gy + gh, d, 1.2, ' stroke-opacity=".5"'))
+    px = lambda u: gx + (u - 40) / 56 * gw
+    py = lambda m: gy + gh - m / 20 * gh
+    pts = " ".join(f"{px(u):.1f},{py(u / (100 - u)):.1f}" for u in [40 + i * .5 for i in range(112)] if u / (100 - u) <= 20)
+    b.append(f'<polyline points="{pts}" fill="none" stroke="{d}" stroke-width="3"/>')
+    marks = []
+    for u in (50, 80, 90, 95):
+        m = round(u / (100 - u))
+        b.append(f'<circle cx="{px(u):g}" cy="{py(m):g}" r="5" fill="{ACCENT}"/>')
+        marks.append(f'<tspan x="{px(u) - 10:g}" y="{gy + gh + 18}" font-size="10">{u}%</tspan>'
+                     f'<tspan fill-opacity="0"> busy: wait </tspan>'
+                     f'<tspan x="{px(u) - 10:g}" y="{py(m) - 6:g}" font-size="12" font-weight="600" text-anchor="end">{m}×{" " if u < 95 else ""}</tspan>')
+    b.append(f'<text x="{px(50) - 10:g}" y="{gy + gh + 18}" font-family="{SANS}" fill="{d}">{"".join(marks)}</text>')
+    b.append(T(gx + gw / 2, gy + gh + 38, "HOW BUSY THE STEP IS", 8.5, d, MONO, anchor="middle", ls=".1em"))
+    b.append(T(gx - 10, gy + 10, "wait", 10, d, anchor="end"))
+    blocks = [(100, 12.5, d, 20, 600, ["A step that is always busy has", "no room to absorb variation,", "so work queues in front of it."]),
+              (178, 12, INK, 18, 400, ["Some slack isn't waste. It's what", "keeps waiting short."]),
+              (236, 10, MUTED, 15, 400, ["From the simplest queueing model.", "Real work differs, but the shape", "of the curve holds."])]
+    spans = []
+    for top, size, fill, step, weight, text in blocks:
+        for i, ln in enumerate(text):
+            spans.append(f'<tspan x="{x + 510:g}" y="{y + top + i * step}" font-size="{size}" fill="{fill}" font-weight="{weight}">{escape(ln)} </tspan>')
+    b.append(f'<text x="{x + 510:g}" y="{y + 100}" font-family="{SANS}" font-size="12" fill="{INK}">{"".join(spans)}</text>')
+
+    x, w = 846, 810
+    d = FOREST[0]
+    b.append(panel(x, y, w, h, 5, "Did It Move? Then Go Again", FOREST, "THE CONSTRAINT WILL SHIFT"))
+    b.append(table(x + 18, y + 84, [("Measure", 360), ("Before", 130), ("After", 130), ("Checked on", w - 36 - 620)], 3, d, 34))
+    for i, m in enumerate(["Items finished each week", "Items waiting in front of the constraint", "Days from start to finish"]):
+        ry = y + 116 + i * 34
+        b.append(T(x + 24, ry, m, 11, d))
+    b.append(field(x + 18, y + 244, "The constraint now:", x + w - 18, d))
+    b.append(checkbox(x + 18, y + 276, "It has moved: start again at step 1", d, 11))
+    b.append(checkbox(x + 18, y + 304, "Drop any rule we made for the old constraint that no longer helps", d, 11))
+
+    b.append(footer("What is everything else waiting for?",
+                    "If this step had one more hour a day, would we finish more?",
+                    "Manage Flow · Theory of Constraints · One Constraint at a Time"))
+    write_board("find-the-constraint-board", "Find the Constraint",
+                "A3 landscape board for finding and managing a bottleneck: map the steps with their queues and weekly "
+                "output, get the most from the constraint, pace other work to it, add capacity only if needed, check "
+                "whether throughput changed and start again; with a chart of how waiting grows as a step gets busier.",
+                "\n".join(b))
+
+
+# ---------------------------------------------------------------- demand analysis
+
+def build_demand_analysis():
+    b = [header("Demand Analysis",
+                "Study why work arrives: what you're here to do, and what comes back because something wasn't done, or done right.",
+                "Manage Flow · Value and Failure Demand (John Seddon, the Vanguard Method) · Study Demand Before Managing It",
+                header_fields(["Service / team", "Sample period"]))]
+
+    x, y, w, h = 24, 148, 1632, 150
+    d = SLATE[0]
+    b.append(panel(x, y, w, h, 1, "Listen to What Arrives", SLATE, "REAL REQUESTS, IN THE REQUESTER'S OWN WORDS"))
+    for i, f in enumerate(["Where requests arrive:", "Who we serve:"]):
+        b.append(field(x + 18, y + 86 + i * 36, f, x + 640, d))
+    for i, f in enumerate(["Requests we sampled:", "Sorted by:"]):
+        b.append(field(x + 670, y + 86 + i * 36, f, x + 1140, d))
+    for i, m in enumerate(["Take every request in the sample", "Write what they said, not our category", "Remove names"]):
+        b.append(checkbox(x + 1180, y + 78 + i * 26, m, d, 10.5))
+
+    y, h = 312, 440
+    for x, w, num, title, color, note_, hint in [
+            (24, 808, 2, "Value Demand", FOREST, "WHAT WE'RE HERE TO DO", "A request we'd be glad to get again: it's the purpose of the service."),
+            (846, 810, 3, "Failure Demand", RED, "SOMETHING WASN'T DONE, OR DONE RIGHT", "Chasing, complaining, asking again, fixing or explaining what should have been clear.")]:
+        d = color[0]
+        b.append(panel(x, y, w, h, num, title, color, note_))
+        b.append(T(x + 18, y + 78, hint, 10.5, d, italic=True, op=".88"))
+        b.append(table(x + 18, y + 108, [("Type of request", 270), ("In their words", w - 36 - 360), ("Count", 90)], 8, d, 35))
+        b.append(field(x + w - 220, y + h - 18, "Total:", x + w - 18, d, 12))
+
+    y, h = 766, 294
+    x, w = 24, 397
+    d = AMBER[0]
+    b.append(panel(x, y, w, h, 4, "The Split", AMBER, "SHADE THE BAR"))
+    for i, f in enumerate(["Value demand:", "Failure demand:", "Can't tell yet:"]):
+        b.append(field(x + 18, y + 86 + i * 34, f, x + w - 18, d))
+    bx, bw = x + 18, w - 36
+    b.append(T(bx, y + 196, "FAILURE AS A SHARE OF ALL DEMAND", 8.5, d, MONO, weight=600, ls=".1em"))
+    b.append(R(bx, y + 208, bw, 30, "white", 4, f' stroke="{d}" stroke-opacity=".4"'))
+    for i in range(1, 10):
+        b.append(L(bx + i * bw / 10, y + 208, bx + i * bw / 10, y + 238, d, 1, ' stroke-opacity=".18"'))
+    b.append(f'<text x="{bx}" y="{y + 254}" font-family="{SANS}" font-size="9.5" fill="{d}">'
+             f'<tspan>0% </tspan><tspan x="{bx + bw / 2}" text-anchor="middle">50% </tspan>'
+             f'<tspan x="{bx + bw}" text-anchor="end">100%</tspan></text>')
+    b.append(field(x + 18, y + h - 16, "Failure share:", x + w - 18, d))
+
+    x, w = 435, 604
+    d = PURPLE[0]
+    b.append(panel(x, y, w, h, 5, "Trace the Biggest", PURPLE, "FIND WHERE IT STARTS"))
+    for i, f in enumerate(["Biggest failure demand:", "What should have happened:", "Where it first went wrong:",
+                           "Why it goes wrong there:", "Who can change that:"]):
+        b.append(field(x + 18, y + 86 + i * 44, f, x + w - 18, d))
+
+    x, w = 1053, 603
+    d = EMERALD[0]
+    b.append(panel(x, y, w, h, 6, "Remove the Cause", EMERALD, "FIX THE SOURCE, NOT THE QUEUE"))
+    for i, f in enumerate(["Change we'll try:", "Owner:", "Sample again on:", "Failure share we hope to see:",
+                           "Failure share we did see:"]):
+        b.append(field(x + 18, y + 86 + i * 44, f, x + w - 18, d))
+
+    b.append(footer("Why did this person need to contact us at all?",
+                    "Which requests would simply stop if we got something right the first time?",
+                    "Manage Flow · Value and Failure Demand · Fix the Source"))
+    write_board("demand-analysis-board", "Demand Analysis",
+                "A3 landscape demand analysis board: sample real requests, list value demand and failure demand with counts "
+                "in the requester's words, work out the failure share, trace the biggest failure demand to where it starts, "
+                "and try a change then sample again.", "\n".join(b))
+
+
 # ---------------------------------------------------------------- worked examples
 # Filled-in copies of real boards for a fictional team (the "Basket team" at an online grocery service, the same
 # running example as the Backlog Item Anatomy poster). Each example reads the generated blank board and adds a layer
@@ -9148,6 +9315,72 @@ def example_ai_delivery():
     write_example("ai-delivery-board", "AI in Delivery", "".join(L_), ["Basket group", "Head of Digital", "September"])
 
 
+def example_find_constraint():
+    L_ = []
+    cw = (1632 - 28 - 5 * 22) / 6
+    for i, (name, q, n) in enumerate([("Refine", "2", "8"), ("Build", "1", "7"), ("Review", "2", "7"),
+                                      ("Test", "6", "4"), ("Accept", "1", "9"), ("Release", "0", "10")]):
+        cx = 38 + i * (cw + 22)
+        red = "#DC2626" if name == "Test" else PEN
+        for j, (lab, v) in enumerate([("Step:", name), ("Waiting in front:", q), ("Finishes / week:", n)]):
+            L_.append(hand(after(cx + 12, lab, 10.5), 244 + j * 40, v, 20, red))
+    L_ += [hand(after(42, "Our constraint is:", 12), 382, "testing, now that sign-off waits have gone", 19),
+           hand(after(830, "How we know:", 12), 382, "6 items queue for it; we only finish about 4 a week", 19)]
+    w = (1632 - 28) / 3
+    for i, row in enumerate([("Setting up test data", "script it", "Ravi"), ("Builds bounced back", "devs check examples first", "Jo"),
+                             ("Support questions", "rota, not Alex", "Tom"), ("Flaky reruns", "fix the 6 flaky tests", "Ravi")]):
+        for v, vx in zip(row, (46, 232, 24 + w - 94)):
+            L_.append(hand(vx, 556 + i * 33, v, 15))
+    x = 24 + w + 14
+    for i, v in enumerate(["4 items waiting for test", "2 items with examples agreed", "devs running the examples first",
+                           "test with Alex before starting new work"]):
+        L_.append(hand(x + 22, 552 + i * 48, v, 18))
+    x += w + 14
+    for i, row in enumerate([("Jo and Ravi pair-test with Alex", "time", "now"), ("Automate reorder regression", "5 days", "S20"),
+                             ("Hire a second tester", "high", "later")]):
+        for v, vx in zip(row, (x + 24, x + w - 164, x + w - 74)):
+            L_.append(hand(vx, 556 + i * 33, v, 15))
+    L_.append(hand(after(x + 18, "We'll try:"), 698, "pairing first; no hire yet", 18))
+    for i, row in enumerate([("4", "5"), ("6", "2"), ("14", "10")]):
+        ry = 849 + i * 34
+        L_ += [hand(1230, ry, row[0], 19), hand(1360, ry, row[1], 19), hand(1490, ry, "12 June", 17)]
+    L_ += [hand(after(864, "The constraint now:"), 976, "refinement: not enough work is ready", 18),
+           tick(864, 1010)]
+    write_example("find-the-constraint-board", "Find the Constraint", "".join(L_), ["Basket web app", "29 May"])
+
+
+def example_demand_analysis():
+    L_ = []
+    for i, (lab, v) in enumerate([("Where requests arrive:", "customer service: phone and chat"), ("Who we serve:", "weekly online shoppers")]):
+        L_.append(hand(after(42, lab), 232 + i * 36, v, 18))
+    for i, (lab, v) in enumerate([("Requests we sampled:", "120 about orders"), ("Sorted by:", "Priya, Mei, two agents")]):
+        L_.append(hand(after(694, lab), 232 + i * 36, v, 18))
+    L_ += [tick(1204, 226), tick(1204, 252), tick(1204, 278)]
+    for x0, w, rows, total in [
+            (24, 808, [("Change my delivery slot", "can I have Friday instead?", "24"), ("Add to an order", "I forgot the milk", "18"),
+                       ("Product questions", "does this have nuts in?", "14")], "56"),
+            (846, 810, [("Missing item, no warning", "my eggs just didn't come", "28"), ("Old promo price", "that offer had ended!", "17"),
+                        ("Chasing a reply", "I asked on Monday…", "11"), ("Can't find reorder", "where's my last shop?", "8")], "64")]:
+        for i, (a, q, n) in enumerate(rows):
+            ry = 449 + i * 35
+            L_ += [hand(x0 + 24, ry, a, 17), hand(x0 + 294, ry, q, 17), hand(x0 + w - 70, ry, n, 19)]
+        L_.append(hand(after(x0 + w - 220, "Total:", 12), 731, total, 21))
+    for i, (lab, v) in enumerate([("Value demand:", "56"), ("Failure demand:", "64"), ("Can't tell yet:", "0")]):
+        L_.append(hand(after(42, lab), 849 + i * 34, v, 18))
+    L_.append(R(42, 974, 361 * 64 / 120, 30, "#DC2626", 4, ' fill-opacity=".35"'))
+    L_.append(hand(after(42, "Failure share:"), 1041, "53%", 20, "#DC2626"))
+    for i, (lab, v) in enumerate([("Biggest failure demand:", "missing items, 28 contacts"),
+                                  ("What should have happened:", "a warning, with a choice"),
+                                  ("Where it first went wrong:", "stock looked fine at order time"),
+                                  ("Why it goes wrong there:", "the stock level is hours old"),
+                                  ("Who can change that:", "Warehouse, Store Ops, us")]):
+        L_.append(hand(after(453, lab), 849 + i * 44, v, 17))
+    for i, (lab, v) in enumerate([("Change we'll try:", "text customers when picking finds a gap"), ("Owner:", "Priya, with Store Ops"),
+                                  ("Sample again on:", "19 June"), ("Failure share we hope to see:", "under 40%")]):
+        L_.append(hand(after(1071, lab), 849 + i * 44, v, 17))
+    write_example("demand-analysis-board", "Demand Analysis", "".join(L_), ["Basket team", "5–16 May"])
+
+
 EXAMPLES = {"team-charter-board": example_team_charter, "sprint-planning-board": example_sprint_planning,
             "prioritisation-board": example_prioritisation, "retro-board-start-stop-continue": example_retro,
             "team-topology-board": example_team_topology, "skills-matrix-board": example_skills_matrix,
@@ -9180,7 +9413,8 @@ EXAMPLES = {"team-charter-board": example_team_charter, "sprint-planning-board":
             "test-strategy-board": example_test_strategy, "release-readiness-board": example_release_readiness,
             "cd-health-check-board": example_cd_health, "roadmap-board": example_roadmap,
             "user-manual-board": example_user_manual, "motivation-board": example_motivation,
-            "design-sprint-board": example_design_sprint, "ai-delivery-board": example_ai_delivery}
+            "design-sprint-board": example_design_sprint, "ai-delivery-board": example_ai_delivery,
+            "find-the-constraint-board": example_find_constraint, "demand-analysis-board": example_demand_analysis}
 
 
 if __name__ == "__main__":
@@ -9269,5 +9503,7 @@ if __name__ == "__main__":
     build_slo_error_budget()
     build_product_operating_model()
     build_metrics_at_a_glance()
+    build_find_constraint()
+    build_demand_analysis()
     for make in EXAMPLES.values():   # worked examples read the blank boards, so they run last
         make()

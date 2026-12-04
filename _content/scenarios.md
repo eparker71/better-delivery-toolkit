@@ -38,6 +38,16 @@ Longer term:
 - Keep a buffer for unplanned work and split items smaller.
 Tools: Retrospective Kit, Sprint Planning, Buffering & Swarming, Story Splitting
 
+## Requests keep swamping the planned work
+You'll notice: the queue refills as fast as it's cleared, and planned work slips.
+First moves:
+- Sample a week or two of real requests and sort them into wanted work and work caused by a failure.
+- Make the queue visible, and agree how much of it the team takes on at once.
+Longer term:
+- Trace the biggest repeat request to its source and fix it with whoever owns that step.
+- Keep a buffer sized from what still arrives, and sample again to see whether it shrinks.
+Tools: Demand Analysis, Buffering & Swarming, Kanban Board Design, A3 Problem-Solving
+
 ## Urgent work keeps interrupting the iteration
 You'll notice: support requests and "quick favours" that never make it onto the board.
 First moves:
@@ -85,7 +95,7 @@ First moves:
 - Swarm on the oldest items.
 Longer term:
 - Set WIP limits, track work item age, and agree a service level expectation.
-Tools: Daily Sync, Kanban Board Design, Ageing WIP & SLE
+Tools: Daily Sync, Kanban Board Design, Ageing WIP & SLE, Find the Constraint
 
 ## The project has grown from 5 to 40 people
 You'll notice: decisions get lost, teams duplicate or undo each other's work, meetings multiply, and nobody can see the whole plan.
@@ -384,7 +394,7 @@ First moves:
 - Check the overloaded team's cognitive load.
 Longer term:
 - Move work, skills or responsibilities to balance the flow.
-Tools: Value Stream Map, Team Topology Design, Cross-Team Sync
+Tools: Value Stream Map, Team Topology Design, Cross-Team Sync, Find the Constraint
 
 ## The same cross-team problem repeats every quarter
 You'll notice: it's on every retro, and nobody owns it.

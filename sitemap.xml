@@ -44,6 +44,7 @@
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/boards/delivery-approach-board.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/boards/delivery-metrics-board.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/boards/delivery-pipeline-board.html</loc></url>
+  <url><loc>https://eparker71.github.io/better-delivery-toolkit/boards/demand-analysis-board.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/boards/dependency-map-board.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/boards/design-sprint-board.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/boards/devops-principles-poster.html</loc></url>
@@ -55,6 +56,7 @@
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/boards/experiment-canvas.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/boards/facilitation-techniques-poster.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/boards/feedback-conversation-board.html</loc></url>
+  <url><loc>https://eparker71.github.io/better-delivery-toolkit/boards/find-the-constraint-board.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/boards/impact-map-board.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/boards/impediments-board.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/boards/incident-review-board.html</loc></url>
@@ -132,6 +134,7 @@
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/guides/facilitator-guide-delivery-approach.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/guides/facilitator-guide-delivery-metrics.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/guides/facilitator-guide-delivery-pipeline.html</loc></url>
+  <url><loc>https://eparker71.github.io/better-delivery-toolkit/guides/facilitator-guide-demand-analysis.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/guides/facilitator-guide-dependency-map.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/guides/facilitator-guide-design-sprint.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/guides/facilitator-guide-devops-principles.html</loc></url>
@@ -143,6 +146,7 @@
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/guides/facilitator-guide-experiment-canvas.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/guides/facilitator-guide-facilitation-techniques.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/guides/facilitator-guide-feedback-conversation.html</loc></url>
+  <url><loc>https://eparker71.github.io/better-delivery-toolkit/guides/facilitator-guide-find-the-constraint.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/guides/facilitator-guide-impact-map.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/guides/facilitator-guide-impediments.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/guides/facilitator-guide-incident-review.html</loc></url>
@@ -215,6 +219,7 @@
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/examples/worked-example-delegation-board.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/examples/worked-example-delivery-metrics-board.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/examples/worked-example-delivery-pipeline-board.html</loc></url>
+  <url><loc>https://eparker71.github.io/better-delivery-toolkit/examples/worked-example-demand-analysis-board.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/examples/worked-example-dependency-map-board.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/examples/worked-example-design-sprint-board.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/examples/worked-example-epic-breakdown-canvas.html</loc></url>
@@ -222,6 +227,7 @@
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/examples/worked-example-event-storming-board.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/examples/worked-example-example-mapping-board.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/examples/worked-example-experiment-canvas.html</loc></url>
+  <url><loc>https://eparker71.github.io/better-delivery-toolkit/examples/worked-example-find-the-constraint-board.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/examples/worked-example-impact-map-board.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/examples/worked-example-impediments-board.html</loc></url>
   <url><loc>https://eparker71.github.io/better-delivery-toolkit/examples/worked-example-incident-review-board.html</loc></url>

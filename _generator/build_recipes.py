@@ -49,6 +49,8 @@ EXAMPLES = [("team-charter", "Team Charter", "A new team's purpose, values, agre
             ("raci", "RACI & Decision Log", "Eight pieces of pilot work across eight roles, checked, plus three logged decisions."),
             ("delegation", "Delegation Board", "Eight decision areas, today's level and where each is heading, with guardrails."),
             ("cross-retro", "Cross-Team Retro", "What went well and what didn't across teams, five whys on the top problem, and fixes."),
+            ("constraint", "Find the Constraint", "Testing is the bottleneck: a queue of six, what steals its time, and what changed in two weeks."),
+            ("demand", "Demand Analysis", "120 customer service contacts sorted: over half are failure demand, and the biggest is traced."),
             ("vsm", "Value Stream Map", "Story to live in six steps: 16 days of lead time, 3 of work, and where it waits."),
             ("premortem", "Pre-mortem", "The subscriptions pilot has failed: why, the top risks, and how to prevent or spot them."),
             ("lean-coffee", "Lean Coffee", "Dot-voted topics, a timeboxed discussion with a wrap-up vote, takeaways and three actions."),

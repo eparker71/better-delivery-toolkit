@@ -77,7 +77,7 @@ ANTIPATTERNS = [
      "Strengthen the Definition of Done, and make waiting steps visible on the board.", ["team-charter", "kanban"]),
     ("flow", "Unplanned work wrecks every plan", "Unplanned work wrecks plans",
      "The team keeps missing what it planned, and trust erodes.",
-     "Measure how much unplanned work arrives, and plan a buffer for it.", ["buffer"]),
+     "Measure how much unplanned work arrives, and plan a buffer for it.", ["buffer", "demand"]),
     ("flow", "One person is the only one who can do a key task", "Single point of failure",
      "Work queues for them, and a holiday or illness stops delivery.",
      "Pair to spread the skill, and check the bus factor with a skills matrix.", ["skills", "pairing"]),

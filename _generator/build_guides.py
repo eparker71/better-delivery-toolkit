@@ -4666,6 +4666,111 @@ def feedback_html(slug):
             f'<a href="{FEEDBACK_URL}">Used this guide? Tell us how it went →</a><script>{FB_JS}</script></section>')
 
 
+GUIDES += [
+    dict(
+        slug="find-the-constraint",
+        title="Find the Constraint Guide",
+        subtitle="How to find the step that limits your flow, get the most from it, and notice when it moves.",
+        tag="Facilitator Run-Sheet · Manage Flow · Theory of Constraints",
+        boards=[("Open board", "find-the-constraint-board.html"), ("SVG", "find-the-constraint-board.svg")],
+        lede="What is everything else waiting for?",
+        intro=("In any workflow, one step usually limits how much gets finished: the <b>constraint</b>, or bottleneck. Improving "
+               "any other step may keep people busier, but it won't get more done; it mostly makes the queue in front of the "
+               "constraint longer. The <b>Theory of Constraints</b>, set out by Eliyahu M. Goldratt in <i>The Goal</i>, deals "
+               "with this in five repeating steps, described here in our own words: find the constraint, get the most from it, "
+               "pace everything else to it, add capacity if you still need to, and then look for where the constraint has gone. "
+               "The board also shows why a step that is busy nearly all the time builds long queues."),
+        glance=[("Duration", "60 min, then<br>a check in 2–4 weeks"), ("Group", "The people in the<br>workflow, 3–10"),
+                ("Use when", "Everyone is busy<br>but little finishes"), ("Output", "The constraint, a few<br>changes &amp; a check")],
+        before=["Print the board at A3 or 11×17, or share it on screen",
+                "Count what's waiting before each step today, and what each step finished in recent weeks; rough figures will do",
+                "Invite someone who works at each step, especially the one you suspect",
+                "Agree that the aim is to help the constraint, not to judge the people working in it"],
+        agenda_heads=["Time", "Section", "Facilitator notes"],
+        agenda=[("0–15", "1 · Find It", "Write the steps, what waits before each and what each finishes a week. Look for the big queue."),
+                ("15–30", "2 · Get the Most From It", "List what takes the constraint's time that shouldn't: rework, interruptions, waiting for inputs."),
+                ("30–40", "3 · Pace Everything to It", "Agree when others stop starting, what stays ready, and how they help."),
+                ("40–50", "4 · Add Capacity", "List options and costs. Often the first three steps are enough for now."),
+                ("50–60", "5 · Agree the Check", "Fill in the Before column and a date. Name who will bring the After figures.")],
+        sections_title="Clues to the constraint",
+        sections_intro="No single clue proves it. Look for two or three that point to the same step.",
+        sections=[("A growing queue", RED, ["Work piles up in front of it", "The steps after it run short"]),
+                  ("Always in demand", ORANGE, ["Booked up days ahead", "Asked to expedite"]),
+                  ("One person or skill", PURPLE, ["Only one can do it", "Holidays stop the flow"]),
+                  ("Outside the team", BLUE, ["An approval or another team", "Pace to it, and show the cost"]),
+                  ("A policy", SLATE, ["A weekly release slot", "A sign-off for every change"])],
+        tips=[("Walk the queues", "Look at where work is waiting, not at who looks busiest. The biggest queue is your best clue."),
+              ("Protect its time", "Before asking for people or money, stop the constraint doing rework, chasing or work others could do."),
+              ("Let others have slack", "Some people will sometimes be idle. Ask them to help the constraint rather than start something new."),
+              ("Name steps, not people", "Say “testing is the constraint”, never a person's name. The system put the queue there."),
+              ("Check what changed", "If finished work per week didn't rise, you may have improved a step that wasn't the constraint."),
+              ("Expect it to move", "Success moves the constraint. Revisit your new rules, so yesterday's fix doesn't become tomorrow's delay.")],
+        pitfalls=("making every step more efficient at once; hiring before protecting the constraint's time; keeping everyone fully "
+                  "busy; treating the person at the constraint as the problem; never going back to check whether it moved."),
+        after=[("This week", "Start the changes that cost nothing, and put the queue limit on the board."),
+               ("At the check date", "Fill in the After figures. Keep, adjust or drop each change."),
+               ("When it moves", "Start again at step 1 with the new constraint."),
+               ("Go deeper", "Map the whole flow with the Value Stream Map, or set limits on the Kanban board.")],
+        toolkit=("A <a href=\"facilitator-guide-value-stream-map.html\">Value Stream Map</a> shows where work waits from end to end. "
+                 "<a href=\"facilitator-guide-kanban-board-design.html\">Kanban Board Design</a> makes queue limits visible, "
+                 "<a href=\"facilitator-guide-buffering-swarming.html\">Buffering &amp; Swarming</a> gets others helping, and the "
+                 "<a href=\"facilitator-guide-skills-matrix.html\">Skills Matrix</a> shows who could learn the constrained skill."),
+        foot="“If this step had one more hour a day, would we finish more?”",
+    ),
+    dict(
+        slug="demand-analysis",
+        title="Demand Analysis Guide",
+        subtitle="How to sort the requests that reach you, and remove the ones caused by something going wrong.",
+        tag="Facilitator Run-Sheet · Manage Flow · Value and Failure Demand",
+        boards=[("Open board", "demand-analysis-board.html"), ("SVG", "demand-analysis-board.svg")],
+        lede="Why did this person need to contact us at all?",
+        intro=("Teams often manage incoming work as if all of it must be done, only faster. John Seddon, who developed the "
+               "<b>Vanguard Method</b>, draws a line between <b>value demand</b>, the requests a service exists to meet, and "
+               "<b>failure demand</b>, those caused by a failure to do something, or to do it right: chasing, complaining, asking "
+               "again, reporting the same fault. Failure demand can't be dealt with by working through it faster; it shrinks when "
+               "its cause is fixed. The board takes a sample of real requests, sorts them, finds the failure share, traces the "
+               "biggest type to where it starts, and sets a date to sample again. It suits support, operations and any team "
+               "that receives requests."),
+        glance=[("Duration", "60–90 min, plus<br>gathering the sample"), ("Group", "3–8, including those<br>who take requests"),
+                ("Use when", "Requests swamp<br>the planned work"), ("Output", "Failure share, a cause<br>&amp; one change")],
+        before=["Print the board at A3 or 11×17, or share it on screen",
+                "Collect a fair sample of real requests, such as every one from a typical week or two, or about 100",
+                "Remove names and personal details before sharing them",
+                "Invite the people who answer requests: they know which ones keep coming back"],
+        agenda_heads=["Time", "Section", "Facilitator notes"],
+        agenda=[("0–10", "1 · Listen", "Agree who the service is for. Read a few requests aloud, word for word."),
+                ("10–45", "2 · Value and 3 · Failure", "Sort each request. Group similar ones and count them. Park the doubtful ones."),
+                ("45–55", "4 · The Split", "Total each side and shade the bar. Ask what surprises people."),
+                ("55–75", "5 · Trace the Biggest", "Follow one real example back to where it first went wrong. Ask why there."),
+                ("75–90", "6 · Remove the Cause", "Agree one change, an owner, a date to sample again and what you hope to see.")],
+        sections_title="Failure demand often sounds like",
+        sections_intro="Listen to the words people use. The same request can be value or failure depending on why it was made.",
+        sections=[("Chasing", RED, ["“Any news?”", "“I sent this last week”"]),
+                  ("Not working", ORANGE, ["“It's broken again”", "“It says error”"]),
+                  ("Not clear", PURPLE, ["“What does this mean?”", "“Where do I find it?”"]),
+                  ("Not right", AMBER, ["“That's the wrong one”", "“You charged me twice”"]),
+                  ("Value demand", FOREST, ["“I'd like to order”", "“Can you set this up?”"])],
+        tips=[("Use their words", "Write what people asked, not your ticket category. Categories often hide why they got in touch."),
+              ("Sort a real sample", "Take every request from the period. Picking memorable ones tells you what annoyed you, not what arrives."),
+              ("Don't set a target", "A target for failure demand invites relabelling. Use the share to learn, and fix causes."),
+              ("Look upstream", "The cause is often in another step or team. Take them the examples, not just the totals."),
+              ("Blame no one", "The people who handle requests rarely cause them. Keep names out."),
+              ("Sample again", "Sort a new sample the same way. A single count can mislead, so watch the trend over a few.")],
+        pitfalls=("sorting from memory or ticket categories; calling all support work failure; getting faster at answering instead of "
+                  "removing the cause; turning the failure share into a performance target; sampling once and never again."),
+        after=[("This week", "Start the change, and tell the people who handle requests what you're trying."),
+               ("At the sample date", "Sort a new sample the same way. Did that type of request shrink?"),
+               ("Next quarter", "Trace the next biggest type, and share what you've removed."),
+               ("Go deeper", "Take a stubborn cause through an A3, or map the flow behind it.")],
+        toolkit=("Demand analysis shows why work arrives; a <a href=\"facilitator-guide-waste-walk.html\">Waste Walk</a> and the "
+                 "<a href=\"facilitator-guide-value-stream-map.html\">Value Stream Map</a> show what happens to it. Size room for "
+                 "what remains with <a href=\"facilitator-guide-buffering-swarming.html\">Buffering &amp; Swarming</a>, and take a "
+                 "stubborn cause through <a href=\"facilitator-guide-a3-problem-solving.html\">A3 Problem-Solving</a>."),
+        foot="“Which requests would simply stop if we got something right the first time?”",
+    ),
+]
+
+
 def render(g, css):
     n = 0
 
