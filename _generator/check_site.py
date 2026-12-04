@@ -205,7 +205,7 @@ def check_cheat_sheets():
             os.remove(tmp)
 
 
-CONTRAST_PAGES = ["index.html", "boards/sprint-planning-board.html", "guides/facilitator-guide-sprint-planning.html",
+CONTRAST_PAGES = ["index.html", "news.html", "boards/sprint-planning-board.html", "guides/facilitator-guide-sprint-planning.html",
                   "guides/facilitator-guide-marginal-gains.html", "examples/worked-example-adr-board.html", "scrum-master-agile-coach-cheat-sheet.html", "jira-cheat-sheet.html", "azure-devops-cheat-sheet.html",
                   "glossary.html", "start-here-by-role.html", "scenarios.html", "anti-patterns.html", "workshop-recipes.html", "reports-by-role.html", "moments.html",
                   "print-pack.html", "about.html", "make-it-yours.html", "404.html"]
