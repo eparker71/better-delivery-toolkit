@@ -248,7 +248,7 @@ header{{background:var(--navy);border-top:4px solid var(--accent);color:#fff;pad
 h1{{font:400 44px/1.05 'Instrument Serif',Georgia,serif;margin:0 0 8px;}}
 header p{{color:#94A3B8;margin:0 0 16px;max-width:740px;}}
 header p a{{color:#FDBA74;}}
-header a.back{{color:#94A3B8;font:500 11px 'Geist Mono',monospace;letter-spacing:.06em;}}
+header a.back{{color:#94A3B8;font:500 12.5px 'Geist',system-ui,sans-serif;}}
 nav.chips{{display:flex;flex-wrap:wrap;gap:8px;}}
 nav.chips a{{color:#fff;text-decoration:none;font-size:12.5px;border:1px solid #334155;border-radius:999px;padding:5px 12px;background:#0F2236;}}
 nav.chips a:hover{{border-color:var(--accent);}}
@@ -258,7 +258,7 @@ main{{padding:20px 0 48px;}}
 .ind h2{{font:400 28px/1.15 'Instrument Serif',Georgia,serif;margin:0 0 6px;}}
 .ind .why{{margin:0 0 10px;max-width:820px;}}
 .cols{{display:grid;grid-template-columns:1fr 1fr;gap:6px 28px;}}
-.lbl{{font:600 9.5px 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#9A3412;margin:12px 0 6px;}}
+.lbl{{font:600 11px 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#9A3412;margin:12px 0 6px;}}
 ol.start{{margin:0;padding-left:20px;font-weight:600;}}
 ol.start li{{margin:3px 0;}}
 .ind a{{color:var(--ink);}}
@@ -266,7 +266,7 @@ ol.start li{{margin:3px 0;}}
 .also,.skip{{margin:0;font-size:13px;color:var(--muted);}}
 .also a,.skip a{{color:var(--ink);}}
 table{{border-collapse:collapse;width:100%;font-size:13px;}}
-th{{text-align:left;font:600 9.5px 'Geist Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:0 8px 4px 0;border-bottom:1px solid var(--rule);}}
+th{{text-align:left;font:600 11px 'Geist Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:0 8px 4px 0;border-bottom:1px solid var(--rule);}}
 td{{padding:4px 8px 4px 0;border-bottom:1px solid var(--rule);vertical-align:top;}}
 td:first-child{{width:42%;}}
 ul.warn{{margin:0;padding-left:18px;font-size:13px;}}
@@ -275,7 +275,7 @@ a.ap{{color:#991B1B;font-size:12px;white-space:nowrap;}}
 .note{{background:#fff;border:1px solid var(--rule);border-radius:8px;padding:16px 18px;margin-top:24px;font-size:13px;}}
 .note h3{{margin:0 0 6px;font-size:15px;}}
 .note a{{color:#9A3412;}}
-footer{{font:9px 'Geist Mono',monospace;letter-spacing:.08em;color:#5B6B82;text-align:center;padding:0 16px 32px;}}
+footer{{font:11.5px 'Geist',system-ui,sans-serif;color:#5B6B82;text-align:center;padding:0 16px 32px;}}
 @media (max-width:700px){{.cols{{grid-template-columns:1fr;}} .ind{{padding:16px;}}}}
 @media print{{header{{padding:16px;}} nav.chips{{display:none;}} .ind{{break-inside:avoid;}}}}
 </style>

@@ -99,9 +99,9 @@ header{{background:var(--navy);border-top:4px solid var(--accent);color:#fff;pad
 h1{{font:400 44px/1.05 'Instrument Serif',Georgia,serif;margin:0 0 8px;}}
 header p{{color:#94A3B8;margin:0 0 16px;max-width:720px;}}
 header p a{{color:#FDBA74;}}
-header a.back{{color:#94A3B8;font:500 11px 'Geist Mono',monospace;letter-spacing:.06em;}}
+header a.back{{color:#94A3B8;font:500 12.5px 'Geist',system-ui,sans-serif;}}
 .bar{{display:flex;flex-wrap:wrap;gap:8px;align-items:center;}}
-.bar button{{font:500 11px 'Geist Mono',monospace;color:#fff;background:none;border:1px solid #334155;border-radius:14px;padding:5px 11px;cursor:pointer;}}
+.bar button{{font:500 12.5px 'Geist',system-ui,sans-serif;color:#fff;background:none;border:1px solid #334155;border-radius:14px;padding:5px 11px;cursor:pointer;}}
 .bar button:hover{{border-color:var(--accent);color:var(--accent);}}
 .bar button[aria-pressed="true"]{{background:#C2410C;border-color:#C2410C;}}
 .top{{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px;}}
@@ -117,7 +117,7 @@ h2 span{{color:#5B6B82;margin-left:6px;}}
 .sc h3{{margin:0 0 4px;font-size:16px;}}
 .sc .notice{{margin:0 0 8px;color:var(--muted);font-style:italic;font-size:13px;}}
 .cols{{display:grid;grid-template-columns:1fr 1fr;gap:16px;}}
-.cols b{{font:600 9px 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#9A3412;}}
+.cols b{{font:600 11px 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#9A3412;}}
 .cols div:last-child b{{color:#065F46;}}
 .cols ul{{margin:4px 0 0;padding-left:18px;font-size:13px;}}
 .cols li{{margin:2px 0;}}
@@ -129,7 +129,7 @@ h2 span{{color:#5B6B82;margin-left:6px;}}
 .more a{{color:#9A3412;}}
 code{{font:12px 'Geist Mono',monospace;background:#F1F5F9;border-radius:4px;padding:1px 5px;}}
 .hidden{{display:none !important;}}
-footer{{font:9px 'Geist Mono',monospace;letter-spacing:.08em;color:#5B6B82;text-align:center;padding:0 16px 32px;}}
+footer{{font:11.5px 'Geist',system-ui,sans-serif;color:#5B6B82;text-align:center;padding:0 16px 32px;}}
 @media (max-width:640px){{.cols{{grid-template-columns:1fr;}}}}
 @media print{{header{{padding:16px;}} .top,.bar{{display:none;}} .sc{{break-inside:avoid;}}}}
 </style>

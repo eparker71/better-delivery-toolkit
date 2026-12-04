@@ -91,22 +91,28 @@ footer{border-top:1px solid var(--rule);margin-top:28px;padding-top:12px;display
   h2{break-after:avoid;}
   .pb{break-before:page;}
 }
+@media screen{
+  .masthead .tag{font-size:11px;}
+  .glance b,.step .k{font-size:11px;}
+  th{font-size:11px;}
+  footer{font:11.5px var(--sans);letter-spacing:0;}
+}
 .boards{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0;}
-.boards a{font:500 10.5px var(--mono);letter-spacing:.04em;color:#fff;text-decoration:none;border:1px solid #334155;border-radius:6px;padding:5px 10px;}
+.boards a{font:500 12.5px var(--sans);color:#fff;text-decoration:none;border:1px solid #334155;border-radius:6px;padding:5px 10px;}
 .boards a.primary{background:#C2410C;border-color:#C2410C;}
 .content a{color:#9A3412;}
 @media print{.boards{display:none;}}
 .spec{border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:8px;padding:14px 18px;margin:18px 0 6px;background:#FFFBF7;}
 .spec h3{margin:0 0 4px;font-size:15px;}
 .spec p{margin:0 0 10px;font-size:13px;color:var(--muted);}
-.spec button{font:500 11px var(--mono);letter-spacing:.04em;color:#fff;background:var(--ink);border:0;border-radius:6px;padding:7px 12px;cursor:pointer;}
+.spec button{font:500 12.5px var(--sans);color:#fff;background:var(--ink);border:0;border-radius:6px;padding:7px 12px;cursor:pointer;}
 .spec button:hover{background:#C2410C;}
 .fb{margin:14px 0 6px;font-size:13px;color:var(--muted);}
 .fb a{color:#9A3412;}
-.fb button{font:500 11px var(--mono);color:var(--ink);background:#fff;border:1px solid var(--rule);border-radius:6px;padding:5px 10px;margin:0 4px;cursor:pointer;}
+.fb button{font:500 12.5px var(--sans);color:var(--ink);background:#fff;border:1px solid var(--rule);border-radius:6px;padding:5px 10px;margin:0 4px;cursor:pointer;}
 .fb button:hover{border-color:var(--accent);}
 @media print{.fb{display:none;}}
-.spec summary{display:inline-block;margin-left:10px;font:500 11px var(--mono);color:#9A3412;cursor:pointer;}
+.spec summary{display:inline-block;margin-left:10px;font:500 12.5px var(--sans);color:#9A3412;cursor:pointer;}
 .spec pre{white-space:pre-wrap;font:12px/1.5 var(--mono);background:#fff;border:1px solid var(--rule);border-radius:6px;padding:12px;margin:10px 0 0;max-height:360px;overflow:auto;}
 @media print{.spec{display:none;}}
 </style>

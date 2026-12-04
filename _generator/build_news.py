@@ -193,7 +193,7 @@ header{{background:var(--navy);border-top:4px solid var(--accent);color:#fff;pad
 .wrap{{max-width:900px;margin:0 auto;padding:0 16px;}}
 h1{{font:400 44px/1.05 'Instrument Serif',Georgia,serif;margin:0 0 8px;}}
 header p{{color:#94A3B8;margin:0 0 10px;max-width:720px;}}
-header a.back{{color:#94A3B8;font:500 11px 'Geist Mono',monospace;letter-spacing:.06em;}}
+header a.back{{color:#94A3B8;font:500 12.5px 'Geist',system-ui,sans-serif;}}
 header .checked{{color:#FDBA74;font:500 11px 'Geist Mono',monospace;letter-spacing:.08em;text-transform:uppercase;margin:0;}}
 main{{padding:18px 0 48px;}}
 .roles{{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px;}}
@@ -205,12 +205,12 @@ main{{padding:18px 0 48px;}}
 .news h2{{font:400 25px/1.15 'Instrument Serif',Georgia,serif;margin:0 0 6px;}}
 .news p{{margin:0 0 7px;}}
 .news ul{{margin:0 0 8px;padding-left:18px;}}
-.when,.lbl{{font:600 9.5px 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#9A3412;margin:0 0 3px !important;}}
+.when,.lbl{{font:600 11px 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#9A3412;margin:0 0 3px !important;}}
 .news .tools,.news .meta{{font-size:13px;}}
 .news .meta{{color:var(--muted);margin:0 0 2px;}}
 .news a,.note a{{color:#9A3412;}}
 .note{{background:#fff;border:1px solid var(--rule);border-radius:8px;padding:14px 18px;margin-top:22px;font-size:13px;}}
-footer{{font:9px 'Geist Mono',monospace;letter-spacing:.08em;color:#5B6B82;text-align:center;padding:0 16px 32px;}}
+footer{{font:11.5px 'Geist',system-ui,sans-serif;color:#5B6B82;text-align:center;padding:0 16px 32px;}}
 [hidden]{{display:none !important;}}
 @media (max-width:700px){{.roles{{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;}}}}
 @media print{{header{{padding:16px;}} .roles{{display:none;}} .news{{break-inside:avoid;}}}}

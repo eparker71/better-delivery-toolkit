@@ -385,7 +385,7 @@ header{{background:var(--navy);border-top:4px solid var(--accent);color:#fff;pad
 h1{{font:400 44px/1.05 'Instrument Serif',Georgia,serif;margin:0 0 8px;}}
 header p{{color:#94A3B8;margin:0 0 12px;max-width:780px;}}
 header p a{{color:#FDBA74;}}
-header a.back{{color:#94A3B8;font:500 11px 'Geist Mono',monospace;letter-spacing:.06em;}}
+header a.back{{color:#94A3B8;font:500 12.5px 'Geist',system-ui,sans-serif;}}
 nav.chips{{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;}}
 nav.chips a{{color:#fff;text-decoration:none;font-size:12.5px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:4px 11px;}}
 nav.chips a:hover{{background:#C2410C;}}
@@ -395,16 +395,16 @@ main{{padding:20px 0 48px;}}
 .rules ul{{margin:0;padding-left:18px;}}
 .rules li{{margin:2px 0;}}
 .rp{{background:#fff;border:1px solid var(--rule);border-left:4px solid #0C4A6E;border-radius:10px;padding:18px 22px;margin:0 0 14px;scroll-margin-top:12px;}}
-.rp .role{{font:600 9.5px 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#0C4A6E;margin:0;}}
+.rp .role{{font:600 11px 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#0C4A6E;margin:0;}}
 .rp h2{{font:400 26px/1.15 'Instrument Serif',Georgia,serif;margin:2px 0 2px;}}
 .rp .q{{font:italic 17px/1.35 'Instrument Serif',Georgia,serif;color:#0C4A6E;margin:0 0 10px;}}
 .cols{{display:grid;grid-template-columns:5fr 6fr;gap:6px 26px;}}
 .cols p{{margin:0;}}
 .cols ul{{margin:0;padding-left:18px;}}
-.lbl{{font:600 9.5px 'Geist Mono',monospace !important;letter-spacing:.12em;text-transform:uppercase;color:#9A3412;margin:10px 0 3px !important;}}
+.lbl{{font:600 11px 'Geist Mono',monospace !important;letter-spacing:.12em;text-transform:uppercase;color:#9A3412;margin:10px 0 3px !important;}}
 .tools a{{color:var(--ink);font-weight:500;}}
 .ex{{margin:8px 0 0;background:#F8FAFC;border:1px solid var(--rule);border-radius:8px;padding:12px 14px;align-self:start;}}
-.ex .tag{{font:600 9px 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 6px;}}
+.ex .tag{{font:600 11px 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 6px;}}
 .ex .eh{{font-weight:600;font-size:13px;margin:0;}}
 .ex .hl{{font:italic 15.5px/1.35 'Instrument Serif',Georgia,serif;margin:4px 0 8px;}}
 .ex table{{width:100%;border-collapse:collapse;font-size:12.5px;}}
@@ -423,7 +423,7 @@ button:hover{{background:#C2410C;}}
 .more a{{color:#9A3412;}}
 .note{{background:#fff;border:1px solid var(--rule);border-radius:8px;padding:14px 18px;margin-top:22px;font-size:13px;}}
 .note a{{color:#9A3412;}}
-footer{{font:9px 'Geist Mono',monospace;letter-spacing:.08em;color:#5B6B82;text-align:center;padding:0 16px 32px;}}
+footer{{font:11.5px 'Geist',system-ui,sans-serif;color:#5B6B82;text-align:center;padding:0 16px 32px;}}
 @media (max-width:760px){{.cols{{grid-template-columns:1fr;}} .ex th{{width:auto;}}}}
 @media print{{header{{padding:16px;}} nav.chips,button{{display:none;}} .rp{{break-inside:avoid;}}}}
 </style>

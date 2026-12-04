@@ -103,6 +103,8 @@ If the tool introduces new terms, add them to `TERMS` in `build_glossary.py`. If
 ## Conventions and gotchas
 
 - **Writing style:** British spelling (prioritisation, visualise, colour). Framework-neutral: don't brand the toolkit with any methodology. Name a framework only as the source of a practice (e.g. "big-room planning (SAFe: PI Planning)"). Credit originators in board taglines and guide intros. Trademarked models carry a notice (ADKAR® → Prosci, Inc.; Cynefin® → Cognitive Edge Pte Ltd; PMI®, PMP®, PMI-ACP®, PMBOK® → Project Management Institute, Inc.) in the board footer tag and guide. Before basing a tool on someone's framework, check its licence: share-alike (CC BY-SA, e.g. Lean Canvas, cynefin.io) or non-commercial (CC BY-NC, e.g. Liberating Structures) text can't be copied into this CC BY 4.0 site, so describe it in our own words and credit it, or design an original alternative (as the Product Bet Canvas did).
+- **Monospace on pages:** Geist Mono is only for small labels (11px or more on screen) and code. Anything clickable, and page footers, use Geist. Guide print sizes stay small (the enlarged label sizes sit in `@media screen`), so page counts hold.
+- **Home cards:** the whole card opens the board, because the primary link's `::after` covers it; other card links sit above it with `z-index`. Keep `class="primary" href="…"` together, since generators match it. `build_roles.py` adds the link's `aria-label`.
 - **`÷` glyph:** in Geist / Geist Mono at board sizes it reads as `+`. Use `/` instead.
 - **`header_fields` labels:** the write-on line starts 96px after the label start, so keep labels to about 15 characters.
 - **`panel(num=...)`:** accepts letters too (the RAID board uses `"R"`, `"A"`, …). Pass `None` for no badge.

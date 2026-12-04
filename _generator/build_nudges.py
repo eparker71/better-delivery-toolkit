@@ -33,7 +33,7 @@ CSS = """/* nudge:css */
 .nudge .ns{display:block;margin-top:6px;font:italic 15px/1.3 'Instrument Serif',Georgia,serif;color:var(--muted);}
 .nudge .nlinks{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin-top:8px;font-size:12.5px;}
 .nudge a{color:#9A3412;}
-.nudge button{font:500 11px 'Geist Mono',monospace;letter-spacing:.04em;color:var(--ink);background:none;border:1px solid #CBD5E1;border-radius:14px;padding:4px 11px;cursor:pointer;}
+.nudge button{font:500 12.5px 'Geist',system-ui,sans-serif;color:var(--ink);background:none;border:1px solid #CBD5E1;border-radius:14px;padding:4px 11px;cursor:pointer;}
 .nudge button:hover{border-color:var(--accent);color:#9A3412;}
 .nudge button[hidden]{display:none;}
 /* /nudge:css */

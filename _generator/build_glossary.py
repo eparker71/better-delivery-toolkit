@@ -401,9 +401,9 @@ header{{background:var(--navy);border-top:4px solid var(--accent);color:#fff;pad
 .wrap{{max-width:860px;margin:0 auto;padding:0 16px;}}
 h1{{font:400 44px/1.05 'Instrument Serif',Georgia,serif;margin:0 0 8px;}}
 header p{{color:#94A3B8;margin:0 0 16px;max-width:680px;}}
-header a.back{{color:#94A3B8;font:500 11px 'Geist Mono',monospace;letter-spacing:.06em;}}
+header a.back{{color:#94A3B8;font:500 12.5px 'Geist',system-ui,sans-serif;}}
 .tools{{display:flex;flex-wrap:wrap;gap:6px;align-items:center;}}
-.jump a{{font:500 11px 'Geist Mono',monospace;color:#fff;text-decoration:none;border:1px solid #334155;border-radius:4px;padding:3px 7px;}}
+.jump a{{font:500 12.5px 'Geist',system-ui,sans-serif;color:#fff;text-decoration:none;border:1px solid #334155;border-radius:4px;padding:3px 7px;}}
 .jump a:hover{{border-color:var(--accent);color:var(--accent);}}
 input{{font:14px 'Geist',system-ui,sans-serif;padding:8px 12px;border-radius:6px;border:1px solid #334155;background:#0F2236;color:#fff;width:100%;max-width:360px;margin-bottom:12px;}}
 input::placeholder{{color:#64748B;}}
@@ -418,7 +418,7 @@ h2{{font:500 11px 'Geist Mono',monospace;letter-spacing:.14em;color:var(--muted)
 .term .see a{{color:var(--ink);}}
 .term .see a:hover{{color:var(--accent);}}
 .hidden{{display:none;}}
-footer{{font:9px 'Geist Mono',monospace;letter-spacing:.08em;color:#5B6B82;text-align:center;padding:0 16px 32px;}}
+footer{{font:11.5px 'Geist',system-ui,sans-serif;color:#5B6B82;text-align:center;padding:0 16px 32px;}}
 @media print{{header{{padding:16px;}} input,.jump{{display:none;}} .term{{break-inside:avoid;}}}}
 </style>
 </head>

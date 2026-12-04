@@ -28,7 +28,7 @@ EXTRA_CSS = """
 .mom a{color:#9A3412;}
 .mom b{color:var(--ink);}
 .boards{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0;}
-.boards a{font:500 10.5px var(--mono);letter-spacing:.04em;color:#fff;text-decoration:none;border:1px solid #334155;border-radius:6px;padding:5px 10px;}
+.boards a{font:500 12.5px var(--sans);color:#fff;text-decoration:none;border:1px solid #334155;border-radius:6px;padding:5px 10px;}
 .boards a.primary{background:#C2410C;border-color:#C2410C;}
 .content a{color:#9A3412;}
 .example{border:1px solid var(--rule);border-radius:8px;overflow:hidden;margin:10px 0;}
@@ -37,6 +37,7 @@ EXTRA_CSS = """
 .example b{background:#F8FAFC;padding:7px 12px;font:600 9px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
 .example span{padding:7px 12px;font-size:12.5px;}
 @media (max-width:640px){.example div{grid-template-columns:1fr;}}
+@media screen{.example b{font-size:11px;}}
 @media print{.boards{display:none;}}
 """
 
