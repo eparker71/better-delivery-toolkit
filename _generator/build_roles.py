@@ -259,7 +259,7 @@ html,body{{margin:0;background:#F1F5F9;}}
 body{{font-family:'Geist',Inter,system-ui,sans-serif;color:var(--ink);font-size:14px;line-height:1.5;}}
 header{{background:var(--navy);border-top:4px solid var(--accent);color:#fff;padding:36px 16px 28px;}}
 .wrap{{max-width:1040px;margin:0 auto;padding:0 16px;}}
-h1{{font:400 44px/1.05 'Instrument Serif',Georgia,serif;margin:0 0 8px;}}
+h1{{font:600 37px/1.05 'Geist',Inter,system-ui,sans-serif;letter-spacing:-.015em;margin:0 0 8px;}}
 header p{{color:#94A3B8;margin:0 0 18px;max-width:680px;}}
 header p a{{color:#FDBA74;}}
 header a.back{{color:#94A3B8;font:500 12.5px 'Geist',system-ui,sans-serif;}}
@@ -269,11 +269,11 @@ nav a:hover{{border-color:var(--accent);color:var(--accent);}}
 main{{padding:24px 0 48px;}}
 .role{{background:#fff;border:1px solid var(--rule);border-radius:10px;padding:20px 22px;margin:0 0 16px;box-shadow:0 1px 3px rgba(0,0,0,.05);scroll-margin-top:16px;}}
 .rh{{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;}}
-.role h2{{font:400 26px/1.1 'Instrument Serif',Georgia,serif;margin:0;}}
+.role h2{{font:600 22px/1.1 'Geist',Inter,system-ui,sans-serif;letter-spacing:-.015em;margin:0;}}
 .role p{{margin:6px 0 14px;color:var(--muted);}}
 a.filter{{font:500 12.5px 'Geist',system-ui,sans-serif;color:#9A3412;text-decoration:none;}}
 a.filter:hover{{text-decoration:underline;}}
-.lbl{{font:600 11px 'Geist Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:10px 0 6px;}}
+.lbl{{font:600 11px 'Geist',system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:10px 0 6px;}}
 .tools{{display:flex;flex-wrap:wrap;gap:8px;}}
 .tool{{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--rule);border-radius:6px;padding:5px 10px;font-size:13px;}}
 .tool a{{color:var(--ink);text-decoration:none;}}

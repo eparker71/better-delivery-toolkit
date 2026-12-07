@@ -191,10 +191,10 @@ html,body{{margin:0;background:#F1F5F9;}}
 body{{font-family:'Geist',Inter,system-ui,sans-serif;color:var(--ink);font-size:14px;line-height:1.55;}}
 header{{background:var(--navy);border-top:4px solid var(--accent);color:#fff;padding:36px 16px 24px;}}
 .wrap{{max-width:900px;margin:0 auto;padding:0 16px;}}
-h1{{font:400 44px/1.05 'Instrument Serif',Georgia,serif;margin:0 0 8px;}}
+h1{{font:600 37px/1.05 'Geist',Inter,system-ui,sans-serif;letter-spacing:-.015em;margin:0 0 8px;}}
 header p{{color:#94A3B8;margin:0 0 10px;max-width:720px;}}
 header a.back{{color:#94A3B8;font:500 12.5px 'Geist',system-ui,sans-serif;}}
-header .checked{{color:#FDBA74;font:500 11px 'Geist Mono',monospace;letter-spacing:.08em;text-transform:uppercase;margin:0;}}
+header .checked{{color:#FDBA74;font:500 11px 'Geist',system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;margin:0;}}
 main{{padding:18px 0 48px;}}
 .roles{{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px;}}
 .roles button{{font:500 12.5px 'Geist',system-ui,sans-serif;color:var(--ink);background:#fff;border:1px solid #CBD5E1;border-radius:999px;padding:6px 12px;cursor:pointer;white-space:nowrap;}}
@@ -202,10 +202,10 @@ main{{padding:18px 0 48px;}}
 #count{{color:var(--muted);font-size:13px;margin:6px 0 12px;}}
 #stale{{background:#FEF3C7;border:1px solid #FCD34D;color:#78350F;border-radius:8px;padding:10px 14px;margin:0 0 12px;}}
 .news{{background:#fff;border:1px solid var(--rule);border-left:4px solid #1E3A8A;border-radius:10px;padding:16px 20px;margin:0 0 12px;scroll-margin-top:12px;}}
-.news h2{{font:400 25px/1.15 'Instrument Serif',Georgia,serif;margin:0 0 6px;}}
+.news h2{{font:600 21px/1.15 'Geist',Inter,system-ui,sans-serif;letter-spacing:-.015em;margin:0 0 6px;}}
 .news p{{margin:0 0 7px;}}
 .news ul{{margin:0 0 8px;padding-left:18px;}}
-.when,.lbl{{font:600 11px 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#9A3412;margin:0 0 3px !important;}}
+.when,.lbl{{font:600 11px 'Geist',system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#9A3412;margin:0 0 3px !important;}}
 .news .tools,.news .meta{{font-size:13px;}}
 .news .meta{{color:var(--muted);margin:0 0 2px;}}
 .news a,.note a{{color:#9A3412;}}

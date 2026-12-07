@@ -34,7 +34,7 @@ EXTRA_CSS = """
 .example{border:1px solid var(--rule);border-radius:8px;overflow:hidden;margin:10px 0;}
 .example div{display:grid;grid-template-columns:30% 1fr;border-bottom:1px solid var(--rule);}
 .example div:last-child{border-bottom:none;}
-.example b{background:#F8FAFC;padding:7px 12px;font:600 9px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+.example b{background:#F8FAFC;padding:7px 12px;font:600 9px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
 .example span{padding:7px 12px;font-size:12.5px;}
 @media (max-width:640px){.example div{grid-template-columns:1fr;}}
 @media screen{.example b{font-size:11px;}}

@@ -121,13 +121,13 @@ html,body{{margin:0;background:#F1F5F9;}}
 body{{font-family:'Geist',Inter,system-ui,sans-serif;color:var(--ink);font-size:14.5px;line-height:1.55;}}
 header{{background:var(--navy);border-top:4px solid var(--accent);color:#fff;padding:36px 16px 26px;}}
 .wrap{{max-width:860px;margin:0 auto;padding:0 16px;}}
-h1{{font:400 44px/1.05 'Instrument Serif',Georgia,serif;margin:0 0 8px;}}
+h1{{font:600 37px/1.05 'Geist',Inter,system-ui,sans-serif;letter-spacing:-.015em;margin:0 0 8px;}}
 header p{{color:#94A3B8;margin:0;max-width:680px;}}
 header a.back{{color:#94A3B8;font:500 12.5px 'Geist',system-ui,sans-serif;}}
 main{{padding:24px 0 48px;}}
 .step{{background:#fff;border:1px solid var(--rule);border-radius:10px;padding:18px 22px;margin:0 0 14px;}}
-.step h2{{font:400 26px/1.15 'Instrument Serif',Georgia,serif;margin:0 0 4px;}}
-.step .n{{font:600 11px 'Geist Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#9A3412;}}
+.step h2{{font:600 22px/1.15 'Geist',Inter,system-ui,sans-serif;letter-spacing:-.015em;margin:0 0 4px;}}
+.step .n{{font:600 11px 'Geist',system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#9A3412;}}
 .opts{{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;}}
 .opts button{{font:500 13.5px 'Geist',system-ui,sans-serif;color:var(--ink);background:#F8FAFC;border:1px solid #CBD5E1;border-radius:999px;padding:8px 15px;cursor:pointer;text-align:left;}}
 .opts button:hover{{border-color:var(--accent);}}
@@ -143,10 +143,10 @@ main{{padding:24px 0 48px;}}
 .step.done .edit{{display:inline;}}
 .sub{{color:var(--muted);font-size:13px;margin:0;}}
 [hidden]{{display:none !important;}}
-#result h2{{font:400 30px/1.1 'Instrument Serif',Georgia,serif;margin:22px 0 12px;}}
+#result h2{{font:600 26px/1.1 'Geist',Inter,system-ui,sans-serif;letter-spacing:-.015em;margin:22px 0 12px;}}
 .rec{{background:#fff;border:1px solid var(--rule);border-left:5px solid var(--accent);border-radius:10px;padding:16px 20px;margin:0 0 12px;}}
 .rec h3{{margin:0 0 4px;font-size:17px;}}
-.rec .num{{font:600 11px 'Geist Mono',monospace;color:#9A3412;margin-right:6px;}}
+.rec .num{{font:600 11px 'Geist',system-ui,sans-serif;color:#9A3412;margin-right:6px;}}
 .rec p{{margin:0 0 6px;}}
 .rec .why{{color:var(--muted);font-size:13px;}}
 .rec .links a{{display:inline-block;margin:6px 8px 0 0;font:500 12.5px 'Geist',sans-serif;text-decoration:none;color:var(--ink);border:1px solid #CBD5E1;border-radius:999px;padding:5px 12px;}}

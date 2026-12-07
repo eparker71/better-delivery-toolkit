@@ -359,7 +359,7 @@ html,body{{margin:0;background:#F1F5F9;}}
 body{{font-family:'Geist',Inter,system-ui,sans-serif;color:var(--ink);font-size:14px;line-height:1.55;}}
 header{{background:var(--navy);border-top:4px solid var(--accent);color:#fff;padding:36px 16px 26px;}}
 .wrap{{max-width:1080px;margin:0 auto;padding:0 16px;}}
-h1{{font:400 44px/1.05 'Instrument Serif',Georgia,serif;margin:0 0 8px;}}
+h1{{font:600 37px/1.05 'Geist',Inter,system-ui,sans-serif;letter-spacing:-.015em;margin:0 0 8px;}}
 header p{{color:#94A3B8;margin:0 0 14px;max-width:760px;}}
 header p a{{color:#FDBA74;}}
 header a.back{{color:#94A3B8;font:500 12.5px 'Geist',system-ui,sans-serif;}}
@@ -373,7 +373,7 @@ main{{padding:20px 0 48px;}}
 .care b{{color:#9A3412;}}
 .care ul{{margin:6px 0 0;padding-left:18px;}}
 .care a{{color:#9A3412;}}
-h2{{font:500 11px 'Geist Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:28px 0 10px;scroll-margin-top:12px;}}
+h2{{font:500 11px 'Geist',system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:28px 0 10px;scroll-margin-top:12px;}}
 h2 span{{margin-left:6px;}}
 .grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px;}}
 .pc{{background:#fff;border:1px solid var(--rule);border-top:4px solid #1E3A8A;border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;}}

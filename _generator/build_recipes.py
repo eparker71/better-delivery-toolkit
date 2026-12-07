@@ -248,16 +248,16 @@ html,body{{margin:0;background:#F1F5F9;}}
 body{{font-family:'Geist',Inter,system-ui,sans-serif;color:var(--ink);font-size:14px;line-height:1.55;}}
 header{{background:var(--navy);border-top:4px solid var(--accent);color:#fff;padding:36px 16px 26px;}}
 .wrap{{max-width:1040px;margin:0 auto;padding:0 16px;}}
-h1{{font:400 44px/1.05 'Instrument Serif',Georgia,serif;margin:0 0 8px;}}
+h1{{font:600 37px/1.05 'Geist',Inter,system-ui,sans-serif;letter-spacing:-.015em;margin:0 0 8px;}}
 header p{{color:#94A3B8;margin:0 0 18px;max-width:720px;}}
 header a.back{{color:#94A3B8;font:500 12.5px 'Geist',system-ui,sans-serif;}}
 .toc{{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}}
-.toc b{{display:block;font:600 11px 'Geist Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:6px;}}
+.toc b{{display:block;font:600 11px 'Geist',system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:6px;}}
 .toc a{{display:block;color:#fff;text-decoration:none;font-size:13px;margin:0 0 6px;}}
 .toc a:hover{{color:var(--accent);}}
 .toc a span{{color:#94A3B8;font-size:11.5px;}}
 main{{padding:8px 0 48px;}}
-h2{{font:500 11px 'Geist Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:28px 0 10px;}}
+h2{{font:500 11px 'Geist',system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:28px 0 10px;}}
 .exs{{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;}}
 .exnav{{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 6px;}}
 .exnav a{{font-size:12.5px;color:var(--ink);text-decoration:none;background:#fff;border:1px solid var(--rule);border-radius:999px;padding:4px 11px;}}
@@ -273,28 +273,28 @@ h3.exg{{font-size:15px;margin:22px 0 10px;scroll-margin-top:12px;}}
 .intro a{{color:#9A3412;}}
 .kits{{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}}
 .kit{{background:#fff;border:1px solid var(--rule);border-top:4px solid var(--k);border-radius:8px;padding:14px 18px;}}
-.kit h3{{margin:0;font:400 24px/1.1 'Instrument Serif',Georgia,serif;}}
-.kit .size{{margin:2px 0 10px;color:var(--muted);font:500 11px 'Geist Mono',monospace;}}
-.kit b{{display:block;font:600 11px 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--k);margin-top:8px;}}
+.kit h3{{margin:0;font:600 20px/1.1 'Geist',Inter,system-ui,sans-serif;letter-spacing:-.015em;}}
+.kit .size{{margin:2px 0 10px;color:var(--muted);font:500 11px 'Geist',system-ui,sans-serif;}}
+.kit b{{display:block;font:600 11px 'Geist',system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--k);margin-top:8px;}}
 .kit ol,.kit ul{{margin:4px 0 0;padding-left:20px;font-size:13px;}}
 .kit li{{margin:4px 0;}}
 .kit li a{{color:var(--ink);font-weight:500;}}
 .kit li span{{display:block;color:var(--muted);font-size:12px;}}
 .rc{{background:#fff;border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:8px;padding:16px 20px;margin:0 0 14px;scroll-margin-top:12px;}}
 .rc:target{{box-shadow:0 0 0 3px rgba(235,108,54,.35);}}
-.rc h3{{margin:0 0 8px;font:400 26px/1.1 'Instrument Serif',Georgia,serif;}}
+.rc h3{{margin:0 0 8px;font:600 22px/1.1 'Geist',Inter,system-ui,sans-serif;letter-spacing:-.015em;}}
 dl{{margin:0 0 10px;display:grid;gap:3px;}}
 dl div{{display:grid;grid-template-columns:80px 1fr;}}
-dt{{font:600 9px/2.2 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#9A3412;}}
+dt{{font:600 9px/2.2 'Geist',system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#9A3412;}}
 dd{{margin:0;}}
 .cols{{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:10px;}}
-.cols b{{font:600 11px 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#065F46;}}
+.cols b{{font:600 11px 'Geist',system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#065F46;}}
 .cols ul{{margin:4px 0 0;padding-left:18px;font-size:13px;}}
 table{{width:100%;border-collapse:collapse;font-size:13px;table-layout:fixed;}}
 th:nth-child(1){{width:56px;}} th:nth-child(2){{width:72px;}} th:nth-child(3){{width:30%;}}
-th{{text-align:left;font:600 11px 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--rule);padding:6px 8px;}}
+th{{text-align:left;font:600 11px 'Geist',system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--rule);padding:6px 8px;}}
 td{{border-bottom:1px solid #F1F5F9;padding:6px 8px;vertical-align:top;}}
-td.t,td.m{{font:500 12px 'Geist Mono',monospace;color:var(--muted);white-space:nowrap;}}
+td.t,td.m{{font:500 12px 'Geist',system-ui,sans-serif;color:var(--muted);white-space:nowrap;}}
 td.tool{{width:30%;}}
 td.tool a{{color:var(--ink);font-weight:500;}}
 td.tool a.g{{font:500 12.5px 'Geist',system-ui,sans-serif;color:#9A3412;font-weight:400;margin-left:4px;}}
@@ -374,23 +374,23 @@ html,body{{margin:0;background:#F1F5F9;}}
 body{{font-family:'Geist',Inter,system-ui,sans-serif;color:var(--ink);font-size:14px;line-height:1.55;}}
 header{{background:var(--navy);border-top:4px solid var(--accent);color:#fff;padding:36px 16px 26px;}}
 .wrap{{max-width:1040px;margin:0 auto;padding:0 16px;}}
-h1{{font:400 44px/1.05 'Instrument Serif',Georgia,serif;margin:0 0 8px;}}
+h1{{font:600 37px/1.05 'Geist',Inter,system-ui,sans-serif;letter-spacing:-.015em;margin:0 0 8px;}}
 header p{{color:#94A3B8;margin:0 0 6px;max-width:720px;}}
 header a.back{{color:#94A3B8;font:500 12.5px 'Geist',system-ui,sans-serif;}}
 main{{padding:8px 0 48px;}}
 .cols{{columns:2 320px;column-gap:16px;}}
 section{{break-inside:avoid;background:#fff;border:1px solid var(--rule);border-radius:8px;padding:12px 16px;margin:0 0 16px;}}
-h2{{font:500 11px 'Geist Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:2px 0 8px;}}
+h2{{font:500 11px 'Geist',system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:2px 0 8px;}}
 ul{{list-style:none;margin:0;padding:0;}}
 li{{display:flex;gap:10px;align-items:baseline;padding:5px 0;border-top:1px solid #F1F5F9;}}
 li:first-child{{border-top:none;}}
 li a{{color:var(--ink);font-weight:500;text-decoration:none;flex:1;}}
 li a:hover{{color:#9A3412;text-decoration:underline;}}
-li span{{color:var(--muted);font:500 11px 'Geist Mono',monospace;}}
+li span{{color:var(--muted);font:500 11px 'Geist',system-ui,sans-serif;}}
 li a.v{{flex:none;font:500 12.5px 'Geist',system-ui,sans-serif;color:#9A3412;}}
 .how{{column-span:all;margin-top:8px;}}
 .how table{{width:100%;border-collapse:collapse;font-size:13px;margin:4px 0 6px;}}
-.how th{{text-align:left;font:600 11px 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:6px 8px;border-bottom:1px solid var(--rule);}}
+.how th{{text-align:left;font:600 11px 'Geist',system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:6px 8px;border-bottom:1px solid var(--rule);}}
 .how td{{padding:7px 8px;border-bottom:1px solid #F1F5F9;vertical-align:top;}}
 .how td:first-child{{font-weight:600;white-space:nowrap;}}
 .how p{{margin:6px 0 2px;font-size:13px;color:var(--muted);}}
@@ -486,7 +486,7 @@ html,body{{margin:0;background:#F1F5F9;}}
 body{{font-family:'Geist',Inter,system-ui,sans-serif;color:var(--ink);font-size:14px;line-height:1.55;}}
 header{{background:var(--navy);border-top:4px solid var(--accent);color:#fff;padding:36px 16px 26px;}}
 .wrap{{max-width:960px;margin:0 auto;padding:0 16px;}}
-h1{{font:400 44px/1.05 'Instrument Serif',Georgia,serif;margin:0 0 8px;}}
+h1{{font:600 37px/1.05 'Geist',Inter,system-ui,sans-serif;letter-spacing:-.015em;margin:0 0 8px;}}
 header p{{color:#94A3B8;margin:0 0 14px;max-width:740px;}}
 header p a{{color:#FDBA74;}}
 header a.back{{color:#94A3B8;font:500 12.5px 'Geist',system-ui,sans-serif;}}
@@ -495,12 +495,12 @@ nav.months a{{color:#fff;text-decoration:none;font-size:12.5px;border:1px solid 
 nav.months a:hover{{border-color:var(--accent);}}
 .cast{{background:#fff;border:1px solid var(--rule);border-radius:8px;padding:14px 18px;margin:20px 0 4px;font-size:13px;}}
 .cast b{{font-weight:600;}}
-h2{{font:400 28px/1.15 'Instrument Serif',Georgia,serif;margin:30px 0 12px;scroll-margin-top:12px;}}
+h2{{font:600 24px/1.15 'Geist',Inter,system-ui,sans-serif;letter-spacing:-.015em;margin:30px 0 12px;scroll-margin-top:12px;}}
 h2 span{{color:var(--muted);font-size:20px;}}
 ol{{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid #CBD5E1;}}
 li{{position:relative;display:grid;grid-template-columns:86px 1fr;gap:12px;margin:0 0 12px;}}
 li::before{{content:"";position:absolute;left:-25px;top:18px;width:10px;height:10px;border-radius:50%;background:var(--accent);border:2px solid #F1F5F9;}}
-.d{{font:500 12px 'Geist Mono',monospace;color:var(--muted);padding-top:14px;}}
+.d{{font:500 12px 'Geist',system-ui,sans-serif;color:var(--muted);padding-top:14px;}}
 a.st{{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:center;background:#fff;border:1px solid var(--rule);border-radius:8px;padding:8px;text-decoration:none;color:var(--ink);}}
 a.st:hover{{border-color:var(--accent);}}
 a.st img{{width:150px;aspect-ratio:1680/1190;object-fit:cover;border-radius:4px;background:#E2E8F0;}}

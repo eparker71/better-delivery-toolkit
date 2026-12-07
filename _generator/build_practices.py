@@ -241,24 +241,24 @@ html,body{{margin:0;background:#F1F5F9;}}
 body{{font-family:'Geist',Inter,system-ui,sans-serif;color:var(--ink);font-size:14px;line-height:1.55;}}
 header{{background:var(--navy);border-top:4px solid var(--accent);color:#fff;padding:36px 16px 26px;}}
 .wrap{{max-width:1040px;margin:0 auto;padding:0 16px;}}
-h1{{font:400 44px/1.05 'Instrument Serif',Georgia,serif;margin:0 0 8px;}}
+h1{{font:600 37px/1.05 'Geist',Inter,system-ui,sans-serif;letter-spacing:-.015em;margin:0 0 8px;}}
 header p{{color:#94A3B8;margin:0 0 16px;max-width:720px;}}
 header p a{{color:#FDBA74;}}
 header a.back{{color:#94A3B8;font:500 12.5px 'Geist',system-ui,sans-serif;}}
 input{{font:14px 'Geist',system-ui,sans-serif;padding:8px 12px;border-radius:6px;border:1px solid #334155;background:#0F2236;color:#fff;width:100%;max-width:360px;}}
 input::placeholder{{color:#64748B;}}
 main{{padding:16px 0 48px;}}
-h2{{font:500 11px 'Geist Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:26px 0 10px;}}
+h2{{font:500 11px 'Geist',system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:26px 0 10px;}}
 h2 span{{color:#5B6B82;margin-left:6px;}}
 .grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:12px;}}
 .gp{{position:relative;background:#fff;border:1px solid var(--rule);border-top:4px solid #065F46;border-radius:8px;padding:14px 16px;scroll-margin-top:16px;}}
 .gp:target{{box-shadow:0 0 0 3px #C2410C;}}
-.gp .num{{position:absolute;top:12px;right:14px;font:500 11px 'Geist Mono',monospace;color:var(--muted);}}
+.gp .num{{position:absolute;top:12px;right:14px;font:500 11px 'Geist',system-ui,sans-serif;color:var(--muted);}}
 .gp h3{{margin:0 30px 6px 0;font-size:16px;line-height:1.3;}}
 .gp p{{margin:0 0 6px;font-size:13px;}}
-.gp .principle{{font:italic 17px/1.35 'Instrument Serif',Georgia,serif;color:#065F46;margin-bottom:8px;}}
+.gp .principle{{font:400 17px/1.35 'Geist',Inter,system-ui,sans-serif;letter-spacing:0;color:#065F46;margin-bottom:8px;}}
 .gp .why{{color:var(--muted);}}
-.gp .lbl{{font:600 11px 'Geist Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:10px 0 4px;}}
+.gp .lbl{{font:600 11px 'Geist',system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:10px 0 4px;}}
 .gp ul{{margin:0 0 8px;padding-left:18px;font-size:13px;}}
 .gp li{{margin:2px 0;}}
 .gp .src{{font-size:12px;color:var(--muted);font-style:italic;}}

@@ -2,7 +2,7 @@
 """Generate the printable A3 facilitation boards (SVG + HTML) for my_agile_tools.
 
 Every board shares the visual language of the Marginal Gains Workshop Board:
-navy header band, orange accent, Instrument Serif / Geist / Geist Mono, the
+navy header band, orange accent, Geist throughout, the
 eight colour-coded area pairs, dotted sticky-note zones and footer prompts.
 
 Run:  python3 _generator/build_boards.py      (writes into the parent folder)
@@ -54,8 +54,6 @@ def T(x, y, s, size=11, fill=INK, font=SANS, weight=None, anchor=None,
     a.append(f'font-family="{font}" font-size="{size}"')
     if weight:
         a.append(f'font-weight="{weight}"')
-    if italic:
-        a.append('font-style="italic"')
     a.append(f'fill="{fill}"')
     if op is not None:
         a.append(f'fill-opacity="{op}"')
@@ -135,7 +133,7 @@ def header(title, subtitle, tagline, right=""):
         R(0, 0, W, H, "url(#bg)"),
         R(0, 0, W, 4, ACCENT),
         R(0, 4, W, 134, NAVY),
-        T(24, 70, title, 42, "white", SERIF, weight=400),
+        T(24, 70, title, 38, "white", SERIF, weight=600, ls="-.5"),
         T(24, 100, subtitle, 13, "#94A3B8"),
         T(24, 120, tagline, 9, "#8291A6", MONO, ls=".06em"),
         right,
@@ -604,7 +602,7 @@ def build_experiment_canvas():
     for i, (lead, hint) in enumerate(rows):
         ly = y + 86 + i * 56
         b.append(T(x + 18, ly, lead, 20, PURPLE[0], SERIF, italic=True))
-        b.append(T(x + 18 + text_w(lead, 20) * 0.82 + 12, ly, f"({hint})", 9, PURPLE[0], MONO, op=".88", ls=".04em"))
+        b.append(T(x + 18 + text_w(lead, 20) + 12, ly, f"({hint})", 9, PURPLE[0], MONO, op=".88", ls=".04em"))
         b.append(L(x + 18, ly + 26, x + w - 18, ly + 26, PURPLE[0], 1, ' stroke-opacity=".25"'))
     b.append(T(x + w - 18, y + 306, "TIP: keep it small enough to start tomorrow", 8.5, PURPLE[0], MONO, anchor="end", op=".88", ls=".1em"))
 
@@ -2219,8 +2217,8 @@ def build_ageing_wip():
     d = PURPLE[0]
     b.append(panel(x, y, w, h, 3, "Our Service Level Expectation", PURPLE, "A FORECAST FOR ONE ITEM, NOT A TARGET"))
     b.append(T(x + 18, y + 104, "85% of our items finish within", 22, d, SERIF, italic=True))
-    b.append(L(x + 262, y + 107, x + 342, y + 107, d, 1.2, ' stroke-opacity=".4"'))
-    b.append(T(x + 352, y + 104, "days.", 22, d, SERIF, italic=True))
+    b.append(L(x + 330, y + 107, x + 410, y + 107, d, 1.2, ' stroke-opacity=".4"'))
+    b.append(T(x + 420, y + 104, "days.", 22, d, SERIF, italic=True))
     for i, f in enumerate(["Based on how many items, from when to when:", "The clock starts when:", "The clock stops when:"]):
         b.append(field(x + 18, y + 160 + i * 38, f, x + w - 18, d))
 
@@ -8656,7 +8654,7 @@ def example_ageing_wip():
     L_ += [hand(after(1138, lab), 644 + i * 30, v, 17)
            for i, (lab, v) in enumerate([("50th percentile (days):", "4.5"), ("70th percentile (days):", "6"),
                                          ("85th percentile (days):", "9")])]
-    L_ += [hand(326, 860, "9", 26, anchor="middle"),
+    L_ += [hand(394, 860, "9", 26, anchor="middle"),
            hand(after(42, "Based on how many items, from when to when:"), 918, "the last 10, March to April", 17),
            hand(after(42, "The clock starts when:"), 956, "someone pulls it into Building", 17),
            hand(after(42, "The clock stops when:"), 994, "it's released to customers", 17)]

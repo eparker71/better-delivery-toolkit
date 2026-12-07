@@ -9,6 +9,8 @@ import re
 from collections import Counter
 from html import unescape
 
+from brand import MONO
+
 W, H = 1680, 1190
 TOP, BOTTOM = 148, 1060
 
@@ -57,7 +59,7 @@ def _texts(svg):
         t = " ".join(unescape(re.sub(r"<[^>]+>", "", m.group(2))).split())
         if t:
             out.append(dict(x=x, y=y, t=t, size=float(a.get("font-size", 11)), fill=a.get("fill", ""),
-                            weight=a.get("font-weight", ""), mono="Mono" in a.get("font-family", "")))
+                            weight=a.get("font-weight", ""), mono=unescape(a.get("font-family", "")) == MONO))
     return out
 
 
@@ -150,7 +152,7 @@ def _content(items):
 def spec(svg_path, board_url=""):
     svg = open(svg_path, encoding="utf-8").read()
     texts = _texts(svg)
-    title = next((t["t"] for t in texts if t["size"] >= 40), "")
+    title = next((t["t"] for t in texts if t["size"] >= 36 and t["y"] < 100), "")
     subtitle = next((t["t"] for t in texts if t["size"] == 13 and t["y"] < 140), "")
     head_right = [t for t in texts if t["x"] >= 1350 and t["y"] < 140]
     fields = [_case(t["t"], title=True) for t in head_right if t["mono"] and t["t"] not in ("LEGEND", "HOW TO READ IT", "LEVELS")]

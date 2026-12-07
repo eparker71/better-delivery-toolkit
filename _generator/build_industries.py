@@ -245,7 +245,7 @@ html,body{{margin:0;background:#F1F5F9;}}
 body{{font-family:'Geist',Inter,system-ui,sans-serif;color:var(--ink);font-size:14px;line-height:1.55;}}
 header{{background:var(--navy);border-top:4px solid var(--accent);color:#fff;padding:36px 16px 26px;}}
 .wrap{{max-width:1040px;margin:0 auto;padding:0 16px;}}
-h1{{font:400 44px/1.05 'Instrument Serif',Georgia,serif;margin:0 0 8px;}}
+h1{{font:600 37px/1.05 'Geist',Inter,system-ui,sans-serif;letter-spacing:-.015em;margin:0 0 8px;}}
 header p{{color:#94A3B8;margin:0 0 16px;max-width:740px;}}
 header p a{{color:#FDBA74;}}
 header a.back{{color:#94A3B8;font:500 12.5px 'Geist',system-ui,sans-serif;}}
@@ -255,10 +255,10 @@ nav.chips a:hover{{border-color:var(--accent);}}
 main{{padding:20px 0 48px;}}
 .ind{{background:#fff;border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:10px;padding:18px 22px;margin:0 0 16px;scroll-margin-top:16px;}}
 .ind:target{{box-shadow:0 0 0 3px #C2410C;}}
-.ind h2{{font:400 28px/1.15 'Instrument Serif',Georgia,serif;margin:0 0 6px;}}
+.ind h2{{font:600 24px/1.15 'Geist',Inter,system-ui,sans-serif;letter-spacing:-.015em;margin:0 0 6px;}}
 .ind .why{{margin:0 0 10px;max-width:820px;}}
 .cols{{display:grid;grid-template-columns:1fr 1fr;gap:6px 28px;}}
-.lbl{{font:600 11px 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#9A3412;margin:12px 0 6px;}}
+.lbl{{font:600 11px 'Geist',system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#9A3412;margin:12px 0 6px;}}
 ol.start{{margin:0;padding-left:20px;font-weight:600;}}
 ol.start li{{margin:3px 0;}}
 .ind a{{color:var(--ink);}}
@@ -266,7 +266,7 @@ ol.start li{{margin:3px 0;}}
 .also,.skip{{margin:0;font-size:13px;color:var(--muted);}}
 .also a,.skip a{{color:var(--ink);}}
 table{{border-collapse:collapse;width:100%;font-size:13px;}}
-th{{text-align:left;font:600 11px 'Geist Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:0 8px 4px 0;border-bottom:1px solid var(--rule);}}
+th{{text-align:left;font:600 11px 'Geist',system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:0 8px 4px 0;border-bottom:1px solid var(--rule);}}
 td{{padding:4px 8px 4px 0;border-bottom:1px solid var(--rule);vertical-align:top;}}
 td:first-child{{width:42%;}}
 ul.warn{{margin:0;padding-left:18px;font-size:13px;}}

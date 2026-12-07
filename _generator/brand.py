@@ -8,12 +8,14 @@ don't read this file; update their colours and footer text by hand if you rebran
 ACCENT = "#eb6c36"   # orange: top rule, badges, highlights
 NAVY = "#0C1A2E"     # header band
 
-# Fonts (Google Fonts). Change the URL and the three family names together.
-FONT_URL = ("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1"
-            "&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap")
+# Fonts (Google Fonts). One family, Geist, does everything; Geist Mono is kept for code and copyable prompts on pages.
+# On boards SERIF (titles, sentence starters) is Geist, and MONO (small all-caps labels) is Geist too, spelt without
+# Inter so board_spec.py can still tell labels from other text. Change the URL and the family names together.
+FONT_URL = ("https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600"
+            "&display=swap")
 SANS = "'Geist',Inter,system-ui,sans-serif"
-SERIF = "'Instrument Serif',Georgia,serif"
-MONO = "'Geist Mono',Consolas,monospace"
+SERIF = SANS
+MONO = "'Geist',system-ui,sans-serif"
 
 # Credit line, printed on every generated board, guide and page
 AUTHOR = "Eric Parker"

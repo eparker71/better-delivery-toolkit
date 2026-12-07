@@ -27,10 +27,10 @@ SEED = "2026"
 
 CSS = """/* nudge:css */
 .nudge{display:block;margin:28px 0 0;padding:12px 16px;border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:8px;background:#fff;font-size:13.5px;line-height:1.5;}
-.nudge .nk{display:block;font:500 11px 'Geist Mono',monospace;letter-spacing:.14em;color:#9A3412;text-transform:uppercase;margin-bottom:4px;}
+.nudge .nk{display:block;font:500 11px 'Geist',system-ui,sans-serif;letter-spacing:.14em;color:#9A3412;text-transform:uppercase;margin-bottom:4px;}
 .nudge .nt{color:var(--ink);font-weight:600;margin-right:6px;}
 .nudge .nx{color:#334155;}
-.nudge .ns{display:block;margin-top:6px;font:italic 15px/1.3 'Instrument Serif',Georgia,serif;color:var(--muted);}
+.nudge .ns{display:block;margin-top:6px;font:400 15px/1.3 'Geist',Inter,system-ui,sans-serif;letter-spacing:0;color:var(--muted);}
 .nudge .nlinks{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin-top:8px;font-size:12.5px;}
 .nudge a{color:#9A3412;}
 .nudge button{font:500 12.5px 'Geist',system-ui,sans-serif;color:var(--ink);background:none;border:1px solid #CBD5E1;border-radius:14px;padding:4px 11px;cursor:pointer;}

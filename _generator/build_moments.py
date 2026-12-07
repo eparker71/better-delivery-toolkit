@@ -79,7 +79,7 @@ html,body{{margin:0;background:#F1F5F9;}}
 body{{font-family:'Geist',Inter,system-ui,sans-serif;color:var(--ink);font-size:14px;line-height:1.55;}}
 header{{background:var(--navy);border-top:4px solid var(--accent);color:#fff;padding:36px 16px 26px;}}
 .wrap{{max-width:1080px;margin:0 auto;padding:0 16px;}}
-h1{{font:400 44px/1.05 'Instrument Serif',Georgia,serif;margin:0 0 8px;}}
+h1{{font:600 37px/1.05 'Geist',Inter,system-ui,sans-serif;letter-spacing:-.015em;margin:0 0 8px;}}
 header p{{color:#94A3B8;margin:0 0 14px;max-width:780px;}}
 header p a{{color:#FDBA74;}}
 header a.back{{color:#94A3B8;font:500 12.5px 'Geist',system-ui,sans-serif;}}
@@ -91,26 +91,26 @@ nav.chips a:hover{{border-color:var(--accent);}}
 main{{padding:20px 0 48px;}}
 .how{{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 4px;}}
 .how div{{background:#fff;border:1px solid var(--rule);border-radius:8px;padding:12px 16px;font-size:13px;}}
-.how b{{display:block;font:600 11px 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#9A3412;margin-bottom:3px;}}
-h2{{font:500 11px 'Geist Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:28px 0 10px;scroll-margin-top:12px;}}
+.how b{{display:block;font:600 11px 'Geist',system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#9A3412;margin-bottom:3px;}}
+h2{{font:500 11px 'Geist',system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:28px 0 10px;scroll-margin-top:12px;}}
 h2 span{{margin-left:6px;}}
 .grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:12px;}}
 .mc{{background:#fff;border:1px solid var(--rule);border-top:4px solid #0C4A6E;border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;scroll-margin-top:12px;}}
 .mc h3{{margin:0 0 6px;font-size:16px;}}
 .mc p{{margin:0 0 8px;}}
 .mc .notice{{color:var(--muted);font-size:13px;}}
-.mc .notice b,.mc .going b{{font:600 11px 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#0C4A6E;margin-right:6px;}}
+.mc .notice b,.mc .going b{{font:600 11px 'Geist',system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#0C4A6E;margin-right:6px;}}
 .ways{{background:#FFF7ED;border:1px solid #FED7AA;border-left:4px solid #C2410C;border-radius:6px;padding:9px 12px;margin:2px 0 8px;}}
 .ways ul{{margin:0;padding-left:18px;}}
 .ways li{{margin:0 0 5px;}}
 .ways li:last-child{{margin:0;}}
-.lbl{{font:600 11px 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;margin:0 0 4px !important;}}
+.lbl{{font:600 11px 'Geist',system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin:0 0 4px !important;}}
 .ways .lbl{{color:#9A3412;}}
 .ways .lbl em{{font-style:normal;text-transform:none;letter-spacing:0;font-weight:500;color:var(--muted);}}
 .yours{{background:#EFF6FF;border:1px solid #BFDBFE;border-left:4px solid #1E3A8A;border-radius:6px;padding:9px 12px;margin:0 0 8px;}}
 .yours .lbl{{color:#1E3A8A;}}
 .yours p{{margin:0 0 4px;}}
-.yours .wi{{font:italic 15px/1.35 'Instrument Serif',Georgia,serif;}}
+.yours .wi{{font:400 15px/1.35 'Geist',Inter,system-ui,sans-serif;letter-spacing:0;}}
 .yours .stem{{font-size:12.5px;color:var(--muted);margin:0;}}
 .mc .deeper{{font-size:12px;color:var(--muted);margin:auto 0 0;padding-top:8px;border-top:1px solid var(--rule);}}
 .mc .deeper a{{color:#9A3412;}}
