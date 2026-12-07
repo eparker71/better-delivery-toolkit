@@ -380,7 +380,7 @@ FILTER_JS = """<!-- roles:js -->
     if(box.checked && !added){
       added=true;
       document.querySelectorAll('.card').forEach(function(c){
-        var a=c.querySelector('a.primary'), f=a && a.getAttribute('href').match(/([^\/]+)\.html$/);
+        var a=c.querySelector('a.primary'), f=a && a.getAttribute('href').match(/([^\\/]+)\\.html$/);
         if(!f) return;
         var img=document.createElement('img');
         img.className='th'; img.alt=''; img.loading='lazy'; img.width=660; img.height=467;
