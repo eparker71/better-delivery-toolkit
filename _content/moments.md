@@ -591,3 +591,17 @@ Ways to try:
 - Discuss a topic without AI first, then compare the result with what it would have said.
 What if: The team is short of time, and the draft looks good enough?
 Tools: AI in Delivery, AI Working Agreement
+
+## We planned more than we've ever finished
+Event: Planning & refinement
+You'll notice: The sprint holds far more than the last few did, nobody expects to finish it, and unfinished items roll over again.
+What's going on: A plan built from hope teaches the team that plans don't count. Missed plans cost trust, and carry-over hides how much the team can really do. A forecast from what the team has finished before is smaller, but it is one people can believe and meet.
+Ways to try:
+- Count the items finished in each of the last six iterations, and plan to the middle of that range.
+- Order everything wanted, draw a line where the team expects to reach, and commit only to what's above it.
+- Plan to the finished count for three iterations as a trial, then compare goals met and items carried over.
+- Reserve a share of capacity for requests that arrive, and plan the rest.
+What if: The person ordering the work wanted twice as much, and the team had no say in the amount?
+Tools: Sprint Planning, Estimation, Buffering & Swarming, Ageing WIP & SLE
+Spot it: Stories keep carrying over
+Bigger version: The organisation says Scrum, but the team wants flow

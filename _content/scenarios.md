@@ -246,6 +246,17 @@ Longer term:
 - Agree in the team charter what "up to date" means and why, and stop using the data to judge individuals.
 Tools: Jira Cheat Sheet, Azure DevOps Cheat Sheet, Kanban Board Design, Daily Sync, Team Charter
 
+## The organisation says Scrum, but the team wants flow
+You'll notice: a team is told to use Scrum, someone wants to run it "as Kanban", and the argument is about the name while sprints keep ending with unfinished work.
+First moves:
+- Ask what "must be Scrum" means here: the roles, the events, a reporting format, or only the word. Often less is fixed than people assume.
+- Keep the sprint, its goal and its events, and add the Kanban practices that serve flow: visible work, a limit on work in progress, and clear policies.
+- Plan from what the team has actually finished in recent iterations, not from what it hopes to finish, and reserve a share of capacity for requests that arrive.
+Longer term:
+- Review after a few iterations: are goals met more often, is work finishing sooner, and is carry-over falling? Let those results settle the debate.
+- Write down which practices the team uses and why, so the approach doesn't depend on one person.
+Tools: Kanban Cadences, Kanban Board Design, Ageing WIP & SLE, Sprint Planning, Estimation, Buffering & Swarming
+
 # Product & backlog
 
 ## Stakeholders keep adding work mid-iteration
