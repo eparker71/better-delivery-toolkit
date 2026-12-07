@@ -4893,7 +4893,9 @@ GUIDES += [
                "points in plain words: <b>iteration-based</b> (as in the Scrum Guide), <b>flow-based</b> (as in the Kanban Guide) "
                "and <b>plan-driven</b> (phases and gates). It then asks the team to write down, for each part of how it works, "
                "what it keeps, borrows or skips, and why. The comparison is a summary in our own words, not the guides' text, and "
-               "no starting point is the right one."),
+               "no starting point is the right one. Credits: the <a href=\"https://scrumguides.org/\">Scrum Guide</a> is by Ken Schwaber "
+               "and Jeff Sutherland (CC BY-SA 4.0), and the <a href=\"https://kanbanguides.org/\">Kanban Guide</a> is by Orderly "
+               "Disruption Limited and Daniel S. Vacanti, Inc. (CC BY 4.0)."),
         glance=[("Duration", "60 min"), ("Group", "The team, plus whoever<br>orders the work"),
                 ("Use when", "A way of working is<br>imposed or isn't working"), ("Output", "A written mix, its reasons<br>&amp; a review date")],
         before=["Print the board at A3 or 11\u00d717, or share it on screen",
