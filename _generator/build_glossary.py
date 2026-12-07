@@ -297,7 +297,7 @@ TERMS = [
      "within 8 days”.", "From the Kanban Guide.", ["ageing"]),
     ("Scrumban", "A mix of Scrum and Kanban. A team keeps some Scrum roles and events and adds Kanban practices, such as limiting "
      "work in progress and planning from what it finishes. Teams mean different things by it, so say which parts you use.",
-     "Named by Corey Ladas; meanings vary.", ["kanban", "cadences", "sprint-planning"]),
+     "Named by Corey Ladas; meanings vary.", ["mix", "kanban", "cadences", "sprint-planning"]),
     ("Sprint Zero", "A short, timeboxed set-up period before a team's first iteration: forming the team, agreeing the vision, "
      "building a first backlog and setting up tools. Also called Iteration 0 or a team launch.",
      "Not part of the Scrum Guide, which expects every sprint to deliver something usable. Disciplined Agile calls it inception.",

@@ -100,6 +100,7 @@ TOOLS = {
     "a3": ("A3 Problem-Solving", "a3-problem-solving-board.html", "facilitator-guide-a3-problem-solving.html", "a3-problem-solving"),
     "pipeline": ("Delivery Pipeline Canvas", "delivery-pipeline-board.html", "facilitator-guide-delivery-pipeline.html", "delivery-pipeline"),
     "testing": ("Test Strategy", "test-strategy-board.html", "facilitator-guide-test-strategy.html", "test-strategy"),
+    "mix": ("Mix Your Ways of Working", "ways-of-working-board.html", "facilitator-guide-ways-of-working.html", "ways-of-working-board"),
     "explore": ("Exploratory Testing Session", "exploratory-testing-board.html", "facilitator-guide-exploratory-testing.html", "exploratory-testing-board"),
     "release": ("Release Readiness & Strategy", "release-readiness-board.html", "facilitator-guide-release-readiness.html", "release-readiness"),
     "cd-health": ("Continuous Delivery Health Check", "cd-health-check-board.html", "facilitator-guide-cd-health-check.html", "cd-health-check"),
@@ -127,6 +128,7 @@ TAGS |= {k: "lean" for k in ("lean", "waste", "a3", "vsm", "kanban", "cadences",
 
 TAGS["constraint"] = "lean operations management theory of constraints toc goldratt bottleneck utilisation queueing queue kingman"
 TAGS["quality-tradeoffs"] = "architecture architect quality attributes non-functional requirements nfr performance scalability security reliability"
+TAGS["mix"] = "scrumban scrum kanban hybrid framework flow iteration sprint waterfall predictive method methodology approach way of working"
 TAGS["explore"] = "qa quality assurance tester test lead charter session-based exploratory testing bugs"
 TAGS["demand"] = "lean operations management failure demand value demand seddon vanguard support service desk intake requests"
 
@@ -135,17 +137,17 @@ ROLES = [
     ("sm", "Scrum Master / Delivery Lead",
      "You help the team deliver well: smooth flow, useful events, and impediments removed.",
      ["sm-cheat", "retro", "impediments"],
-     ["metrics", "devops", "sprint-planning", "sprint-review", "team-charter", "ai", "health", "kanban", "ageing", "buffer", "blockers", "pairing",
+     ["mix", "metrics", "devops", "sprint-planning", "sprint-review", "team-charter", "ai", "health", "kanban", "ageing", "buffer", "blockers", "pairing",
       "skills", "example", "splitting", "rootcause", "a3", "experiment", "marginal", "lean-coffee", "jira", "ado", "adkar", "coaching", "psych-safety", "delivery-metrics", "backlog", "facilitation", "estimation", "vsm", "constraint", "demand", "lean", "waste", "incident", "launch", "daily", "refinement", "cadences", "events", "spotter", "leading-safety", "sdlc", "pipeline", "release", "cd-health", "right-size", "sync", "dependency", "forecast", "closeout", "onboarding", "roadmap", "user-manual", "conflict", "feedback", "motivation", "ai-delivery", "cynefin"]),
     ("coach", "Agile Coach",
      "You help teams and leaders improve how they work, and coach the system beyond any one team.",
      ["health", "marginal", "topology"],
-     ["metrics", "pom", "devops", "approach", "sm-cheat", "retro", "team-charter", "ai", "experiment", "rootcause", "a3", "kanban", "ageing", "blockers", "skills",
+     ["mix", "metrics", "pom", "devops", "approach", "sm-cheat", "retro", "team-charter", "ai", "experiment", "rootcause", "a3", "kanban", "ageing", "blockers", "skills",
       "value", "okr", "ctp", "sync", "impediments", "lean-coffee", "adkar", "coaching", "psych-safety", "delegation", "cross-retro", "portfolio-kanban", "backlog", "facilitation", "vsm", "constraint", "demand", "lean", "waste", "incident", "launch", "events", "cadences", "daily", "spotter", "leading-safety", "sdlc", "pipeline", "cd-health", "right-size", "onboarding", "user-manual", "conflict", "feedback", "motivation", "design-sprint", "ai-delivery", "event-storming", "cynefin"]),
     ("po", "Product Owner",
      "You own the team's backlog: what comes next, clear enough to build, and accepted when it's done.",
      ["prioritisation", "refinement", "example"],
-     ["metrics", "vision", "ost", "roadmap", "epic", "storymap", "splitting", "estimation", "sprint-planning", "sprint-review", "backlog",
+     ["mix", "metrics", "vision", "ost", "roadmap", "epic", "storymap", "splitting", "estimation", "sprint-planning", "sprint-review", "backlog",
       "forecast", "stakeholder", "jira", "ado", "persona", "experiment", "launch", "events", "release", "testing", "explore", "retro", "onboarding",
       "facilitation", "feedback", "event-storming"]),
     ("product", "Product Manager",
@@ -181,7 +183,7 @@ ROLES = [
     ("eng", "Engineering Manager / Tech Lead",
      "You build capable teams and healthy systems: skills, flow, quality and sensible team boundaries.",
      ["skills", "topology", "kanban"],
-     ["metrics", "devops", "slo", "pairing", "ageing", "buffer", "blockers", "ai", "team-charter", "rootcause", "a3", "example", "splitting",
+     ["mix", "metrics", "devops", "slo", "pairing", "ageing", "buffer", "blockers", "ai", "team-charter", "rootcause", "a3", "example", "splitting",
       "dependency", "health", "impediments", "delivery-metrics", "psych-safety", "coaching", "delegation", "backlog", "vsm", "constraint", "demand", "lean", "waste", "incident", "adr", "quality-tradeoffs", "estimation", "launch", "daily", "refinement", "cadences", "spotter", "leading-safety", "pipeline", "testing", "explore", "release", "cd-health", "sdlc", "right-size", "experiment", "onboarding", "user-manual", "conflict", "feedback", "motivation", "design-sprint", "ai-delivery", "event-storming", "cynefin"]),
     ("arch", "Software Architect / Solution Architect",
      "You shape how systems fit together, and help teams make technical choices they can live with and change.",
@@ -205,7 +207,7 @@ ROLES = [
     ("team", "Team Member",
      "You do the work, and you help decide how the team works and improves.",
      ["team-charter", "retro", "pairing"],
-     ["metrics", "devops", "slo", "ai", "sprint-planning", "sprint-review", "lean-coffee", "skills", "kanban", "buffer", "impediments", "example",
+     ["mix", "metrics", "devops", "slo", "ai", "sprint-planning", "sprint-review", "lean-coffee", "skills", "kanban", "buffer", "impediments", "example",
       "splitting", "health", "psych-safety", "backlog", "estimation", "incident", "facilitation", "adr", "quality-tradeoffs", "launch", "daily", "refinement", "events", "spotter", "pipeline", "testing", "explore", "release", "cd-health", "ageing", "experiment", "jira", "ado", "rootcause", "a3", "onboarding", "user-manual", "feedback", "motivation", "design-sprint", "event-storming"]),
 ]
 

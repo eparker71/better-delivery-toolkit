@@ -18,7 +18,7 @@
  "cross-team-sync-board": "7656afca901f9040",
  "cynefin-board": "32e46eef72e4d6a2",
  "daily-sync-board": "487876cf7e3adf66",
- "delegation-board": "1f1189ecd0ad4ae4",
+ "delegation-board": "310ffbae5b6a10b5",
  "delivery-approach-board": "4408095373038256",
  "delivery-metrics-board": "8342c9eaa0451013",
  "delivery-pipeline-board": "c26948caf18f2f03",
@@ -42,7 +42,7 @@
  "kanban-board-design": "3cc234afd4e3ce4c",
  "kanban-cadences-board": "b108a293bf00398d",
  "leading-psych-safety-poster": "41c5b2ebc00c76f8",
- "lean-coffee-board": "4fab943a36148603",
+ "lean-coffee-board": "4677bad3ae9a4887",
  "lean-principles-poster": "0327e036cdbb4f89",
  "marginal-gains-workshop-board": "9ea18d2db9f554d4",
  "metrics-at-a-glance-poster": "206cd2e4e9f3a0fe",
@@ -50,7 +50,7 @@
  "okr-board": "58c9555b230602c5",
  "opportunity-solution-tree-board": "1c3d221a4f2086a1",
  "pairing-mobbing-board": "7f7d707e4862d141",
- "persona-journey-board": "7d3a6774f8829580",
+ "persona-journey-board": "dda5072617721272",
  "portfolio-kanban-board": "ba3993dd30a3ab08",
  "pre-mortem-board": "55d56069b6072da3",
  "prioritisation-board": "28ecc314dc295514",
@@ -79,7 +79,7 @@
  "sprint-review-board": "922b3a460fe9e5fe",
  "stakeholder-map-board": "915dfb746e149b1e",
  "status-report-board": "9f179ab58aa4578a",
- "story-map-board": "354c3c271dc81124",
+ "story-map-board": "96d884e38af0071e",
  "story-splitting-poster": "b7ac2f3e8b8c326c",
  "team-charter-board": "fd0c55359db1ee6f",
  "team-health-check-board": "4f1ca225ca7ae0b3",
@@ -90,5 +90,6 @@
  "user-manual-board": "b9802309d39cc923",
  "value-metrics-board": "90351a13a79990ae",
  "value-stream-map-board": "802e26b95c047d8a",
- "waste-walk-board": "f0dd9ec81004ac85"
+ "waste-walk-board": "f0dd9ec81004ac85",
+ "ways-of-working-board": "07f859aa4bb2cecc"
 }

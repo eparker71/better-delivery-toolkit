@@ -82,6 +82,7 @@ EXAMPLES = [("team-charter", "Team Charter", "A new team's purpose, values, agre
             ("closeout", "Project Close-out", "Results against the goal, benefits still to come, handover, lessons and loose ends."),
             ("onboarding", "Team Onboarding", "Ravi's first weeks: set-up, a buddy, people to meet and 30/60/90-day check-ins."),
             ("pipeline", "Delivery Pipeline Canvas", "Seven stages with times, waits and failures, the bottlenecks, and the next fix."),
+            ("mix", "Mix Your Ways of Working", "Keeping sprints and a goal, borrowing a limit on work in progress, and planning to the finished count."),
             ("explore", "Exploratory Testing Session", "Substitutes explored for an hour: timed notes, five findings and what to automate."),
             ("testing", "Test Strategy", "What each level of the pyramid tests, the quality gates, and where to test hardest."),
             ("release", "Release Readiness & Strategy", "Substitutes behind a flag in one store: go/no-go, rollback plan and who to tell."),

@@ -52,6 +52,8 @@ def T(x, y, s, size=11, fill=INK, font=SANS, weight=None, anchor=None,
     if anchor:
         a.append(f'text-anchor="{anchor}"')
     a.append(f'font-family="{font}" font-size="{size}"')
+    if italic and op in (".3", ".4", ".45", ".5"):
+        a.append('class="hint"')  # faint write-over hints; worked examples remove them (Geist has no italic to tell them by)
     if weight:
         a.append(f'font-weight="{weight}"')
     a.append(f'fill="{fill}"')
@@ -7107,6 +7109,83 @@ def build_exploratory_testing():
 
 
 
+# ---------------------------------------------------------------- mix your ways of working
+
+MIX_COLS = ["Iteration-based (e.g. Scrum)", "Flow-based (e.g. Kanban)", "Plan-driven (phases and gates)"]
+MIX_ROWS = [
+    ("Built for", "Learning by delivering in short cycles", "A steady stream, with requests arriving", "Known scope and fixed milestones"),
+    ("How work is planned", "A forecast for each iteration, with a goal", "Pulled when there's room, up to a limit", "A plan up front, tracked against it"),
+    ("Work in progress", "Capped by the size of the iteration", "Capped directly, column by column", "Capped by the plan and who is free"),
+    ("Rhythm", "Fixed-length iterations, each with a review", "Regular check-ins the team sets", "Milestones and stage gates"),
+    ("Who orders the work", "One named person, with time for the team", "Whoever owns the policies, agreed openly", "The project manager and sponsor"),
+    ("Change mid-period", "Held back or swapped, to protect the goal", "Allowed, within the limit", "Goes through change control"),
+    ("What to measure", "Goals met, items finished per iteration", "Cycle time, age of items, throughput", "Progress against plan, cost and risk"),
+    ("Drop it and you get", "Iterations that are only a calendar", "A board that shows work but limits none", "A plan nobody updates"),
+]
+MIX_PARTS = ["The rhythm", "Limit on work in progress", "Who orders the work", "How we plan", "What we measure"]
+MIX_QUESTIONS = ["What does our organisation actually require?", "Who decides what matters most, and how much time do they have?",
+                 "How much of our work is planned, and how much arrives?", "What would we notice in six weeks if this was working?"]
+MIX_SIGNS = [("The plan is full, but little finishes", "Ageing WIP & SLE"), ("Work sits \u201cin progress\u201d for weeks", "Kanban Board Design"),
+             ("Nobody can say who decides priorities", "RACI & Decision Log"), ("Reviews and retros change nothing", "Retrospective Kit"),
+             ("Iterations end with work carried over", "Sprint Planning")]
+
+
+def build_ways_of_working():
+    b = [header("Mix Your Ways of Working",
+                "Compare the common starting points, then write down which parts you keep, borrow or skip, and why.",
+                "Choose an Approach \u00b7 Iterations \u00b7 Flow \u00b7 Plans \u00b7 Scrum Guide \u00b7 Kanban Guide",
+                header_fields(["Team", "Date"]))]
+
+    x, y, w, h = 24, 148, 1632, 362
+    d = BLUE[0]
+    b.append(panel(x, y, w, h, 1, "The Starting Points", BLUE, "MOST TEAMS MIX THEM"))
+    lab_w = 200
+    cw = (w - 36 - lab_w) / 3
+    cx0, ty = x + 18 + lab_w, y + 80
+    b.append(T(x + 24, ty, "CHOICE", 8.5, d, MONO, weight=600, ls=".1em"))
+    for i, c in enumerate(MIX_COLS):
+        b.append(T(cx0 + i * cw + 8, ty, c.upper(), 8.5, d, MONO, weight=600, ls=".1em"))
+    b.append(L(x + 18, ty + 10, x + w - 18, ty + 10, d, 1.2, ' stroke-opacity=".35"'))
+    for i, (lab, *cells) in enumerate(MIX_ROWS):
+        ry = ty + 10 + (i + 1) * 32
+        b.append(T(x + 24, ry - 11, lab, 11, d, weight=600))
+        for j, c in enumerate(cells):
+            b.append(T(cx0 + j * cw + 8, ry - 11, c, 11, INK))
+        b.append(L(x + 18, ry, x + w - 18, ry, WRITE))
+    for j in range(4):
+        vx = x + 18 + lab_w + j * cw if j else x + 18 + lab_w
+        b.append(L(vx, ty - 12, vx, ty + 10 + 8 * 32, d, 1, ' stroke-opacity=".15"'))
+
+    y2, h2 = 524, 276
+    d = EMERALD[0]
+    b.append(panel(x, y2, w, h2, 2, "Your Mix", EMERALD, "KEEP, BORROW OR SKIP, AND WHY"))
+    b.append(table(x + 18, y2 + 80, [("Part of how we work", 260), ("Keep", 240), ("Borrow", 240), ("Skip", 240), ("Why", w - 36 - 980)], 5, d, 34))
+    for i, part in enumerate(MIX_PARTS):
+        b.append(T(x + 24, y2 + 90 + (i + 1) * 34 - 11, part, 11, d, weight=600))
+
+    y3, h3 = 814, 246
+    w3 = 808
+    d = SLATE[0]
+    b.append(panel(x, y3, w3, h3, 3, "Questions to Settle", SLATE, "BEFORE YOU DECIDE"))
+    for i, q in enumerate(MIX_QUESTIONS):
+        b.append(field(x + 18, y3 + 84 + i * 40, q, x + w3 - 18, d))
+
+    x4, w4 = 846, 810
+    d = AMBER[0]
+    b.append(panel(x4, y3, w4, h3, 4, "Signs the Mix Isn't Working", AMBER, "WATCH FOR THESE"))
+    for i, (sign, tool) in enumerate(MIX_SIGNS):
+        yy = y3 + 88 + i * 30
+        b.append(bullets(x4 + 22, yy, [sign], d))
+        b.append(T(x4 + w4 - 18, yy + 4, "\u2192 " + tool, 10.5, d, weight=600, anchor="end"))
+
+    b.append(footer("Which parts do we keep because they protect something, and which are only habit?",
+                    "What would tell us this mix is working?",
+                    "Choose an Approach \u00b7 Iterations \u00b7 Flow \u00b7 Plans"))
+    write_board("ways-of-working-board", "Mix Your Ways of Working",
+                "A3 landscape comparison board: iteration-based, flow-based and plan-driven starting points on eight choices, "
+                "a keep, borrow or skip table with reasons, questions to settle, and signs the mix isn't working.", "\n".join(b))
+
+
 # ---------------------------------------------------------------- worked examples
 # Filled-in copies of real boards for a fictional team (the "Basket team" at an online grocery service, the same
 # running example as the Backlog Item Anatomy poster). Each example reads the generated blank board and adds a layer
@@ -7206,7 +7285,7 @@ def write_example(base, title, layer, header=None, strip=()):
     def clean(t):
         t = re.sub(r'<text[^>]*fill-opacity="\.22"[^>]*>[^<]*</text>', "", t)
         t = re.sub(r'<rect x="[^"]*" y="[^"]*" width="18" height="18" rx="2" fill="#[0-9A-Fa-f]{6}" fill-opacity="\.35"/>', "", t)
-        t = re.sub(r'<text[^>]*font-style="italic"[^>]*fill-opacity="\.(?:3|4|45|5)"[^>]*>[^<]*</text>', "", t)
+        t = re.sub(r'<text[^>]*class="hint"[^>]*>[^<]*</text>', "", t)
         t = re.sub(r'<rect [^>]*rx="3" fill="#[0-9A-Fa-f]{6}" fill-opacity="\.22"/>', "", t)
         t = re.sub(r'<text[^>]*>sprint, month, quarter…</text>', "", t)
         for label in strip:  # extra placeholder labels this example covers or empties
@@ -9578,6 +9657,23 @@ def example_exploratory_testing():
         L_.append(hand(after(1138, lab), 858 + i * 40, v, 16))
     write_example("exploratory-testing-board", "Exploratory Testing Session", "".join(L_), ["Alex and Mei", "23 May"])
 
+def example_ways_of_working():
+    L_ = []
+    rows = [("a 2-week sprint and a goal", "a flow check each Tuesday", "", "the organisation asks for sprints; the goal keeps us focused"),
+            ("", "a limit of 5 in progress", "", "too much was started and little finished in Sprint 17"),
+            ("Priya orders, the team forecasts", "", "", "she has the time, and the team owns how much it takes"),
+            ("a forecast and a goal", "plan to the finished count", "story points", "counting items is a two-sprint trial"),
+            ("goal met each sprint", "age of items, cycle time", "velocity in points", "ageing shows trouble early")]
+    for i, (keep, borrow, skip, why) in enumerate(rows):
+        ry = 524 + 90 + (i + 1) * 34 - 11
+        for cx, v in ((310, keep), (550, borrow), (790, skip), (1030, why)):
+            if v:
+                L_.append(hand(cx, ry, v, 16))
+    for i, v in enumerate(["sprints, a product owner, a monthly report", "Priya, about an hour a day",
+                           "about 80% planned, 20% requests", "goals met in 4 sprints of 6; less carry-over"]):
+        L_.append(hand(after(42, MIX_QUESTIONS[i]), 814 + 84 + i * 40, v, 16))
+    write_example("ways-of-working-board", "Mix Your Ways of Working", "".join(L_), ["Basket team", "2 May"])
+
 
 EXAMPLES = {"team-charter-board": example_team_charter, "sprint-planning-board": example_sprint_planning,
             "prioritisation-board": example_prioritisation, "retro-board-start-stop-continue": example_retro,
@@ -9614,7 +9710,8 @@ EXAMPLES = {"team-charter-board": example_team_charter, "sprint-planning-board":
             "design-sprint-board": example_design_sprint, "ai-delivery-board": example_ai_delivery,
             "find-the-constraint-board": example_find_constraint, "demand-analysis-board": example_demand_analysis,
             "quality-tradeoffs-board": example_quality_tradeoffs,
-            "exploratory-testing-board": example_exploratory_testing}
+            "exploratory-testing-board": example_exploratory_testing,
+            "ways-of-working-board": example_ways_of_working}
 
 
 if __name__ == "__main__":
@@ -9707,5 +9804,6 @@ if __name__ == "__main__":
     build_demand_analysis()
     build_quality_tradeoffs()
     build_exploratory_testing()
+    build_ways_of_working()
     for make in EXAMPLES.values():   # worked examples read the blank boards, so they run last
         make()

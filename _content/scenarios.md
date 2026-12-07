@@ -255,7 +255,7 @@ First moves:
 Longer term:
 - Review after a few iterations: are goals met more often, is work finishing sooner, and is carry-over falling? Let those results settle the debate.
 - Write down which practices the team uses and why, so the approach doesn't depend on one person.
-Tools: Kanban Cadences, Kanban Board Design, Ageing WIP & SLE, Sprint Planning, Estimation, Buffering & Swarming
+Tools: Mix Your Ways of Working, Kanban Cadences, Kanban Board Design, Ageing WIP & SLE, Sprint Planning, Estimation, Buffering & Swarming
 
 # Product & backlog
 

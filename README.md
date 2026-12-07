@@ -80,6 +80,7 @@ Board files are in `boards/` (an `.html` page and an `.svg`), guides in `guides/
 | Value Metrics | `value-metrics-board` | `facilitator-guide-value-metrics.html` |
 | Opportunity Solution Tree | `opportunity-solution-tree-board` | `facilitator-guide-opportunity-solution-tree.html` |
 | AI Working Agreement | `ai-working-agreement-board` | `facilitator-guide-ai-working-agreement.html` |
+| Mix Your Ways of Working | `ways-of-working-board` | `facilitator-guide-ways-of-working.html` |
 | Outcome Status Report | `status-report-board` | `facilitator-guide-status-report.html` |
 | ADKAR Change Readiness | `adkar-board` | `facilitator-guide-adkar.html` |
 | Portfolio Kanban & Investment Mix | `portfolio-kanban-board` | `facilitator-guide-portfolio-kanban.html` |
@@ -130,7 +131,7 @@ The home page groups tools by what you're trying to do. No one framework is assu
 
 | Section | Tools |
 |---|---|
-| Set up the team | Team Launch (Sprint Zero), Team Charter, Team Onboarding, Personal User Manual, AI Working Agreement, Skills Matrix |
+| Set up the team | Team Launch (Sprint Zero), Team Charter, Team Onboarding, Personal User Manual, AI Working Agreement, Mix Your Ways of Working, Skills Matrix |
 | Decide what to build | Product Vision Board, Persona & Journey Map, Opportunity Solution Tree, Impact Map, Prioritisation Board, Now · Next · Later Roadmap, Product Bet Canvas, Design Sprint |
 | Break down work | Epic Breakdown Canvas, User Story Map, Story Splitting, Example Mapping, Backlog Item Anatomy, Estimation |
 | Run events & iterations | Events & Cadences poster, Sprint Planning, Daily Sync, Backlog Refinement, Sprint Review |

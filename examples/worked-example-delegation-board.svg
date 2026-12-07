@@ -80,7 +80,7 @@
 <text x="1390.43" y="402" text-anchor="middle" font-family="'Geist',system-ui,sans-serif" font-size="9.5" font-weight="600" fill="white" letter-spacing=".08em">7 · DELEGATE</text>
 <text x="1478" y="402" font-family="'Geist',system-ui,sans-serif" font-size="9" font-weight="600" fill="#1E3A8A" letter-spacing=".12em">REVIEW BY</text>
 <rect x="42" y="420" width="334" height="42.8889" rx="4" fill="white" stroke="#1E3A8A" stroke-opacity=".15"/>
-<text x="54" y="438" font-family="'Geist',Inter,system-ui,sans-serif" font-size="9.5" fill="#1E3A8A" fill-opacity=".45">e.g. Hiring into the team</text>
+
 <line x1="54" y1="452.889" x2="362" y2="452.889" stroke="#CBD5E1" stroke-width="1"/>
 <rect x="385" y="420" width="149.143" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
 <rect x="540.143" y="420" width="149.143" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
@@ -91,7 +91,7 @@
 <rect x="1315.86" y="420" width="149.143" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
 <rect x="1471" y="420" width="167" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
 <rect x="42" y="468.889" width="334" height="42.8889" rx="4" fill="white" stroke="#1E3A8A" stroke-opacity=".15"/>
-<text x="54" y="486.889" font-family="'Geist',Inter,system-ui,sans-serif" font-size="9.5" fill="#1E3A8A" fill-opacity=".45">e.g. Tools and technology</text>
+
 <line x1="54" y1="501.778" x2="362" y2="501.778" stroke="#CBD5E1" stroke-width="1"/>
 <rect x="385" y="468.889" width="149.143" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
 <rect x="540.143" y="468.889" width="149.143" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
@@ -102,7 +102,7 @@
 <rect x="1315.86" y="468.889" width="149.143" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
 <rect x="1471" y="468.889" width="167" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
 <rect x="42" y="517.778" width="334" height="42.8889" rx="4" fill="white" stroke="#1E3A8A" stroke-opacity=".15"/>
-<text x="54" y="535.778" font-family="'Geist',Inter,system-ui,sans-serif" font-size="9.5" fill="#1E3A8A" fill-opacity=".45">e.g. How we plan our work</text>
+
 <line x1="54" y1="550.667" x2="362" y2="550.667" stroke="#CBD5E1" stroke-width="1"/>
 <rect x="385" y="517.778" width="149.143" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
 <rect x="540.143" y="517.778" width="149.143" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
@@ -113,7 +113,7 @@
 <rect x="1315.86" y="517.778" width="149.143" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
 <rect x="1471" y="517.778" width="167" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
 <rect x="42" y="566.667" width="334" height="42.8889" rx="4" fill="white" stroke="#1E3A8A" stroke-opacity=".15"/>
-<text x="54" y="584.667" font-family="'Geist',Inter,system-ui,sans-serif" font-size="9.5" fill="#1E3A8A" fill-opacity=".45">e.g. Working hours</text>
+
 <line x1="54" y1="599.556" x2="362" y2="599.556" stroke="#CBD5E1" stroke-width="1"/>
 <rect x="385" y="566.667" width="149.143" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
 <rect x="540.143" y="566.667" width="149.143" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
@@ -124,7 +124,7 @@
 <rect x="1315.86" y="566.667" width="149.143" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
 <rect x="1471" y="566.667" width="167" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
 <rect x="42" y="615.556" width="334" height="42.8889" rx="4" fill="white" stroke="#1E3A8A" stroke-opacity=".15"/>
-<text x="54" y="633.556" font-family="'Geist',Inter,system-ui,sans-serif" font-size="9.5" fill="#1E3A8A" fill-opacity=".45">e.g. Spending up to a limit</text>
+
 <line x1="54" y1="648.444" x2="362" y2="648.444" stroke="#CBD5E1" stroke-width="1"/>
 <rect x="385" y="615.556" width="149.143" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
 <rect x="540.143" y="615.556" width="149.143" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
@@ -135,7 +135,7 @@
 <rect x="1315.86" y="615.556" width="149.143" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
 <rect x="1471" y="615.556" width="167" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
 <rect x="42" y="664.444" width="334" height="42.8889" rx="4" fill="white" stroke="#1E3A8A" stroke-opacity=".15"/>
-<text x="54" y="682.444" font-family="'Geist',Inter,system-ui,sans-serif" font-size="9.5" fill="#1E3A8A" fill-opacity=".45">e.g. Architecture choices</text>
+
 <line x1="54" y1="697.333" x2="362" y2="697.333" stroke="#CBD5E1" stroke-width="1"/>
 <rect x="385" y="664.444" width="149.143" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
 <rect x="540.143" y="664.444" width="149.143" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
@@ -146,7 +146,7 @@
 <rect x="1315.86" y="664.444" width="149.143" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
 <rect x="1471" y="664.444" width="167" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
 <rect x="42" y="713.333" width="334" height="42.8889" rx="4" fill="white" stroke="#1E3A8A" stroke-opacity=".15"/>
-<text x="54" y="731.333" font-family="'Geist',Inter,system-ui,sans-serif" font-size="9.5" fill="#1E3A8A" fill-opacity=".45">e.g. Who works on what</text>
+
 <line x1="54" y1="746.222" x2="362" y2="746.222" stroke="#CBD5E1" stroke-width="1"/>
 <rect x="385" y="713.333" width="149.143" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
 <rect x="540.143" y="713.333" width="149.143" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
@@ -157,7 +157,7 @@
 <rect x="1315.86" y="713.333" width="149.143" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
 <rect x="1471" y="713.333" width="167" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
 <rect x="42" y="762.222" width="334" height="42.8889" rx="4" fill="white" stroke="#1E3A8A" stroke-opacity=".15"/>
-<text x="54" y="780.222" font-family="'Geist',Inter,system-ui,sans-serif" font-size="9.5" fill="#1E3A8A" fill-opacity=".45">e.g. Release timing</text>
+
 <line x1="54" y1="795.111" x2="362" y2="795.111" stroke="#CBD5E1" stroke-width="1"/>
 <rect x="385" y="762.222" width="149.143" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
 <rect x="540.143" y="762.222" width="149.143" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
@@ -168,7 +168,7 @@
 <rect x="1315.86" y="762.222" width="149.143" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
 <rect x="1471" y="762.222" width="167" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
 <rect x="42" y="811.111" width="334" height="42.8889" rx="4" fill="white" stroke="#1E3A8A" stroke-opacity=".15"/>
-<text x="54" y="829.111" font-family="'Geist',Inter,system-ui,sans-serif" font-size="9.5" fill="#1E3A8A" fill-opacity=".45"></text>
+
 <line x1="54" y1="844" x2="362" y2="844" stroke="#CBD5E1" stroke-width="1"/>
 <rect x="385" y="811.111" width="149.143" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>
 <rect x="540.143" y="811.111" width="149.143" height="42.8889" rx="4" fill="white" fill-opacity=".6" stroke="#1E3A8A" stroke-opacity=".12"/>

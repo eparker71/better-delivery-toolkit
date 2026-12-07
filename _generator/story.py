@@ -45,6 +45,7 @@ STORY = [
     ]),
     ("May", "Under pressure", [
         ("05-01", "1 May", "lean-coffee", "The team's own agenda: they'll try counting items instead of story points for two iterations."),
+        ("05-02", "2 May", "mix", "Asked to use Scrum, the team keeps its sprints and goal, borrows a limit on work in progress, and plans to the number of items it finishes."),
         ("05-05", "5 May", "blockers", "April's blockers clustered: sign-offs cost 12 of 24 blocked days, so that's the one to fix."),
         ("05-06", "6 May", "daily", "Six days left in Sprint 18. Substitutes are blocked on the Stock API, so two people swarm on it."),
         ("05-06b", "6 May", "refinement", "Five items taken through order, understand, split, examples, size and ready."),

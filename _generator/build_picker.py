@@ -31,6 +31,7 @@ NEEDS = [
     ("value", "We're not sure we're building the right thing", "Users aren't using what we built", []),
     ("deadline", "A deadline is putting us under pressure", "The deadline has just been moved earlier", []),
     ("interrupt", "Urgent work keeps interrupting us", "Urgent work keeps interrupting the iteration", []),
+    ("flow", "Our organisation says Scrum, but we want flow", "The organisation says Scrum, but the team wants flow", []),
     ("requests", "Requests keep swamping our planned work", "Requests keep swamping the planned work", []),
     ("priorities", "Priorities keep changing under us", "A senior stakeholder keeps overriding priorities", []),
     ("teams", "Teams keep blocking each other", "Teams keep blocking each other", []),

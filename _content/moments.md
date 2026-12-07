@@ -602,6 +602,6 @@ Ways to try:
 - Plan to the finished count for three iterations as a trial, then compare goals met and items carried over.
 - Reserve a share of capacity for requests that arrive, and plan the rest.
 What if: The person ordering the work wanted twice as much, and the team had no say in the amount?
-Tools: Sprint Planning, Estimation, Buffering & Swarming, Ageing WIP & SLE
+Tools: Sprint Planning, Estimation, Buffering & Swarming, Ageing WIP & SLE, Mix Your Ways of Working
 Spot it: Stories keep carrying over
 Bigger version: The organisation says Scrum, but the team wants flow

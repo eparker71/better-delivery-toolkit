@@ -4880,6 +4880,61 @@ GUIDES += [
 ]
 
 
+GUIDES += [
+    dict(
+        slug="ways-of-working",
+        title="Mix Your Ways of Working Guide",
+        subtitle="How to compare the common starting points, then keep, borrow or skip parts of each, and say why.",
+        tag="Facilitator Run-Sheet \u00b7 Set Up the Team \u00b7 Iterations \u00b7 Flow \u00b7 Plans",
+        boards=[("Open board", "ways-of-working-board.html"), ("SVG", "ways-of-working-board.svg")],
+        lede="Which parts of how we work protect something, and which are only habit?",
+        intro=("Most teams don't follow one method pure. They keep some parts of one approach and borrow from another, often because "
+               "an organisation asked for a name and the work needed something else. This board compares three common starting "
+               "points in plain words: <b>iteration-based</b> (as in the Scrum Guide), <b>flow-based</b> (as in the Kanban Guide) "
+               "and <b>plan-driven</b> (phases and gates). It then asks the team to write down, for each part of how it works, "
+               "what it keeps, borrows or skips, and why. The comparison is a summary in our own words, not the guides' text, and "
+               "no starting point is the right one."),
+        glance=[("Duration", "60 min"), ("Group", "The team, plus whoever<br>orders the work"),
+                ("Use when", "A way of working is<br>imposed or isn't working"), ("Output", "A written mix, its reasons<br>&amp; a review date")],
+        before=["Print the board at A3 or 11\u00d717, or share it on screen",
+                "Find out what the organisation asks for, in writing if there is any: a name, roles, events or a report",
+                "Gather the last few iterations: what was planned, what finished, what was carried over",
+                "Invite whoever orders the work, because their choices shape what the team can do"],
+        agenda_heads=["Time", "Section", "Facilitator notes"],
+        agenda=[("0\u201310", "3 \u00b7 Questions to Settle", "Answer them as a team. Check what the organisation really requires, rather than assuming."),
+                ("10\u201325", "1 \u00b7 The Starting Points", "Read each row together. Mark the rows where your team's difficulty sits."),
+                ("25\u201350", "2 \u00b7 Your Mix", "For each part, decide to keep, borrow or skip, and write why. Keep each choice small enough to try."),
+                ("50\u201355", "4 \u00b7 Signs It Isn't Working", "Choose two signs to watch, and agree who checks them."),
+                ("55\u201360", "Close", "Set a review date two to four iterations away, and who will bring the evidence.")],
+        sections_title="Keep, borrow or skip: examples",
+        sections_intro="Every part of a way of working protects something. Name it before you decide.",
+        sections=[("Keep", EMERALD, ["Fixed-length sprints, because the organisation needs a rhythm of reviews"]),
+                  ("Borrow", BLUE, ["A limit on work in progress, because too much was started and little finished"]),
+                  ("Skip", RED, ["Story points, because counting finished items forecasts as well and takes less time"]),
+                  ("Change", ORANGE, ["The daily sync, from people reporting in turn to walking the board"]),
+                  ("Ask first", PURPLE, ["What does the organisation actually require: a name, roles, events or a report?"])],
+        tips=[("Ask what's actually required", "Is it the name, the roles, the events or a report? Often less is fixed than people assume."),
+              ("Say why for every part", "A practice with no reason is a habit. Write what each part protects, so you know what you lose if you drop it."),
+              ("Trial before you decide", "Try a change for two to four iterations, with a date to review, and judge it by results, not opinions."),
+              ("Plan from what finishes", "Use the items finished in recent iterations. The plan is smaller than hope, and people can believe it."),
+              ("Include whoever orders the work", "Their choices shape how the team can work, so ask for their view before the session, not after."),
+              ("Write it down", "A mix kept in one person's head disappears when they leave. Put it on the wall and revisit it.")],
+        pitfalls=("arguing about names; copying another team's mix; dropping a part without knowing what it protected; adding practices "
+                  "nobody asked for; changing everything at once; never reviewing the result."),
+        after=[("Today", "Put the mix where the team sees it, and tell the organisation what you chose and why."),
+               ("This week", "Start the first change, and tell whoever orders the work what to expect."),
+               ("At the review", "Compare goals met, work carried over and the age of items with before."),
+               ("Go deeper", "If nobody knows who decides priorities, agree it with a RACI &amp; Decision Log.")],
+        toolkit=("Choose across a whole project with <a href=\"facilitator-guide-delivery-approach.html\">Delivery Approach</a>. "
+                 "Put the parts you borrow into practice with <a href=\"facilitator-guide-kanban-board-design.html\">Kanban Board Design</a>, "
+                 "<a href=\"facilitator-guide-sprint-planning.html\">Sprint Planning</a> and "
+                 "<a href=\"facilitator-guide-ageing-wip.html\">Ageing WIP &amp; SLE</a>, and see what each framework calls its events on "
+                 "<a href=\"facilitator-guide-events-cadences.html\">Events &amp; Cadences</a>."),
+        foot="\u201cWhat would tell us, in a few iterations, that this mix is working?\u201d",
+    ),
+]
+
+
 def render(g, css):
     n = 0
 
